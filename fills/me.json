@@ -1,0 +1,16 @@
+{
+  "id": "c-me",
+  "fields": {
+    "desc": "Money Forward ME reads the bank, card, securities and e-money accounts the user links in its app. The connector only reads: it cannot move money or edit transactions.",
+    "source": {
+      "label": "moneyforward.com",
+      "url": "https://moneyforward.com"
+    },
+    "logo_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1f/25/60/1f256056-b2d3-f140-c676-5b3625719bf7/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/moneyforward_me/CONNECTOR.md:3",
+    "source": "https://moneyforward.com (fetched live)",
+    "logo_url": "App Store artwork for the official Money Forward ME app (iTunes lookup, JP store, seller Money Forward Home, Inc.), PNG version of artworkUrl512: PNG, 512x512, 26,112 bytes, verified live"
+  }
+}
