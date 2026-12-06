@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-claudedesigner-design",
+  "fields": {
+    "desc": "Generate well-branded interfaces and assets for ClaudeDesigner, for production or throwaway prototypes and mocks. It contains design guidelines, colors, type, fonts, assets, and UI kit components for prototyping.",
+    "trigger": "When you ask to generate a ClaudeDesigner interface or asset, for production or a prototype",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/claudedesigner-design/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/claudedesigner-design/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/claudedesigner-design/SKILL.md (no schedule stated in the file)"
+  }
+}

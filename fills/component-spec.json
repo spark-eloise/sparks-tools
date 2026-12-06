@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-component-spec",
+  "fields": {
+    "desc": "Specify one component: props, states, variants, accessibility, and usage rules.",
+    "trigger": "When you ask to define a library component",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/component-spec/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/component-spec/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/component-spec/SKILL.md (no schedule stated in the file)"
+  }
+}

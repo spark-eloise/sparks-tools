@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-cloudflare-one-migrations",
+  "fields": {
+    "desc": "Assess and plan migrations from existing VPN, SWG, or SASE platforms to Cloudflare One, including policy mapping, parity gaps, and rollout.",
+    "trigger": "When you ask to assess or plan a migration to Cloudflare One from a VPN, SWG, or SASE platform",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/cloudflare-one-migrations/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/cloudflare-one-migrations/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/cloudflare-one-migrations/SKILL.md (no schedule stated in the file)"
+  }
+}

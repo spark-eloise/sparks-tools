@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-choreograph",
+  "fields": {
+    "desc": "Coordinate several elements that animate together: decide what moves, in what order, how much they overlap, and what stays still, so a group reads as one intentional motion instead of a pile of separate animations.",
+    "trigger": "When you ask to build or fix a staggered list, hero entrance, view swap or other multi-element animation",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/choreograph/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/choreograph/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/choreograph/SKILL.md (no schedule stated in the file)"
+  }
+}

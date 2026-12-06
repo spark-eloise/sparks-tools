@@ -1,0 +1,9 @@
+{
+  "id": "s-custom-complete-copy-paste-messages",
+  "fields": {
+    "freq": "On demand"
+  },
+  "sources": {
+    "freq": "~/workspace/custom-skills/complete_copy_paste_messages/SKILL.md (no schedule stated in the file)"
+  }
+}

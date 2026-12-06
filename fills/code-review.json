@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-code-review",
+  "fields": {
+    "desc": "Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes: Standards, whether the code follows this repo's documented coding standards, and Spec, whether the code matches what the originating issue or spec asked for.",
+    "trigger": "When you ask to review a branch, a PR, or work-in-progress changes, or to review since X",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/code-review/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/code-review/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/code-review/SKILL.md (no schedule stated in the file)"
+  }
+}

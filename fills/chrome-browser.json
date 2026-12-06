@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-chrome-browser",
+  "fields": {
+    "desc": "Guidance to read before the first step that uses Claude in Chrome, the browser extension that acts in the person's real Chrome with their own sign-ins. It covers loading the tools, checking open tabs, site permissions, GIF recordings, and console logs.",
+    "trigger": "When you ask to use Claude in Chrome, the browser extension",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/chrome-browser/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/chrome-browser/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/chrome-browser/SKILL.md (no schedule stated in the file)"
+  }
+}

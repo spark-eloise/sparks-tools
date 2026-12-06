@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-stitch-code-to-design",
+  "fields": {
+    "desc": "Converts frontend code (Vite, React, Angular, Vue, and others) to a Stitch design by chaining static HTML extraction, design system extraction, and file upload.",
+    "trigger": "When you ask to move an existing web app or components into Stitch, or to save, migrate, or upload them",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/code-to-design/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/code-to-design/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/code-to-design/SKILL.md (no schedule stated in the file)"
+  }
+}

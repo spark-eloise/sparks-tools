@@ -1,0 +1,31 @@
+{
+  "id": "s-archived-cloudflare-email-service",
+  "fields": {
+    "desc": "Implement or troubleshoot Cloudflare Email Sending and Email Routing integrations and their delivery configuration.",
+    "trigger": "When you ask to implement or troubleshoot Cloudflare Email Sending or Email Routing integrations",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "npx wrangler email sending list",
+        "does": "See which domains have email sending enabled",
+        "example": null
+      },
+      {
+        "cmd": "npx wrangler email sending enable userdomain.com",
+        "does": "Enable email sending for a domain that is not listed",
+        "example": "npx wrangler email sending enable userdomain.com"
+      },
+      {
+        "cmd": "wrangler email routing enable",
+        "does": "Set up Email Routing",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/cloudflare-email-service/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/cloudflare-email-service/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/cloudflare-email-service/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills-archive/cloudflare-email-service/SKILL.md:27"
+  }
+}

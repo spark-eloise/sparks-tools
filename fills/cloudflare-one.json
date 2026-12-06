@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-cloudflare-one",
+  "fields": {
+    "desc": "Design, configure, troubleshoot, or review Cloudflare One Zero Trust and SASE deployments.",
+    "trigger": "When you ask to design, configure, troubleshoot, or review a Cloudflare One deployment",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/cloudflare-one/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/cloudflare-one/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/cloudflare-one/SKILL.md (no schedule stated in the file)"
+  }
+}

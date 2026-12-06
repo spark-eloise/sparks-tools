@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-color-system",
+  "fields": {
+    "desc": "Build a product colour system: tonal scales, semantic roles, and contrast compliance.",
+    "trigger": "When you ask to define or rebuild colour from scratch",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/color-system/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/color-system/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/color-system/SKILL.md (no schedule stated in the file)"
+  }
+}

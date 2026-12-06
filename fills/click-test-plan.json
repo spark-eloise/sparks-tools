@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-click-test-plan",
+  "fields": {
+    "desc": "Design first-click and click tests for findability and navigation.",
+    "trigger": "When you ask to test whether people can locate something",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/click-test-plan/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/click-test-plan/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/click-test-plan/SKILL.md (no schedule stated in the file)"
+  }
+}

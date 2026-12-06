@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-codebase-design",
+  "fields": {
+    "desc": "Shared vocabulary for designing deep modules.",
+    "trigger": "When you ask to design or improve a module's interface, find deepening opportunities, or decide where a seam goes",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/codebase-design/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/codebase-design/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/codebase-design/SKILL.md (no schedule stated in the file)"
+  }
+}
