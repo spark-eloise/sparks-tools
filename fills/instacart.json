@@ -1,0 +1,16 @@
+{
+  "id": "c-instacart",
+  "fields": {
+    "desc": "Instacart searches groceries and manages your cart at a chosen store through Instacart's official service.",
+    "source": {
+      "label": "instacart.com",
+      "url": "https://www.instacart.com"
+    },
+    "logo_url": "https://d2guulkeunn7d8.cloudfront.net/assets/Icon-60@3x-73f80604373da67ef3fadbc54f4548b1.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/instacart/CONNECTOR.md:3",
+    "source": "https://www.instacart.com (fetched live)",
+    "logo_url": "the site's own apple-touch-icon from its homepage HTML, fetched live: HTTP 200, image/png, 3994 bytes, 180x180"
+  }
+}

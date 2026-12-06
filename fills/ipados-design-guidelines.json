@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-ipados-design-guidelines",
+  "fields": {
+    "desc": "Apple Human Interface Guidelines for iPad: building iPad-optimized interfaces, implementing multitasking, pointer support, keyboard shortcuts, or responsive layouts.",
+    "trigger": "When you ask to build an iPad interface, or work on Split View, Stage Manager, sidebar navigation, or trackpad support",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/platform-design-ipados/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/platform-design-ipados/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/platform-design-ipados/SKILL.md (no schedule stated in the file)"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-instaport",
+  "fields": {
+    "desc": "Research your portfolio and the markets from Muse: summarize holdings, allocation and performance, look up companies, funds and crypto, and follow news, earnings and economic calendars.",
+    "source": {
+      "label": "instaport.ai",
+      "url": "https://instaport.ai"
+    },
+    "logo_url": "https://instaport.ai/icon.png?2f9b7a4019aad432"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/instaport/CONNECTOR.md:3",
+    "source": "https://instaport.ai (fetched live)",
+    "logo_url": "https://instaport.ai/icon.png?2f9b7a4019aad432 (the site's own logo file)"
+  }
+}

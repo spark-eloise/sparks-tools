@@ -1,0 +1,11 @@
+{
+  "id": "s-custom-interface-review",
+  "fields": {
+    "desc": "Review a branch, pull request or uncommitted change for the interface problems it introduced or regressed, across accessibility, layout, writing, typography, color, UI and motion.",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/interface-review/SKILL.md:4",
+    "freq": "~/workspace/custom-skills/interface-review/SKILL.md (no schedule stated in the file)"
+  }
+}

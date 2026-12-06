@@ -1,0 +1,31 @@
+{
+  "id": "s-custom-interactive-fiction",
+  "fields": {
+    "desc": "Plan, draft and revise a branching story project whose chapters carry choices, buildable into a playable Twine or Ink story.",
+    "trigger": "When you ask to write a branching story, interactive fiction or a choose-your-own-adventure",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "story build . --format twee, story build . --format ink",
+        "does": "Turn the project into a playable Twine or ink story",
+        "example": null
+      },
+      {
+        "cmd": "story continuity .",
+        "does": "Follow the paths of choices and check path continuity",
+        "example": null
+      },
+      {
+        "cmd": "story context chapter-NN --path .",
+        "does": "Run for every passage in a branching project",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/interactive-fiction/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/interactive-fiction/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/interactive-fiction/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/interactive-fiction/SKILL.md:12-14, :106 and :163"
+  }
+}

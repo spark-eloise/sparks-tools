@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-interview-script",
+  "fields": {
+    "desc": "Write a structured interview guide with warm-up, core exploration and wrap-up, for use before running interviews.",
+    "trigger": "When you ask for an interview guide before running interviews",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/interview-script/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/interview-script/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/interview-script/SKILL.md (no schedule stated in the file)"
+  }
+}

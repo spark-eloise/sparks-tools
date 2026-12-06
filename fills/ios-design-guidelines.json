@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-ios-design-guidelines",
+  "fields": {
+    "desc": "Apple Human Interface Guidelines for iPhone: building, reviewing, or refactoring SwiftUI/UIKit interfaces for iOS, including accessibility, Dynamic Type, Dark Mode, and HIG compliance.",
+    "trigger": "When you ask to build, review, or refactor an iPhone interface, or work on iOS components or HIG compliance",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/platform-design-ios/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/platform-design-ios/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/platform-design-ios/SKILL.md (no schedule stated in the file)"
+  }
+}

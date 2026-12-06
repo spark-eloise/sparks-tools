@@ -1,0 +1,16 @@
+{
+  "id": "c-intellist",
+  "fields": {
+    "desc": "Manage checklists and inventory lists, search items, and update or check off items.",
+    "source": {
+      "label": "intellist.app",
+      "url": "https://intellist.app"
+    },
+    "logo_url": "https://intellist.app/images/intellist-icon-512.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/intellist/CONNECTOR.md:3",
+    "source": "https://intellist.app (fetched live)",
+    "logo_url": "https://intellist.app/images/intellist-icon-512.png (the site's own logo file)"
+  }
+}

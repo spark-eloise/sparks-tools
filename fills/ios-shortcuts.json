@@ -1,0 +1,21 @@
+{
+  "id": "s-custom-ios-shortcuts",
+  "fields": {
+    "desc": "Review, debug and build Apple Shortcuts (iOS/macOS): reading .wflow and .shortcut exports, checking menus and If cases, and applying serialization rules proven on validated builds.",
+    "trigger": "When you ask to review, diagnose or prepare an iPhone Shortcut",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "~/workspace/tools-shortcuts/decode_shortcut.py",
+        "does": "Decode a signed .shortcut on Linux: LZFSE block to Apple Archive to Shortcut.wflow bplist to JSON + plist",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/ios-shortcuts/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/ios-shortcuts/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/ios-shortcuts/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/ios-shortcuts/SKILL.md:13"
+  }
+}

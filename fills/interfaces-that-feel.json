@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-interfaces-that-feel",
+  "fields": {
+    "desc": "Apply an emotional resonance lens to a UI that is technically correct but flat, prescribing changes at the copy, motion and interaction layer.",
+    "trigger": "When you ask about a design that tests fine but lands cold",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/interfaces-that-feel/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/interfaces-that-feel/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/interfaces-that-feel/SKILL.md (no schedule stated in the file)"
+  }
+}
