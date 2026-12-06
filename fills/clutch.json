@@ -1,0 +1,14 @@
+{
+  "id": "c-clutch",
+  "fields": {
+    "desc": "Find B2B service providers on Clutch, read reviews and service packages, and message providers.",
+    "source": {
+      "label": "clutch.co",
+      "url": "https://clutch.co"
+    }
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/clutch/CONNECTOR.md:3",
+    "source": "https://clutch.co (fetched live, HTTP 200)"
+  }
+}
