@@ -1,0 +1,16 @@
+{
+  "id": "c-piki",
+  "fields": {
+    "desc": "Search and buy second-hand items on Piki, a marketplace in Mexico with prices in pesos and shipping within Mexico. With a free Piki account, Muse can also show your orders and listings and publish items for sale from your photos.",
+    "source": {
+      "label": "piki.mx",
+      "url": "https://piki.mx"
+    },
+    "logo_url": "https://piki.mx/favicon-32x32.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/piki/CONNECTOR.md:3",
+    "source": "https://piki.mx (fetched live)",
+    "logo_url": "https://piki.mx/favicon-32x32.png (the site's own logo file)"
+  }
+}

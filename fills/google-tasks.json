@@ -1,0 +1,16 @@
+{
+  "id": "c-google-tasks",
+  "fields": {
+    "desc": "Google Tasks holds simple to-do lists in the user's Google account.",
+    "source": {
+      "label": "workspace.google.com",
+      "url": "https://workspace.google.com/products/tasks/"
+    },
+    "logo_url": "https://play-lh.googleusercontent.com/CHgl9nsIJn7g-QeUk-08KGHk0baiEsK3buBTVnOpatdFfF5HFzgbiGliR1lt8jRv29sYJQ0HQlDmlz544oMdDQ"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/google_tasks/CONNECTOR.md:3",
+    "source": "https://workspace.google.com/products/tasks/ (fetched live, HTTP 200)",
+    "logo_url": "https://play-lh.googleusercontent.com/CHgl9nsIJn7g-QeUk-08KGHk0baiEsK3buBTVnOpatdFfF5HFzgbiGliR1lt8jRv29sYJQ0HQlDmlz544oMdDQ (the official Google Tasks app icon from its Google Play listing, package com.google.android.apps.tasks; PNG 512x512, 27,599 bytes, fetched live and visually confirmed)"
+  }
+}
