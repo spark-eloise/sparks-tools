@@ -1,0 +1,16 @@
+{
+  "id": "c-taim",
+  "fields": {
+    "desc": "Bring personal notes, threads and tasks into the conversation through a Taim account: search and read context from threads, add notes to any accessible thread, create new threads, manage tasks, and set one-time or recurring reminders.",
+    "source": {
+      "label": "trytaim.com",
+      "url": "https://www.trytaim.com"
+    },
+    "logo_url": "https://www.trytaim.com/apple-touch-icon.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/taim/CONNECTOR.md:3",
+    "source": "https://www.trytaim.com (fetched live)",
+    "logo_url": "https://www.trytaim.com/apple-touch-icon.png (the site's own logo file)"
+  }
+}
