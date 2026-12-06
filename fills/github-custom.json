@@ -1,0 +1,11 @@
+{
+  "id": "c-github-custom",
+  "fields": {
+    "desc": "Direct calls to the GitHub REST API through a small helper, using the registered credential. It reads and writes repositories, issues and comments, merges pull requests and deletes branch refs on api.github.com.",
+    "logo_url": "https://github.githubassets.com/favicons/favicon.svg"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-connectors/custom.github/bin/gh-api:2-9 (the local doc CONNECTOR.md is an unfilled template, so the helper itself is the source)",
+    "logo_url": "https://github.githubassets.com/favicons/favicon.svg (GitHub's own site favicon, linked from github.com; SVG, 959 bytes, fetched live)"
+  }
+}

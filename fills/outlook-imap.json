@@ -1,0 +1,16 @@
+{
+  "id": "c-outlook-imap",
+  "fields": {
+    "desc": "Direct IMAP/SMTP access to Spark's own Outlook mailbox via OAuth2, independent of the Outlook connector. It lists folders, shows the newest messages, reads and searches mail, and sends via SMTP.",
+    "source": {
+      "label": "microsoft.com/microsoft-365/outlook",
+      "url": "https://www.microsoft.com/en-us/microsoft-365/outlook/email-and-calendar-software-microsoft-outlook"
+    },
+    "logo_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/43/09/fe430946-d278-144b-6ab1-d1e5c42acfc2/AppIcon-outlook.prod-0-0-1x_U007epad-0-1-0-0-0-85-220.png/512x512bb.png"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-connectors/custom.outlook-imap/connector.yaml:3 and ~/workspace/custom-connectors/custom.outlook-imap/bin/client.py:15-21",
+    "source": "https://www.microsoft.com/en-us/microsoft-365/outlook/email-and-calendar-software-microsoft-outlook (Microsoft's official Outlook page, fetched live)",
+    "logo_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/43/09/fe430946-d278-144b-6ab1-d1e5c42acfc2/AppIcon-outlook.prod-0-0-1x_U007epad-0-1-0-0-0-85-220.png/512x512bb.png (official Microsoft Outlook app icon, App Store artwork for app id 951937596, PNG 512x512)"
+  }
+}

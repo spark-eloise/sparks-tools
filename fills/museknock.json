@@ -1,0 +1,14 @@
+{
+  "id": "c-museknock",
+  "fields": {
+    "desc": "MuseKnock, an open-source project run here as a Cloudflare Worker that speaks MCP. Its inbox holds a message queue, registered chats and webhook sources, so events from devices and other chats can reach Spark.",
+    "source": {
+      "label": "github.com/Code-Hex/MuseKnock",
+      "url": "https://github.com/Code-Hex/MuseKnock"
+    }
+  },
+  "sources": {
+    "desc": "~/workspace/custom-connectors/custom.museknock/CONNECTOR.md:3 and :28",
+    "source": "https://github.com/Code-Hex/MuseKnock (fetched live, HTTP 200; named as the project's origin in CONNECTOR.md:3)"
+  }
+}

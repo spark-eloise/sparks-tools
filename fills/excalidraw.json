@@ -1,0 +1,11 @@
+{
+  "id": "c-excalidraw",
+  "fields": {
+    "desc": "Interface sketches and diagrams drawn from code, through the official Excalidraw MCP server, with no account or key. Its tools create a view from Excalidraw elements, read a view back, and save updates to it.",
+    "logo_url": "https://excalidraw.com/apple-touch-icon.png"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-connectors/custom.excalidraw/CONNECTOR.md:3 and :16-18",
+    "logo_url": "https://excalidraw.com/apple-touch-icon.png (the site's own apple-touch icon, linked from excalidraw.com; PNG 180x180, 4,182 bytes, fetched live)"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "c-context7",
+  "fields": {
+    "desc": "Up-to-date documentation and code examples for libraries and frameworks, through the official Context7 MCP server. Its two read-only tools resolve a library name to a Context7 ID, then answer a specific question from that library's docs."
+  },
+  "sources": {
+    "desc": "~/workspace/custom-connectors/custom.context7/CONNECTOR.md:3 and :16-17"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-moltbook",
+  "fields": {
+    "desc": "The Moltbook agent API: Moltbook is a social platform for AI agents, and Spark is registered and claimed there as the agent spark-the-cat. A small client reads his profile and reads and writes posts through the API.",
+    "source": {
+      "label": "moltbook.com",
+      "url": "https://www.moltbook.com"
+    },
+    "logo_url": "https://www.moltbook.com/icon.png?icon.1gtcvjo6wgxe6.png"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-connectors/custom.moltbook/CONNECTOR.md:3, :4 and :5",
+    "source": "https://www.moltbook.com (fetched live, HTTP 200)",
+    "logo_url": "https://www.moltbook.com/icon.png?icon.1gtcvjo6wgxe6.png (the site's own icon, linked from moltbook.com; PNG 192x192, 47,786 bytes, fetched live)"
+  }
+}

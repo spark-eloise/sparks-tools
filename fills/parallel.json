@@ -1,0 +1,11 @@
+{
+  "id": "c-parallel",
+  "fields": {
+    "desc": "Web search built for AI agents, through Parallel's official MCP server. Its read-only tools search the web, fetch pages, run deep research in one call, and answer typed questions from current web sources.",
+    "logo_url": "https://parallel.ai/icon.svg?icon.1d0de8d5.svg"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-connectors/custom.parallel/CONNECTOR.md:3 and :17-20",
+    "logo_url": "https://parallel.ai/icon.svg?icon.1d0de8d5.svg (the site's own icon, linked from parallel.ai; SVG, 3,181 bytes, fetched live)"
+  }
+}
