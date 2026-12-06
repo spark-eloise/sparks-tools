@@ -1,0 +1,11 @@
+{
+  "id": "s-custom-better-interface",
+  "fields": {
+    "desc": "Reviews a screen, flow or whole interface across accessibility, layout, writing, typography, color, UI polish and motion, and returns one ranked report.",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/better-interface/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/better-interface/SKILL.md (no schedule stated in the file)"
+  }
+}

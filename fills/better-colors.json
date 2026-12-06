@@ -1,0 +1,11 @@
+{
+  "id": "s-custom-better-colors",
+  "fields": {
+    "desc": "Builds and checks color systems by generating palettes, naming semantic tokens, converting between formats and measuring contrast.",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/better-colors/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/better-colors/SKILL.md (no schedule stated in the file)"
+  }
+}

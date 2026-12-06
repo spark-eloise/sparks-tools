@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-bookmark-manager",
+  "fields": {
+    "desc": "Build a bookmark system you will actually use: capture, tagging, retrieval, and regular pruning.",
+    "trigger": "When you ask for help because bookmarks pile up unfindable or you keep losing useful links",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/bookmark-manager/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/bookmark-manager/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/bookmark-manager/SKILL.md (no schedule stated in the file)"
+  }
+}

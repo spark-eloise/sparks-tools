@@ -1,0 +1,21 @@
+{
+  "id": "s-custom-build-dashboard",
+  "fields": {
+    "desc": "Build an interactive HTML dashboard with charts, filters, and tables.",
+    "trigger": "When you ask to create an executive overview, turn query results into a shareable report, or build a monitoring snapshot",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "/build-dashboard <description of dashboard> [data source]",
+        "does": "Build an interactive HTML dashboard with charts, filters, and tables",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/build-dashboard/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/build-dashboard/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/build-dashboard/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/build-dashboard/SKILL.md:16"
+  }
+}

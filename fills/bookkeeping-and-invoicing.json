@@ -1,0 +1,13 @@
+{
+  "id": "s-built-in-bookkeeping-and-invoicing",
+  "fields": {
+    "desc": "Reconcile business accounts, prepare and send invoices and follow up on payments, counting every transaction once against the books.",
+    "trigger": "When you ask to reconcile accounts, prepare or send an invoice, or follow up a payment",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/business-finance/skill.yaml:3",
+    "trigger": "/opt/muse/skills/business-finance/skill.yaml:3",
+    "freq": "/opt/muse/skills/business-finance/SKILL.md (no schedule stated in the file)"
+  }
+}

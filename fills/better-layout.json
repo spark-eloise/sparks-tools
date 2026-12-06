@@ -1,0 +1,11 @@
+{
+  "id": "s-custom-better-layout",
+  "fields": {
+    "desc": "Sets grouping, alignment, reading order, responsive structure and room for translated text, so a layout holds up when resized, translated or mirrored.",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/better-layout/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/better-layout/SKILL.md (no schedule stated in the file)"
+  }
+}

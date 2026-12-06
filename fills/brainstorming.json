@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-brainstorming",
+  "fields": {
+    "desc": "Use before any creative work: creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it.",
+    "trigger": "When you ask to create a feature, build a component, add functionality, or plan anything new",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/brainstorming/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/brainstorming/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/brainstorming/SKILL.md (no schedule stated in the file)"
+  }
+}

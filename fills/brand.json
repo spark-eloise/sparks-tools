@@ -1,0 +1,36 @@
+{
+  "id": "s-custom-brand",
+  "fields": {
+    "desc": "Brand voice, visual identity, messaging frameworks, asset management, and brand consistency.",
+    "trigger": "When you ask for branded content, tone of voice, marketing assets, brand compliance, or style guides",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "node scripts/inject-brand-context.cjs",
+        "does": "Extract brand context for prompt injection",
+        "example": "node scripts/inject-brand-context.cjs --json"
+      },
+      {
+        "cmd": "node scripts/sync-brand-to-tokens.cjs",
+        "does": "Sync brand-guidelines.md to design-tokens.json/css",
+        "example": null
+      },
+      {
+        "cmd": "node scripts/validate-asset.cjs <asset-path>",
+        "does": "Validate asset naming, size, format",
+        "example": null
+      },
+      {
+        "cmd": "node scripts/extract-colors.cjs --palette",
+        "does": "Extract and compare colors against palette",
+        "example": "node scripts/extract-colors.cjs <image-path>"
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/brand/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/brand/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/brand/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/brand/SKILL.md:31-43, 93-96"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "s-custom-brief",
+  "fields": {
+    "desc": "Generate contextual briefings for legal work: a daily summary, topic research, or incident response.",
+    "trigger": "When you ask for a daily legal scan, research on a legal question, or rapid context on a developing situation",
+    "freq": "On demand",
+    "source": {
+      "label": "github.com/anthropics/knowledge-work-plugins",
+      "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/brief"
+    },
+    "commands": [
+      {
+        "cmd": "/brief daily",
+        "does": "Morning brief of legal-relevant items",
+        "example": null
+      },
+      {
+        "cmd": "/brief topic [query]",
+        "does": "Research brief on a specific legal question",
+        "example": null
+      },
+      {
+        "cmd": "/brief incident [topic]",
+        "does": "Rapid brief on a developing situation",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/brief/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/brief/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/brief/SKILL.md (no schedule stated in the file)",
+    "source": "~/workspace/custom-skills/brief/SKILL.md:8",
+    "commands": "~/workspace/custom-skills/brief/SKILL.md:22-24"
+  }
+}

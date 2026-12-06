@@ -1,0 +1,9 @@
+{
+  "id": "s-custom-box-vault-stewardship",
+  "fields": {
+    "freq": "On demand"
+  },
+  "sources": {
+    "freq": "~/workspace/custom-skills/box_vault_stewardship/SKILL.md (no schedule stated in the file)"
+  }
+}

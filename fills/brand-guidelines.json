@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-brand-guidelines",
+  "fields": {
+    "desc": "Applies Anthropic's official brand colors and typography to artifacts that may benefit from Anthropic's look-and-feel.",
+    "trigger": "When you ask to apply brand colors, style guidelines, visual formatting, or company design standards",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/brand-guidelines/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/brand-guidelines/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/brand-guidelines/SKILL.md (no schedule stated in the file)"
+  }
+}

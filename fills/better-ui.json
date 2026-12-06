@@ -1,0 +1,11 @@
+{
+  "id": "s-custom-better-ui",
+  "fields": {
+    "desc": "Polishes surfaces and icons with exact values for border radius, optical alignment, shadows and icon states.",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/better-ui/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/better-ui/SKILL.md (no schedule stated in the file)"
+  }
+}
