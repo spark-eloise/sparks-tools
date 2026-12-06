@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-architecture",
+  "fields": {
+    "desc": "Create or evaluate an architecture decision record (ADR), documenting a design decision with trade-offs and consequences.",
+    "trigger": "Use when choosing between technologies, documenting a design decision, or designing a new component",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/plugin-engineering-architecture/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/plugin-engineering-architecture/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/plugin-engineering-architecture/SKILL.md (no schedule stated in the file)"
+  }
+}

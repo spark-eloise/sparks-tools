@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-deploy-checklist",
+  "fields": {
+    "desc": "A pre-deployment verification checklist.",
+    "trigger": "Use when about to ship a release, deploying with migrations or feature flags, or verifying CI before production",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/plugin-engineering-deploy-checklist/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/plugin-engineering-deploy-checklist/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/plugin-engineering-deploy-checklist/SKILL.md (no schedule stated in the file)"
+  }
+}

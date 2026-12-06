@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-android-design-guidelines",
+  "fields": {
+    "desc": "Material Design 3 and Android platform guidelines: building Android apps with Jetpack Compose or XML layouts, implementing Material You, navigation, or accessibility.",
+    "trigger": "When you ask to build an Android app or work on Android UI, Compose components, dynamic color, or Material Design",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/platform-design-android/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/platform-design-android/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/platform-design-android/SKILL.md (no schedule stated in the file)"
+  }
+}

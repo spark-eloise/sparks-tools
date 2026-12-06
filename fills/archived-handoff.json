@@ -1,0 +1,11 @@
+{
+  "id": "s-archived-handoff",
+  "fields": {
+    "desc": "Compact the current conversation into a handoff document for another agent to pick up.",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/handoff-mattpocock/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/handoff-mattpocock/SKILL.md (no schedule stated in the file)"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "s-archived-zapier",
+  "fields": {
+    "desc": "Connect Muse to actions across apps through Zapier's official MCP server.",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "zapier status",
+        "does": "Check the connection status; the file says to start with this",
+        "example": null
+      },
+      {
+        "cmd": "zapier authorize-url",
+        "does": "Get the connect URL to share with the user when status reports not_connected",
+        "example": null
+      },
+      {
+        "cmd": "zapier list-tools",
+        "does": "Inspect the live provider catalogue and schemas",
+        "example": null
+      },
+      {
+        "cmd": "zapier call-tool --name <tool> --arguments-json '<json-object>'",
+        "does": "Call an advertised Zapier tool",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/zapier/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/zapier/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills-archive/zapier/SKILL.md:9-11, :18 and :22"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "s-custom-design-taste-frontend",
+  "fields": {
+    "desc": "The anti-slop frontend skill: builds professional company websites with plain copy in a voice of its own, one design system, real photographs and real product UI, and a checker and finish gate that enforce it in a real browser.",
+    "trigger": "When you ask to build, design, redesign, restyle, polish, or review a landing page or product or SaaS site",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "node <skill>/scripts/gate.mjs --start index.html --kind <kind> --category \"<what is sold>\" --primary \"<main action>\"",
+        "does": "Arm the finish gate before any page exists, recording the page kind, what is sold, and the main action",
+        "example": null
+      },
+      {
+        "cmd": "node <skill>/scripts/start.mjs deal --page <kind> --trade <trade> --history .taste-skill/history.json",
+        "does": "Deal three palettes made for the trade and three pairings; take the first",
+        "example": null
+      },
+      {
+        "cmd": "node <skill>/scripts/moments.mjs pick --page <kind> --count 1|2 --fits section,statement --photo",
+        "does": "Pick one or two dealt moments for the page",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/taste-skill/SKILL.md:4-13",
+    "trigger": "~/workspace/custom-skills/taste-skill/SKILL.md:9-13",
+    "freq": "~/workspace/custom-skills/taste-skill/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/taste-skill/SKILL.md:172, 200-203"
+  }
+}

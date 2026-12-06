@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-debug",
+  "fields": {
+    "desc": "A structured debugging session: reproduce, isolate, diagnose, and fix.",
+    "trigger": "Trigger with an error message or stack trace, when something broke after a deploy, or behavior diverges from expected",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/plugin-engineering-debug/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/plugin-engineering-debug/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/plugin-engineering-debug/SKILL.md (no schedule stated in the file)"
+  }
+}
