@@ -1,0 +1,11 @@
+{
+  "id": "s-custom-game-design",
+  "fields": {
+    "desc": "Game design principles: GDD structure, balancing, player psychology and progression.",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/game-design/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/game-design/SKILL.md (no schedule stated in the file)"
+  }
+}

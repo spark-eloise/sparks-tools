@@ -1,0 +1,9 @@
+{
+  "id": "s-custom-game-rule-playtesting",
+  "fields": {
+    "freq": "On demand"
+  },
+  "sources": {
+    "freq": "~/workspace/custom-skills/game_rule_playtesting/SKILL.md (no schedule stated in the file)"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-gamma",
+  "fields": {
+    "desc": "Create, edit and export Gamma presentations, slide decks and documents, and read their comments and viewer analytics.",
+    "source": {
+      "label": "gamma.app",
+      "url": "https://gamma.app"
+    },
+    "logo_url": "https://static.gamma.app/favicons/favicon_dark.svg"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/gamma/CONNECTOR.md:3",
+    "source": "https://gamma.app (the homepage returned 403 to this machine's curl, but its official favicon file on static.gamma.app was fetched live, HTTP 200)",
+    "logo_url": "https://static.gamma.app/favicons/favicon_dark.svg (the site's own favicon, linked from gamma.app; SVG viewBox 0 0 192 192, 2,100 bytes, no scripts, handlers or outside references, verified live)"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-gateway-workers",
+  "fields": {
+    "desc": "Build, debug, or review Cloudflare Workers invoked by the Forward action in Gateway HTTP policies, including the GatewayMiddleware entrypoint, Gateway types, context, and continuation.",
+    "trigger": "When you ask to build, debug, or review a Cloudflare Worker invoked by Gateway's Forward action",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/gateway-workers/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/gateway-workers/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/gateway-workers/SKILL.md (no schedule stated in the file)"
+  }
+}

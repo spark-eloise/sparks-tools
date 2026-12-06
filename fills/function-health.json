@@ -1,0 +1,16 @@
+{
+  "id": "c-function-health",
+  "fields": {
+    "desc": "Read lab biomarker observations and clinician consultation notes from Function Health through its FHIR API. It only reads.",
+    "source": {
+      "label": "functionhealth.com",
+      "url": "https://www.functionhealth.com"
+    },
+    "logo_url": "https://www.functionhealth.com/_sanity/images/bmk2ab2m/production/0507877706a9faa844c1456cad6c16229fa565a0-256x256.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/function_health/CONNECTOR.md:3",
+    "source": "https://www.functionhealth.com (fetched live, HTTP 200)",
+    "logo_url": "https://www.functionhealth.com/_sanity/images/bmk2ab2m/production/0507877706a9faa844c1456cad6c16229fa565a0-256x256.png (the site's own apple-touch-icon, linked from functionhealth.com; PNG 256x256, 4,831 bytes, verified live)"
+  }
+}

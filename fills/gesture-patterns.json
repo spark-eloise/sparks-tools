@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-gesture-patterns",
+  "fields": {
+    "desc": "Design gesture interactions for touch and pointer, including swipe, drag and long-press, and their discoverability.",
+    "trigger": "When you ask to design an interaction whose input is gestural",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/gesture-patterns/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/gesture-patterns/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/gesture-patterns/SKILL.md (no schedule stated in the file)"
+  }
+}

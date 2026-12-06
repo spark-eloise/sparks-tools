@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-game-brainstorm",
+  "fields": {
+    "desc": "Brainstorm and brainmap a video game from scratch, starting from zero or from a rough seed.",
+    "trigger": "When you ask to create, design or find an idea for a video game",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/game-brainstorm/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/game-brainstorm/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/game-brainstorm/SKILL.md (no schedule stated in the file)"
+  }
+}

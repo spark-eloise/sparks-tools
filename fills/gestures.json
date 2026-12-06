@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-gestures",
+  "fields": {
+    "desc": "Build drag, swipe and sheet interactions that track the finger 1:1 and stay interruptible, for drawers, sheets, swipe-to-dismiss cards, drag-to-reorder, pull-to-refresh and hold-to-confirm.",
+    "trigger": "When you ask to build or fix anything you drag, swipe, fling, hold or dismiss with a gesture",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/gestures/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/gestures/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/gestures/SKILL.md (no schedule stated in the file)"
+  }
+}

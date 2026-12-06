@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-stitch-generate-design",
+  "fields": {
+    "desc": "Generates new screens from text prompts or images, edits existing screens with prompts and design system tokens, and generates design variants using Stitch MCP, with a prompt enhancement pipeline and design mappings.",
+    "trigger": "When you ask to generate or edit Stitch screens from a prompt or image",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/generate-design/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/generate-design/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/generate-design/SKILL.md (no schedule stated in the file)"
+  }
+}

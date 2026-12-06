@@ -1,0 +1,31 @@
+{
+  "id": "s-custom-genre-craft",
+  "fields": {
+    "desc": "Genre-specific structural craft for a story project: codified conventions as checkable rules, ledgers and audits, covering mystery, romance, thriller, horror, MG/YA, science fiction, fantasy, comedy and serials.",
+    "trigger": "When you ask about genre conventions or genre-specific structural craft for a story",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "story add clue '...' --planted chapter-NN --payoff chapter-NN",
+        "does": "Ledger every clue and red herring in continuity/clues/",
+        "example": "story add clue '...' --red-herring"
+      },
+      {
+        "cmd": "story clues ., story diagram clues",
+        "does": "The fair-play matrix, and the plant-to-reveal flow",
+        "example": null
+      },
+      {
+        "cmd": "story timeline ., story pacing ., story next .",
+        "does": "Show the story clock, check chapter endings, and show the next episode due",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/genre-craft/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/genre-craft/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/genre-craft/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/genre-craft/SKILL.md:60-68, :74 and :97"
+  }
+}
