@@ -1,0 +1,59 @@
+name: Update Spark's Tools
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'fills/*.json'
+      - 'patches/**'
+      - 'scripts/**'
+      - '.github/workflows/update.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Get the page and apply patches
+        run: bash scripts/prepare.sh
+
+      - name: Merge fills (downloads logos, checks every field)
+        run: python3 scripts/merge_fills.py
+
+      - name: Build dist/index.html
+        run: python3 scripts/build.py
+
+      - name: Test at 4 screen sizes
+        run: |
+          npm install --no-save --no-audit --no-fund playwright@1
+          npx playwright install --with-deps chromium
+          node scripts/check.js
+
+      - name: Save the result
+        run: |
+          git config user.name "sparks-tools-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A page.html data.json dist assets fills patches
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+          else
+            git commit -m "Update Spark's Tools (merged fills, rebuilt, tested)"
+            git push
+          fi
