@@ -1,0 +1,16 @@
+{
+  "id": "s-custom-agentflow",
+  "fields": {
+    "desc": "Orchestrate autonomous AI development pipelines through a Kanban board (Asana, GitHub Projects, Linear), with multi-worker dispatch, quality gates, adversarial review, and per-task cost tracking.",
+    "freq": "Every 15 minutes (crontab-driven one-shot sweep)",
+    "source": {
+      "label": "github.com/UrRhb/agentflow",
+      "url": "https://github.com/UrRhb/agentflow"
+    }
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/agentflow/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/agentflow/SKILL.md:35",
+    "source": "~/workspace/custom-skills/agentflow/SKILL.md:205"
+  }
+}

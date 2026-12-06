@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-agent-management",
+  "fields": {
+    "desc": "Manage fleets of local AI agents: lifecycle, monitoring, task assignment, and resource control.",
+    "trigger": "When you ask to run multiple CLI agents via an orchestrator like AI Maestro",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/agent-management/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/agent-management/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/agent-management/SKILL.md (no schedule stated in the file)"
+  }
+}

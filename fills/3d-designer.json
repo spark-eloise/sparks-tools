@@ -1,0 +1,11 @@
+{
+  "id": "s-custom-3d-designer",
+  "fields": {
+    "desc": "Create 3D visuals with modeling, texturing, lighting, rendering, and optimization for web and product.",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/3d-designer/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/3d-designer/SKILL.md (no schedule stated in the file)"
+  }
+}

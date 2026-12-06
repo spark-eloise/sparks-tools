@@ -1,0 +1,21 @@
+{
+  "id": "s-custom-accessibility-review",
+  "fields": {
+    "desc": "Run a WCAG 2.1 AA accessibility audit on a design or page, covering contrast, keyboard navigation, touch targets, and screen reader behavior.",
+    "trigger": "When you ask to \"audit accessibility\", \"check a11y\", or ask \"is this accessible?\" before handoff",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "/accessibility-review $ARGUMENTS",
+        "does": "Audit a design or page for WCAG 2.1 AA accessibility compliance",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/accessibility-review/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/accessibility-review/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/accessibility-review/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/accessibility-review/SKILL.md:16"
+  }
+}

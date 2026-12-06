@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-affinity-diagram",
+  "fields": {
+    "desc": "Cluster many qualitative data points into themes and insight statements.",
+    "trigger": "When you ask to synthesise qualitative data across multiple sessions or sources",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/affinity-diagram/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/affinity-diagram/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/affinity-diagram/SKILL.md (no schedule stated in the file)"
+  }
+}

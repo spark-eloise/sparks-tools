@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-accessibility-test-plan",
+  "fields": {
+    "desc": "Plan accessibility testing: assistive technologies, participant criteria, WCAG coverage, and session protocol.",
+    "trigger": "When you ask to plan accessibility testing with real assistive-technology users",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/accessibility-test-plan/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/accessibility-test-plan/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/accessibility-test-plan/SKILL.md (no schedule stated in the file)"
+  }
+}

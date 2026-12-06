@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-aesthetic-usability",
+  "fields": {
+    "desc": "Apply the Aesthetic-Usability Effect: polished, consistent interfaces are perceived as more usable and forgive minor friction.",
+    "trigger": "When you ask to justify visual polish or diagnose why a functional design tests badly",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/aesthetic-usability/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/aesthetic-usability/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/aesthetic-usability/SKILL.md (no schedule stated in the file)"
+  }
+}

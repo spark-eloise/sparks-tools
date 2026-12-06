@@ -1,0 +1,31 @@
+{
+  "id": "s-archived-agents-sdk",
+  "fields": {
+    "desc": "Build, debug, or review Cloudflare Agents SDK applications using the agents package.",
+    "trigger": "When you ask to build, debug, or review a Cloudflare Agents SDK application",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "npm ls agents",
+        "does": "Verify installation: should show agents package",
+        "example": null
+      },
+      {
+        "cmd": "npm install agents",
+        "does": "Install the agents package if not installed",
+        "example": null
+      },
+      {
+        "cmd": "npm install agents @cloudflare/ai-chat ai @ai-sdk/react",
+        "does": "Install the packages for chat agents",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/agents-sdk/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/agents-sdk/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/agents-sdk/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills-archive/agents-sdk/SKILL.md:76"
+  }
+}

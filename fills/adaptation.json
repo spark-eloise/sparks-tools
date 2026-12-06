@@ -1,0 +1,36 @@
+{
+  "id": "s-custom-adaptation",
+  "fields": {
+    "desc": "Turn a story project into another form or language: an audiobook narration script, screenplay, picture book, comic script, interactive edition, or translation.",
+    "trigger": "When you ask to make an audiobook, adapt to a screenplay, or turn a book into another form or language",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "story build . --format narration --out adaptations/audiobook/narration-script.md",
+        "does": "Build an audiobook narration script from the story project",
+        "example": null
+      },
+      {
+        "cmd": "story reindex .",
+        "does": "Rebuild the story registries (CLI maintenance, run after changes)",
+        "example": null
+      },
+      {
+        "cmd": "story wordcount . --write",
+        "does": "Record word counts (CLI maintenance, run after changes)",
+        "example": null
+      },
+      {
+        "cmd": "story check .",
+        "does": "Check the story project (CLI maintenance, run after changes)",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/adaptation/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/adaptation/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/adaptation/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/adaptation/SKILL.md:77, 243-246"
+  }
+}

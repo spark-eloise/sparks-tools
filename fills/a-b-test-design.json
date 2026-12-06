@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-a-b-test-design",
+  "fields": {
+    "desc": "Design an A/B experiment: hypothesis, variants, primary metric, and sample size, with statistical rigor.",
+    "trigger": "When you ask to design an A/B test for a change that can be measured quantitatively at scale",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/a-b-test-design/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/a-b-test-design/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/a-b-test-design/SKILL.md (no schedule stated in the file)"
+  }
+}

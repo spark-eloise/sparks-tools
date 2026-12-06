@@ -1,0 +1,14 @@
+{
+  "id": "s-custom-agent-self-scheduling",
+  "fields": {
+    "desc": "Schedule AI agent runs with cron, loops, or external clocks while avoiding unsafe tight autonomous timers.",
+    "source": {
+      "label": "github.com/davidondrej/skills",
+      "url": "https://github.com/davidondrej/skills"
+    }
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/agent-self-scheduling/SKILL.md:3",
+    "source": "~/workspace/custom-skills/agent-self-scheduling/SKILL.md:7"
+  }
+}

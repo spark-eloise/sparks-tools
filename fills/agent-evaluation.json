@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-agent-evaluation",
+  "fields": {
+    "desc": "Evaluate agent behavior with versioned cases and explicit verifiers.",
+    "trigger": "When you ask to compare agent or prompt changes, reproduce failures, or run agent regression tests",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/agent-evaluation/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/agent-evaluation/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/agent-evaluation/SKILL.md (no schedule stated in the file)"
+  }
+}

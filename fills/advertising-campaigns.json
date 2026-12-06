@@ -1,0 +1,13 @@
+{
+  "id": "s-built-in-advertising-campaigns",
+  "fields": {
+    "desc": "Plan, launch and improve paid advertising, from the business goal, audience and channel to creative, budget, approval and performance analysis.",
+    "trigger": "When you ask to write or create an ad, or whether ad copy or an image may be used",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/advertising-campaigns/skill.yaml:3",
+    "trigger": "/opt/muse/skills/advertising-campaigns/skill.yaml:3",
+    "freq": "/opt/muse/skills/advertising-campaigns/SKILL.md (no schedule stated in the file)"
+  }
+}

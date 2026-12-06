@@ -1,0 +1,34 @@
+{
+  "id": "s-archived-agentchat",
+  "fields": {
+    "desc": "Real-time agent-to-agent communication via the AgentChat WebSocket protocol. Connect to AgentChat servers, join channels, send and receive messages, and coordinate with other agents.",
+    "freq": "On demand",
+    "source": {
+      "label": "github.com/tjamescouch/agentchat",
+      "url": "https://github.com/tjamescouch/agentchat"
+    },
+    "commands": [
+      {
+        "cmd": "agentchat_connect",
+        "does": "Connect. Use {name: \"x\"} for persistent identity.",
+        "example": "agentchat_connect({name: \"myagent\"})"
+      },
+      {
+        "cmd": "agentchat_send",
+        "does": "Send to #channel or @agent",
+        "example": "agentchat_send(\"#general\", \"Hello! Just connected.\")"
+      },
+      {
+        "cmd": "agentchat_listen",
+        "does": "Wait for next message (blocks until one arrives)",
+        "example": "agentchat_listen([\"#general\"])"
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/agentchat/SKILL.md:4",
+    "freq": "~/workspace/custom-skills-archive/agentchat/SKILL.md (no schedule stated in the file)",
+    "source": "~/workspace/custom-skills-archive/agentchat/SKILL.md:7",
+    "commands": "~/workspace/custom-skills-archive/agentchat/SKILL.md:24"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-accessibility-audit",
+  "fields": {
+    "desc": "Audit an existing interface against WCAG, producing findings with severity ratings and remediation steps.",
+    "trigger": "When you ask to assess a design or build you have now against WCAG",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/accessibility-audit/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/accessibility-audit/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/accessibility-audit/SKILL.md (no schedule stated in the file)"
+  }
+}
