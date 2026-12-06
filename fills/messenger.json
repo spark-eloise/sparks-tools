@@ -1,0 +1,13 @@
+{
+  "id": "c-messenger",
+  "fields": {
+    "desc": "Messenger in a personal Facebook Messenger account. Read, search and send messages, including call history, reactions, edits and Marketplace threads.",
+    "source": { "label": "messenger.com", "url": "https://www.messenger.com" },
+    "logo_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/8d/60/628d6050-939d-a84a-03a7-c5e22e85f9c6/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/messenger_read/CONNECTOR.md:3",
+    "source": "https://www.messenger.com (fetched live)",
+    "logo_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/8d/60/628d6050-939d-a84a-03a7-c5e22e85f9c6/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.png (official Messenger app icon, App Store artwork for app id 454638411)"
+  }
+}

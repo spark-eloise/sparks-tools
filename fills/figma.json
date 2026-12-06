@@ -1,0 +1,13 @@
+{
+  "id": "c-figma",
+  "fields": {
+    "desc": "Figma through its official MCP server for the connected account. Read designs and design systems, download assets, inspect FigJam boards, and make the reviewed changes the tools allow.",
+    "source": { "label": "figma.com", "url": "https://www.figma.com" },
+    "logo_url": "https://static.figma.com/app/icon/2/favicon.svg"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/figma/CONNECTOR.md:3",
+    "source": "https://www.figma.com (fetched live)",
+    "logo_url": "https://static.figma.com/app/icon/2/favicon.svg (the site's own icon, linked from figma.com)"
+  }
+}
