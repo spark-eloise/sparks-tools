@@ -40,6 +40,8 @@ jobs:
         run: |
           bash -n scripts/prepare.sh
           node --check scripts/check.js
+          node --check .github/scripts/metadata.js
+          node .github/scripts/metadata.test.js
 
       - name: Check that data.json and every fill are valid JSON
         run: |
