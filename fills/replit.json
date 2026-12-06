@@ -1,0 +1,16 @@
+{
+  "id": "c-replit",
+  "fields": {
+    "desc": "Find, create, update and publish the user's Replit apps through Replit's official MCP server.",
+    "source": {
+      "label": "replit.com",
+      "url": "https://replit.com"
+    },
+    "logo_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/ae/13/b6ae1306-05cc-af18-faf9-e6fa456a5348/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/512x512bb.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/replit/CONNECTOR.md:3",
+    "source": "https://replit.com (fetched live)",
+    "logo_url": "App Store artwork for the official Replit app (iTunes lookup, 'Replit: AI for Work', trackId 1614022293), PNG version of artworkUrl512: PNG, 512x512, 10,147 bytes, verified live"
+  }
+}

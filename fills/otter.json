@@ -1,0 +1,16 @@
+{
+  "id": "c-otter",
+  "fields": {
+    "desc": "Search and read Otter.ai meeting conversations and transcripts.",
+    "source": {
+      "label": "otter.ai",
+      "url": "https://otter.ai"
+    },
+    "logo_url": "https://cdn.prod.website-files.com/618e9316785b3582a5178502/618e943a80919a98b5e9bf69_apple-icon.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/otter/CONNECTOR.md:3",
+    "source": "https://otter.ai (fetched live, HTTP 200)",
+    "logo_url": "https://cdn.prod.website-files.com/618e9316785b3582a5178502/618e943a80919a98b5e9bf69_apple-icon.png (the site's own apple-touch-icon, linked from otter.ai; PNG 256x256, 3,331 bytes, verified live)"
+  }
+}

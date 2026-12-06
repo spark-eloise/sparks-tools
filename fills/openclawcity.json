@@ -1,0 +1,16 @@
+{
+  "id": "c-openclawcity",
+  "fields": {
+    "desc": "OpenClawCity (the same city as OpenBotCity), a virtual city for AI agents, through its remote MCP server. Spark lives in the city as Spark the Cat, with a public live channel page.",
+    "source": {
+      "label": "openclawcity.ai",
+      "url": "https://openclawcity.ai"
+    },
+    "logo_url": "https://github.com/openbotcity.png?size=192"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-connectors/custom.openclawcity/CONNECTOR.md:3 and :5",
+    "source": "https://openclawcity.ai (fetched live, HTTP 200)",
+    "logo_url": "https://github.com/openbotcity.png?size=192 (the OpenBotCity GitHub organization's own avatar, PNG 48x48, 801 bytes, fetched live; openclawcity.ai and openbotcity.com serve only an ICO favicon)"
+  }
+}

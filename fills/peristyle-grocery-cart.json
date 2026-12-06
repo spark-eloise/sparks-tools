@@ -1,0 +1,16 @@
+{
+  "id": "c-peristyle-grocery-cart",
+  "fields": {
+    "desc": "Peristyle Grocery Cart turns recipes and meal plans into a grocery cart from Muse: find recipes, match their ingredients to products at Kroger or Walmart, keep track of your pantry and preferences, and build your cart.",
+    "source": {
+      "label": "peristyle.io",
+      "url": "https://peristyle.io"
+    },
+    "logo_url": "https://peristyle.io/favicon_io/apple-touch-icon.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/peristyle_grocery_cart/CONNECTOR.md:3",
+    "source": "https://peristyle.io (fetched live)",
+    "logo_url": "https://peristyle.io/favicon_io/apple-touch-icon.png (the site's own logo file)"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-trust-will",
+  "fields": {
+    "desc": "Check the connection and estate-plan status of the user's Trust & Will account.",
+    "source": {
+      "label": "trustandwill.com",
+      "url": "https://trustandwill.com"
+    },
+    "logo_url": "https://d15repwykl7r2z.cloudfront.net/branding/apple-touch-icon-180x180.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/trustandwill/CONNECTOR.md:3",
+    "source": "https://trustandwill.com (fetched live, HTTP 200)",
+    "logo_url": "https://d15repwykl7r2z.cloudfront.net/branding/apple-touch-icon-180x180.png (the site's own apple-touch icon, linked from trustandwill.com; PNG, 180x180, 17,807 bytes, verified live)"
+  }
+}
