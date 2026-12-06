@@ -1,0 +1,31 @@
+{
+  "id": "s-custom-find-skills",
+  "fields": {
+    "desc": "Help discover and install agent skills from the open agent skills ecosystem, for functionality that might exist as an installable skill.",
+    "trigger": "When you ask how to do something, or whether a skill exists for it",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "npx skills find [query] [--owner <owner>]",
+        "does": "Search for skills interactively or by keyword, optionally scoped to a GitHub owner",
+        "example": "npx skills find react performance"
+      },
+      {
+        "cmd": "npx skills add <package>",
+        "does": "Install a skill from GitHub or other sources",
+        "example": "npx skills add vercel-labs/agent-skills@react-best-practices"
+      },
+      {
+        "cmd": "npx skills update",
+        "does": "Update all installed skills",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/find-skills/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/find-skills/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/find-skills/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/find-skills/SKILL.md:27-29 (key commands), examples :61 and :90"
+  }
+}

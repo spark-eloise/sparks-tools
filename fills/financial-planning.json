@@ -1,0 +1,13 @@
+{
+  "id": "s-built-in-financial-planning",
+  "fields": {
+    "desc": "Build a budget, test whether a purchase is affordable or plan debt repayment from reconciled spending, balances and due dates.",
+    "trigger": "When you ask to build a budget, test whether a purchase is affordable, or plan debt repayment",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/financial-planning/skill.yaml:3",
+    "trigger": "/opt/muse/skills/financial-planning/skill.yaml:3",
+    "freq": "/opt/muse/skills/financial-planning/SKILL.md (no schedule stated in the file)"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-fitts-law",
+  "fields": {
+    "desc": "Apply Fitts's Law, where target acquisition time depends on size and distance, to size and position controls so they are fast and accurate to reach.",
+    "trigger": "When you ask to size and position controls, especially for touch",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/fitts-law/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/fitts-law/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/fitts-law/SKILL.md (no schedule stated in the file)"
+  }
+}

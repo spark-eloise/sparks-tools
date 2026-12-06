@@ -1,0 +1,31 @@
+{
+  "id": "s-custom-feedback-triage",
+  "fields": {
+    "desc": "Collect, reconcile and act on external reader feedback for a story project: hold revision until the round is complete, synthesize findings into a decision record with a readiness verdict, and hand off a concrete revision plan.",
+    "trigger": "When you ask to process beta or alpha reader feedback, or send a draft to readers",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "gh issue list --label manuscript-note --state open --json number,title,body,author",
+        "does": "Fetch reader notes filed through the issue form",
+        "example": null
+      },
+      {
+        "cmd": "story snapshot feedback-round-{N} --path .",
+        "does": "Take a snapshot for a project without git, or when the user declined the commit",
+        "example": null
+      },
+      {
+        "cmd": "story compare . --ref <round-tag> --anchor '<label>'",
+        "does": "Map an old paragraph label to the current text",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/feedback-triage/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/feedback-triage/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/feedback-triage/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/feedback-triage/SKILL.md:71, :121 and :249-250"
+  }
+}

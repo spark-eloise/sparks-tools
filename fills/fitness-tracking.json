@@ -1,0 +1,13 @@
+{
+  "id": "s-built-in-fitness-tracking",
+  "fields": {
+    "desc": "Review activity, sleep, recovery and body measurements over time against the user's goals, using comparable data from their devices and apps.",
+    "trigger": "When you ask to review activity, sleep, recovery or body measurements over time",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/fitness-tracking/skill.yaml:3",
+    "trigger": "/opt/muse/skills/fitness-tracking/skill.yaml:3",
+    "freq": "/opt/muse/skills/fitness-tracking/SKILL.md (no schedule stated in the file)"
+  }
+}

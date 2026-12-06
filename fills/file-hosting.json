@@ -1,0 +1,21 @@
+{
+  "id": "s-built-in-file-hosting",
+  "fields": {
+    "desc": "Put a file where the right people can open it and return a safe link, with or without a storage account.",
+    "trigger": "When you ask to put a file where the right people can open it and return a safe link",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "/opt/hatch/bin/remote-storage delete-file --url URL",
+        "does": "Remove a Muse built-in storage link early",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/file-hosting/skill.yaml:3",
+    "trigger": "/opt/muse/skills/file-hosting/skill.yaml:3",
+    "freq": "/opt/muse/skills/file-hosting/SKILL.md (no schedule stated in the file)",
+    "commands": "/opt/muse/skills/file-hosting/SKILL.md:9"
+  }
+}

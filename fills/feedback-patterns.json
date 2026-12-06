@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-feedback-patterns",
+  "fields": {
+    "desc": "Design confirmations, status updates and notifications that tell users an action registered, communicate status and guide next steps.",
+    "trigger": "When you ask to design feedback for a system that must acknowledge success or change",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/feedback-patterns/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/feedback-patterns/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/feedback-patterns/SKILL.md (no schedule stated in the file)"
+  }
+}

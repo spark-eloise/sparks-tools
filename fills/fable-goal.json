@@ -1,0 +1,26 @@
+{
+  "id": "s-custom-fable-goal",
+  "fields": {
+    "desc": "Convert a rambling description of a desired outcome into one polished, autonomous /goal prompt ready to paste into a fresh session. The output is a single copy-paste prompt, never the build itself.",
+    "trigger": "When you ask to turn a ramble about something you want made into a goal prompt",
+    "freq": "On demand",
+    "source": {
+      "label": "github.com/duncan-buildroom/freeskills",
+      "url": "https://github.com/duncan-buildroom/freeskills"
+    },
+    "commands": [
+      {
+        "cmd": "python3 scripts/goal_prompt_self_check.py -",
+        "does": "Checks the mechanically checkable subset of a draft goal prompt, with the draft on stdin; exit 0 means those checks pass",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/fable-goal/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/fable-goal/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/fable-goal/SKILL.md (no schedule stated in the file)",
+    "source": "~/workspace/custom-skills/fable-goal/SKILL.md:79",
+    "commands": "~/workspace/custom-skills/fable-goal/SKILL.md:54; source :79 (derived from duncan-buildroom/freeskills)"
+  }
+}

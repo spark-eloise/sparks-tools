@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-experience-map",
+  "fields": {
+    "desc": "Map the full ecosystem of touchpoints, channels and relationships across a service, at a systems level.",
+    "trigger": "When you ask to map an experience that spans more than one product",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/experience-map/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/experience-map/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/experience-map/SKILL.md (no schedule stated in the file)"
+  }
+}

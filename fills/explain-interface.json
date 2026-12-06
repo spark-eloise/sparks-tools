@@ -1,0 +1,11 @@
+{
+  "id": "s-custom-explain-interface",
+  "fields": {
+    "desc": "Explain how a website, a visual effect or an animation was built, from a live URL or a screenshot.",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/explain-interface/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/explain-interface/SKILL.md (no schedule stated in the file)"
+  }
+}

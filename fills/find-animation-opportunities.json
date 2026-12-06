@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-find-animation-opportunities",
+  "fields": {
+    "desc": "Search a codebase or UI for places that do not animate but should, and reject everything that should not. It is read-only: it proposes motion with exact values and does not implement it.",
+    "trigger": "When you ask what could be animated here, or to make this feel more alive",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/find-animation-opportunities/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/find-animation-opportunities/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/find-animation-opportunities/SKILL.md (no schedule stated in the file)"
+  }
+}

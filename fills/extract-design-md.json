@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-stitch-extract-design-md",
+  "fields": {
+    "desc": "Extracts a comprehensive design system (DESIGN.md) directly from frontend source code in any web framework, analyzing component files, stylesheets, Tailwind configs, theme definitions, and design tokens.",
+    "trigger": "When you ask to reverse-engineer a design system from a codebase or extract design tokens",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/extract-design-md/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/extract-design-md/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/extract-design-md/SKILL.md (no schedule stated in the file)"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "s-custom-stitch-extract-static-html",
+  "fields": {
+    "desc": "Extracts self-contained static HTML from a built web application or React components by inlining CSS and images.",
+    "trigger": "When you ask to save the HTML, mock a view, capture a UI state, or prepare assets for Stitch upload",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "npx tsx <SKILL_DIR>/scripts/snapshot.ts --url http://localhost:5173 --output .stitch/home.html --wait 2000",
+        "does": "Run the snapshot script (Strategy A: Puppeteer snapshot)",
+        "example": "npx tsx <SKILL_DIR>/scripts/snapshot.ts --url http://localhost:5173/pricing --output .stitch/pricing.html --wait 2000"
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/extract-static-html/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/extract-static-html/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/extract-static-html/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/extract-static-html/SKILL.md:61"
+  }
+}
