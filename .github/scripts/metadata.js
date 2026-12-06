@@ -135,7 +135,9 @@ async function fixItem({ github, owner, repo, core, number, action = '', eventLa
       else core.warning(`#${number}: no box ticked in Type of Change, so no label was added.`);
     }
   } else {
-    const plan = planType({ type: item.type && item.type.name, labels, body: item.body, action, eventLabel });
+    // Labels set when the issue is created also send 'labeled' events: those are not a newer choice.
+    const fresh = now - new Date(item.created_at) < 120 * 1000;
+    const plan = planType({ type: item.type && item.type.name, labels, body: item.body, action: fresh ? '' : action, eventLabel });
     if (plan.setType) { await github.request('PATCH /repos/{owner}/{repo}/issues/{issue_number}', { owner, repo, issue_number: number, type: plan.type }); done.push('type ' + plan.type); }
     if (plan.addLabels.length) { await github.rest.issues.addLabels({ owner, repo, issue_number: number, labels: plan.addLabels }); done.push('label ' + plan.addLabels[0]); }
     for (const name of plan.removeLabels) {
