@@ -1,0 +1,14 @@
+{
+  "id": "c-beehiiv",
+  "fields": {
+    "desc": "Manage Beehiiv newsletters, posts, subscribers, automations and communities, and read publication analytics.",
+    "source": {
+      "label": "beehiiv.com",
+      "url": "https://www.beehiiv.com"
+    }
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/beehiiv/CONNECTOR.md:3",
+    "source": "https://www.beehiiv.com (fetched live, HTTP 200)"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-box",
+  "fields": {
+    "desc": "Box holds personal and company files; this connector works with them through Box's hosted MCP service and Box's REST API, including full file transfers, moves and deletions.",
+    "source": {
+      "label": "box.com",
+      "url": "https://www.box.com"
+    },
+    "logo_url": "https://www.box.com/apple-touch-icon.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/box/CONNECTOR.md:3",
+    "source": "https://www.box.com (fetched live, HTTP 200)",
+    "logo_url": "https://www.box.com/apple-touch-icon.png (the site's own apple-touch icon, linked from box.com; PNG, 180x180, 4,274 bytes, verified live)"
+  }
+}

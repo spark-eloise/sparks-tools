@@ -1,0 +1,16 @@
+{
+  "id": "c-arketa",
+  "fields": {
+    "desc": "Connect your Arketa studio account and ask plain-language questions about your business: revenue trends and KPIs, schedule fill rates and waitlists, clients at risk of churning, purchases and remaining credits, payments, waivers and intake forms.",
+    "source": {
+      "label": "arketa.com",
+      "url": "https://www.arketa.com"
+    },
+    "logo_url": "https://www.arketa.com/icon-4usi79.svg?icon.0~f24ky7vs5k2.svg"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/arketa/CONNECTOR.md:3",
+    "source": "https://www.arketa.com (fetched live, HTTP 200)",
+    "logo_url": "https://www.arketa.com/icon-4usi79.svg?icon.0~f24ky7vs5k2.svg (the site's own icon, linked from arketa.com; SVG viewBox 0 0 24 24, 881 bytes, no scripts or outside hrefs, verified live)"
+  }
+}

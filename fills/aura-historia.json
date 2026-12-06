@@ -1,0 +1,16 @@
+{
+  "id": "c-aura-historia",
+  "fields": {
+    "desc": "Search antiques, art and collectibles from dealers and auction houses in Aura Historia: find pieces by style, period and price, see a listing's price history and similar items, browse auctions, and keep a watchlist and saved searches.",
+    "source": {
+      "label": "aura-historia.com",
+      "url": "https://aura-historia.com"
+    },
+    "logo_url": "https://aura-historia.com/icon1080x1080.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/aura_historia/CONNECTOR.md:3",
+    "source": "https://aura-historia.com (fetched live, HTTP 200 at https://aura-historia.com/en after redirect)",
+    "logo_url": "https://aura-historia.com/icon1080x1080.png (the site's own icon, linked from aura-historia.com; PNG 1080x1080, 23,458 bytes, verified live)"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-ahrefs",
+  "fields": {
+    "desc": "Ahrefs SEO insights: backlinks, keywords, rank tracking and site audits.",
+    "source": {
+      "label": "ahrefs.com",
+      "url": "https://ahrefs.com"
+    },
+    "logo_url": "https://static.ahrefs.com/apple-touch-icon-192x192.png?v=2"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/ahrefs/CONNECTOR.md:3",
+    "source": "https://ahrefs.com (fetched live, HTTP 200)",
+    "logo_url": "https://static.ahrefs.com/apple-touch-icon-192x192.png?v=2 (the site's own apple-touch-icon, linked from ahrefs.com; PNG 192x192, 903 bytes, verified live)"
+  }
+}

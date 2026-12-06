@@ -1,0 +1,16 @@
+{
+  "id": "c-agentman-skills",
+  "fields": {
+    "desc": "Work with your team's library of reusable skills in Agentman: find, open, create, update and publish skills, import them from GitHub, a link or a zip file, and compare versions.",
+    "source": {
+      "label": "agentman.ai",
+      "url": "https://agentman.ai"
+    },
+    "logo_url": "https://agentman.ai/apple-touch-icon.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/agentman_skills/CONNECTOR.md:3",
+    "source": "https://agentman.ai (fetched live, HTTP 200)",
+    "logo_url": "https://agentman.ai/apple-touch-icon.png (the site's own apple-touch-icon, linked from agentman.ai; PNG 180x180, 3,266 bytes, verified live; the site's favicon.svg is 256x257, not square)"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-basecamp",
+  "fields": {
+    "desc": "Read and manage Basecamp projects, tasks, messages, files and schedules.",
+    "source": {
+      "label": "basecamp.com",
+      "url": "https://basecamp.com"
+    },
+    "logo_url": "https://basecamp.com/assets/images/general/favicon.svg?v=1.6.47"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/basecamp/CONNECTOR.md:3",
+    "source": "https://basecamp.com (fetched live, HTTP 200)",
+    "logo_url": "https://basecamp.com/assets/images/general/favicon.svg?v=1.6.47 (the site's own favicon, linked from basecamp.com; SVG viewBox 0 0 32 32, 1,030 bytes, no scripts or outside hrefs, verified live; the site's apple-touch-icon PNG is 146,733 bytes, over the limit)"
+  }
+}

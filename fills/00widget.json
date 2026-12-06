@@ -1,0 +1,16 @@
+{
+  "id": "c-00widget",
+  "fields": {
+    "desc": "Create dashboard widgets and track task progress with Live Activities on the Lock Screen and Dynamic Island.",
+    "source": {
+      "label": "00widget.com",
+      "url": "https://00widget.com"
+    },
+    "logo_url": "https://00widget.com/apple-touch-icon.png?v=u5"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/app_00widget/CONNECTOR.md:3",
+    "source": "https://00widget.com (fetched live, HTTP 200)",
+    "logo_url": "https://00widget.com/apple-touch-icon.png?v=u5 (the site's own apple-touch-icon, linked from 00widget.com; PNG 180x180, 28,196 bytes, verified live)"
+  }
+}

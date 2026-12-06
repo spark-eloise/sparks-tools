@@ -1,0 +1,16 @@
+{
+  "id": "c-agenttask",
+  "fields": {
+    "desc": "Manage your work in AgentTask from Muse: create projects and tasks, check what is pending, find your highest-priority item, add comments, update statuses and search across your spaces.",
+    "source": {
+      "label": "agent-task.com",
+      "url": "https://www.agent-task.com"
+    },
+    "logo_url": "https://www.agent-task.com/favicon.svg"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/agenttask/CONNECTOR.md:3",
+    "source": "https://www.agent-task.com (fetched live, HTTP 200)",
+    "logo_url": "https://www.agent-task.com/favicon.svg (the site's own favicon, linked from agent-task.com; SVG viewBox 0 0 300 300, 10,392 bytes, no scripts or outside hrefs, verified live)"
+  }
+}

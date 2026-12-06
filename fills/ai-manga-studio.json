@@ -1,0 +1,14 @@
+{
+  "id": "c-ai-manga-studio",
+  "fields": {
+    "desc": "Create and edit manga in your AI Manga Studio account: start a new work, write the storyboard, and add, change, move or delete pages, panels, speech bubbles, text, effects, characters, locations and props.",
+    "source": {
+      "label": "ai-manga-s.com",
+      "url": "https://ai-manga-s.com"
+    }
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/ai_manga_studio/CONNECTOR.md:3",
+    "source": "https://ai-manga-s.com (fetched live, HTTP 200)"
+  }
+}
