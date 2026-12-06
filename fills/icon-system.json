@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-icon-system",
+  "fields": {
+    "desc": "Specify an icon system: grid, sizing, stroke weight, naming, categories and implementation, for consistent, scalable iconography.",
+    "trigger": "When you ask to standardise iconography",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/icon-system/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/icon-system/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/icon-system/SKILL.md (no schedule stated in the file)"
+  }
+}

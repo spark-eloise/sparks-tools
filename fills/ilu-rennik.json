@@ -1,0 +1,16 @@
+{
+  "id": "c-ilu-rennik",
+  "fields": {
+    "desc": "Ilu Rennik is a personal vault where you keep the facts that run your life, such as insurance policy numbers, renewal dates, doctors, accounts and documents, organized on shelves and ready to retrieve in any conversation. You can store facts, upload documents and manage who has access.",
+    "source": {
+      "label": "ilurennik.com",
+      "url": "https://www.ilurennik.com"
+    },
+    "logo_url": "https://www.ilurennik.com/tab-chrome.svg"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/ilu_rennik/CONNECTOR.md:3",
+    "source": "https://www.ilurennik.com (fetched live)",
+    "logo_url": "the site's own icon.svg (tab-chrome.svg), fetched live: HTTP 200, image/svg+xml, 1513 bytes, viewBox 0 0 32 32, no script, no event handlers, no external hrefs"
+  }
+}

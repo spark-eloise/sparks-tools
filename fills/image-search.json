@@ -1,0 +1,26 @@
+{
+  "id": "s-built-in-image-search",
+  "fields": {
+    "desc": "Search the web by text query for image URLs and source pages for feeds, artifacts, and visual references. Does not identify a supplied image or person.",
+    "trigger": "When you ask to search the web by text query for images",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "/opt/hatch/bin/image-search \"<query>\" --max-results 5",
+        "does": "Find public images by text query with the bundled CLI; it returns structured results and omits unavailable fields",
+        "example": "/opt/hatch/bin/image-search \"Golden Gate Bridge at sunset\" --max-results 5"
+      },
+      {
+        "cmd": "/opt/hatch/bin/image-search stage '<candidate_ref>' --output workspace/<name>",
+        "does": "Stage a search result as a reference photo for image generation; stage adds the extension to output, so use its printed path",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/image-search/skill.yaml:3",
+    "trigger": "/opt/muse/skills/image-search/skill.yaml:3",
+    "freq": "/opt/muse/skills/image-search/SKILL.md (no schedule stated in the file)",
+    "commands": "/opt/muse/skills/image-search/SKILL.md:3-15 and 92-97"
+  }
+}

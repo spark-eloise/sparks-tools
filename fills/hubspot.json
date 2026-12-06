@@ -1,0 +1,16 @@
+{
+  "id": "c-hubspot",
+  "fields": {
+    "desc": "Work with the connected HubSpot account, including previewing and creating social post drafts and cancelling scheduled posts.",
+    "source": {
+      "label": "hubspot.com",
+      "url": "https://www.hubspot.com"
+    },
+    "logo_url": "https://www.hubspot.com/hubfs/HubSpot_Logos/HubSpot-Inversed-Favicon.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/hubspot/CONNECTOR.md:61",
+    "source": "https://www.hubspot.com (fetched live, HTTP 200)",
+    "logo_url": "https://www.hubspot.com/hubfs/HubSpot_Logos/HubSpot-Inversed-Favicon.png (the site's own favicon, linked from hubspot.com; PNG, 288x288, 5,123 bytes, verified live)"
+  }
+}

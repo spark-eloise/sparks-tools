@@ -1,0 +1,31 @@
+{
+  "id": "s-custom-impeccable",
+  "fields": {
+    "desc": "Design, redesign, critique, audit, polish or animate a frontend: websites, landing pages, dashboards, app UI, components, native iOS/Android screens, or a design system (DESIGN.md).",
+    "trigger": "When you ask to design, redesign, critique, audit, polish or animate a frontend",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "\"${CLAUDE_SKILL_DIR}/scripts/impeccable\" context",
+        "does": "Run once per session; it loads PRODUCT.md and DESIGN.md, the matching surface brief, and native-platform guidance when applicable",
+        "example": null
+      },
+      {
+        "cmd": "\"${CLAUDE_SKILL_DIR}/scripts/impeccable\" shot <page>",
+        "does": "Verify by looking at the rendered result at the sizes it ships at",
+        "example": null
+      },
+      {
+        "cmd": "\"${CLAUDE_SKILL_DIR}/scripts/impeccable\" pin <pin|unpin> <command>",
+        "does": "Creates or removes a standalone /<command> shortcut",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/impeccable/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/impeccable/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/impeccable/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/impeccable/SKILL.md:15, :19 and :82"
+  }
+}

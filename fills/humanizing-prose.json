@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-humanizing-prose",
+  "fields": {
+    "desc": "Draft, rewrite, edit or preserve human-facing prose for clarity, attribution or proportion, without AI-slop markers.",
+    "trigger": "When you ask to draft, rewrite, edit or preserve human-facing prose",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/humanizing-prose/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/humanizing-prose/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/humanizing-prose/SKILL.md (no schedule stated in the file)"
+  }
+}

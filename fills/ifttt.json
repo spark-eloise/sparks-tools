@@ -1,0 +1,16 @@
+{
+  "id": "c-ifttt",
+  "fields": {
+    "desc": "IFTTT lets you create, manage and automate Applets through conversation, connecting triggers and actions across your services. You can browse and enable published Applets, build new ones, edit or disable existing ones, and check your activity feed.",
+    "source": {
+      "label": "ifttt.com",
+      "url": "https://ifttt.com"
+    },
+    "logo_url": "https://web-assets.ifttt.com/builds/assets/apple-touch-icon-ifttt-ai-180-D1OvLiQk.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/ifttt/CONNECTOR.md:3",
+    "source": "https://ifttt.com (fetched live, redirects to https://ifttt.ai/)",
+    "logo_url": "the site's own apple-touch-icon from its homepage HTML, fetched live: HTTP 200, image/png, 3066 bytes, 180x180"
+  }
+}

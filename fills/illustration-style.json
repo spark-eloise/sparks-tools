@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-illustration-style",
+  "fields": {
+    "desc": "Define an illustration style guide: visual language, colour usage and application rules, for consistent visual storytelling across a product.",
+    "trigger": "When you ask to commission or standardise illustration",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/illustration-style/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/illustration-style/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/illustration-style/SKILL.md (no schedule stated in the file)"
+  }
+}

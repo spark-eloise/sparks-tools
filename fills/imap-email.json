@@ -1,0 +1,9 @@
+{
+  "id": "c-imap-email",
+  "fields": {
+    "desc": "IMAP Email reads, sends and organizes mail for providers that expose IMAP and SMTP with an app password, including iCloud Mail."
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/imap_email/CONNECTOR.md:3"
+  }
+}
