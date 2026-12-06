@@ -31,15 +31,14 @@ jobs:
             const item = isPR ? context.payload.pull_request : context.payload.issue;
             if (item.user && item.user.type === 'Bot') { core.info('Bot author, skipped.'); return; }
             const body = item.body || '';
-            const title = item.title || '';
 
             // Split the text into { heading: content }, ignoring HTML comments.
-            function sections(text) {
+            function sections(text, known) {
               const clean = text.replace(/<!--[\s\S]*?-->/g, '').replace(/\r/g, '');
               const out = {}; let cur = null;
               for (const line of clean.split('\n')) {
                 const m = line.match(/^#{2,4}\s+(.+?)\s*$/);
-                if (m) { cur = m[1].trim().toLowerCase(); out[cur] = ''; }
+                if (m && known.includes(m[1].trim().toLowerCase())) { cur = m[1].trim().toLowerCase(); out[cur] = ''; }
                 else if (cur !== null) out[cur] += line + '\n';
               }
               return out;
@@ -54,7 +53,7 @@ jobs:
             };
 
             if (isPR) {
-              const s = sections(body);
+              const s = sections(body, ['summary', 'type of change', 'how was this tested?', 'screenshots / recordings', 'reviewer checklist']);
               const summary = s['summary'];
               if (summary === undefined) problems.push('Missing the **Summary** section.');
               else if (words(summary.replace(/^\s*Closes\s*#\s*$/gim, '')).length < 20) problems.push('The **Summary** section is empty or too short (at least 20 characters). Say what changed and why.');
@@ -65,13 +64,14 @@ jobs:
               if (tested === undefined) problems.push('Missing the **How Was This Tested?** section.');
               else if (!/^\s*[-*]\s*\[[xX]\]/m.test(tested) && words(tested).length < 15) problems.push('In **How Was This Tested?**, tick a box or describe the test (at least 15 characters).');
             } else {
-              const s = sections(body);
+              const s = sections(body, ['what happened?', 'steps to reproduce', 'severity', 'environment & version', 'relevant logs or screenshots', 'problem statement', 'proposed solution', 'alternatives considered', 'contribution']);
               const bug = () => { need(s, 'What happened?', 10); need(s, 'Steps to Reproduce', 10);
                 if ((s['steps to reproduce'] || '').includes("Go to '...'")) problems.push('**Steps to Reproduce** still has the template placeholder text. Write the real steps.');
                 need(s, 'Severity', 3); need(s, 'Environment & Version', 3); };
               const feat = () => { need(s, 'Problem Statement', 10); need(s, 'Proposed Solution', 10); };
-              if (/^\[bug\]/i.test(title)) bug();
-              else if (/^\[feat\]/i.test(title)) feat();
+              const labels = (item.labels || []).map(l => l.name);
+              if (labels.includes('bug')) bug();
+              else if (labels.includes('enhancement')) feat();
               else {
                 const before = problems.length; bug(); const bugProblems = problems.splice(before);
                 feat(); const featProblems = problems.splice(before);

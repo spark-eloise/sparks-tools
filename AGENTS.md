@@ -12,10 +12,10 @@ This repository is Spark's Tools (https://github.com/spark-eloise/sparks-tools):
 
 Open issues with the forms (https://github.com/spark-eloise/sparks-tools/issues/new/choose). Keep every heading the form creates and fill each required one with real content:
 
-- **Bug Report** (title starts `[Bug]: `): What happened? · Steps to Reproduce · Severity · Environment & Version
-- **Feature Request** (title starts `[Feat]: `): Problem Statement · Proposed Solution
+- **Bug Report**: What happened? · Steps to Reproduce · Severity · Environment & Version
+- **Feature Request**: Problem Statement · Proposed Solution
 
-If you create an issue through the API, the connector or `gh`, you must reproduce these headings yourself (`### Heading` then the content). Do not leave the placeholder text (`Go to '...'`).
+If you create an issue through the API, the connector or `gh`, you must reproduce these headings yourself (`### Heading` then the content) and add the label `bug` or `enhancement`. Do not leave the placeholder text (`Go to '...'`).
 
 ## Pull requests
 
