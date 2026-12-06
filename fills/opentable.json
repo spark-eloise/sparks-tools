@@ -1,0 +1,14 @@
+{
+  "id": "c-opentable",
+  "fields": {
+    "desc": "Read live restaurant availability on OpenTable and make, change and cancel reservations. It needs no OpenTable account.",
+    "source": {
+      "label": "opentable.com",
+      "url": "https://www.opentable.com"
+    }
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/opentable/CONNECTOR.md:3",
+    "source": "https://www.opentable.com (fetched live)"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "c-adobe",
+  "fields": {
+    "desc": "Use the connected Adobe account for Adobe creative and document work, including Express designs, assets, fonts and PDFs. Available operations depend on the account's Adobe plan.",
+    "source": {
+      "label": "adobe.com",
+      "url": "https://www.adobe.com"
+    }
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/adobe/CONNECTOR.md:21",
+    "source": "https://www.adobe.com (fetched live)"
+  }
+}

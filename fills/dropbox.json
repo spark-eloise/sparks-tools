@@ -1,0 +1,14 @@
+{
+  "id": "c-dropbox",
+  "fields": {
+    "desc": "Dropbox holds the user's files; this connector works with them through Dropbox's official MCP server and its file API.",
+    "source": {
+      "label": "dropbox.com",
+      "url": "https://www.dropbox.com"
+    }
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/dropbox/CONNECTOR.md:3",
+    "source": "https://www.dropbox.com (fetched live, HTTP 200)"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "c-trust-will",
+  "fields": {
+    "desc": "Check the connection and estate-plan status of the user's Trust & Will account.",
+    "source": {
+      "label": "trustandwill.com",
+      "url": "https://trustandwill.com"
+    }
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/trustandwill/CONNECTOR.md:3",
+    "source": "https://trustandwill.com (fetched live, HTTP 200)"
+  }
+}

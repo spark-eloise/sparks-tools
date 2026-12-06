@@ -1,0 +1,14 @@
+{
+  "id": "c-airtable",
+  "fields": {
+    "desc": "Read and change Airtable bases, tables, fields, records, comments, interface pages, forms, automations, custom elements and shared base skills.",
+    "source": {
+      "label": "airtable.com",
+      "url": "https://airtable.com"
+    }
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/airtable/CONNECTOR.md:3",
+    "source": "https://airtable.com (fetched live)"
+  }
+}

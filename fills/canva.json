@@ -1,0 +1,14 @@
+{
+  "id": "c-canva",
+  "fields": {
+    "desc": "Work with Canva designs, images, assets, exports, folders, comments, brand templates, brand kits and resizing through Canva's official MCP server.",
+    "source": {
+      "label": "canva.com",
+      "url": "https://www.canva.com"
+    }
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/canva/CONNECTOR.md:3",
+    "source": "https://www.canva.com (fetched live)"
+  }
+}

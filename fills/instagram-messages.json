@@ -1,0 +1,14 @@
+{
+  "id": "c-instagram-messages",
+  "fields": {
+    "desc": "Read and send direct messages in the user's own Instagram accounts, and manage pending message requests. Its connection is separate from the Instagram connector for profiles and posts.",
+    "source": {
+      "label": "instagram.com",
+      "url": "https://www.instagram.com"
+    }
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/instagram_messages/CONNECTOR.md:3",
+    "source": "https://www.instagram.com (fetched live, HTTP 200)"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "c-slack",
+  "fields": {
+    "desc": "Slack is the user's work chat; this connector works there through Slack's official MCP server, so everything it posts appears under the user's name.",
+    "source": {
+      "label": "slack.com",
+      "url": "https://slack.com"
+    }
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/slack/CONNECTOR.md:3",
+    "source": "https://slack.com (fetched live, HTTP 200)"
+  }
+}

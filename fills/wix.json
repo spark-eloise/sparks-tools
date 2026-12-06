@@ -1,0 +1,14 @@
+{
+  "id": "c-wix",
+  "fields": {
+    "desc": "Manage and publish the user's Wix websites, and work with their store products, orders, bookings and contacts through site APIs.",
+    "source": {
+      "label": "wix.com",
+      "url": "https://www.wix.com"
+    }
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/wix/CONNECTOR.md:3",
+    "source": "https://www.wix.com (fetched live, HTTP 200)"
+  }
+}

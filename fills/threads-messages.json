@@ -1,0 +1,14 @@
+{
+  "id": "c-threads-messages",
+  "fields": {
+    "desc": "Read and send direct messages from the user's own Threads account, and accept, hide or delete the user's message requests. Its connection is separate from the Threads connector for feeds and posts.",
+    "source": {
+      "label": "threads.com",
+      "url": "https://www.threads.com"
+    }
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/threads_messages/CONNECTOR.md:3",
+    "source": "https://www.threads.com (fetched live, HTTP 200)"
+  }
+}

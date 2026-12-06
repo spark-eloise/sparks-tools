@@ -1,0 +1,14 @@
+{
+  "id": "c-zapier",
+  "fields": {
+    "desc": "Reach the actions the user set up across their Zapier apps through Zapier's official MCP server, so it can cover an app that has no connector of its own.",
+    "source": {
+      "label": "zapier.com",
+      "url": "https://zapier.com"
+    }
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/zapier/CONNECTOR.md:3",
+    "source": "https://zapier.com (fetched live, HTTP 200)"
+  }
+}
