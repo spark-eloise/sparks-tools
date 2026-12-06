@@ -1,0 +1,16 @@
+{
+  "id": "c-findtime-io",
+  "fields": {
+    "desc": "findtime.io compares time zones, finds meeting times, manages booking requests and appointments, and checks recurring schedules across daylight-saving changes.",
+    "source": {
+      "label": "findtime.io",
+      "url": "https://findtime.io"
+    },
+    "logo_url": "https://findtime.io/favicon-48x48.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/findtime_io/CONNECTOR.md:3",
+    "source": "https://findtime.io (fetched live)",
+    "logo_url": "the site's own favicon-48x48.png, fetched live: HTTP 200, image/png, 3113 bytes, 48x48"
+  }
+}

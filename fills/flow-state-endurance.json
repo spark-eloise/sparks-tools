@@ -1,0 +1,16 @@
+{
+  "id": "c-flow-state-endurance",
+  "fields": {
+    "desc": "Flow State Endurance connects your training calendar to Muse. You can see your planned workouts and races, review completed runs, training load and recovery, and add workouts, notes or training plans to your calendar.",
+    "source": {
+      "label": "reachflowstate.ai",
+      "url": "https://www.reachflowstate.ai"
+    },
+    "logo_url": "https://www.reachflowstate.ai/icons/apple-touch-icon.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/flow_state_endurance/CONNECTOR.md:3",
+    "source": "https://www.reachflowstate.ai (fetched live)",
+    "logo_url": "the site's own apple-touch-icon.png, fetched live: HTTP 200, image/png, 2219 bytes, 180x180"
+  }
+}

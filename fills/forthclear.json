@@ -1,0 +1,16 @@
+{
+  "id": "c-forthclear",
+  "fields": {
+    "desc": "ForthClear is a business marketplace for surplus, overstock and returned goods, where you can search listings and ask sellers for bulk quotes. Buyer and seller accounts can manage orders, listings, prices and shipping.",
+    "source": {
+      "label": "forthclear.io",
+      "url": "https://forthclear.io"
+    },
+    "logo_url": "https://forthclear.io/static/images/favicons/forthclear-favicon-180.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/forthclear/CONNECTOR.md:3",
+    "source": "https://forthclear.io (fetched live; https://forthclear.com redirects to https://forthclear.io/)",
+    "logo_url": "the site's own apple-touch-icon, fetched live: HTTP 200, image/png, 8339 bytes, 180x180"
+  }
+}

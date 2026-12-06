@@ -1,0 +1,16 @@
+{
+  "id": "c-find-a-pro",
+  "fields": {
+    "desc": "Find a Pro finds licensed home-service pros near a US city or ZIP code, shows what was checked about each one, and can check a contractor's license number against state records. Premium adds home maintenance reminders and a family calendar.",
+    "source": {
+      "label": "findaprohub.com",
+      "url": "https://findaprohub.com"
+    },
+    "logo_url": "https://findaprohub.com/icon.svg"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/find_a_pro/CONNECTOR.md:3",
+    "source": "https://findaprohub.com (fetched live)",
+    "logo_url": "the site's own icon.svg, fetched live: HTTP 200, image/svg+xml, 3020 bytes, viewBox 0 0 512 512, no script, no event handlers, no external hrefs"
+  }
+}

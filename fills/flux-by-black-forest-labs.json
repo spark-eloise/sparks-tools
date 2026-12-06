@@ -1,0 +1,16 @@
+{
+  "id": "c-flux-by-black-forest-labs",
+  "fields": {
+    "desc": "Generate and edit images and video with FLUX models from Black Forest Labs.",
+    "source": {
+      "label": "bfl.ai",
+      "url": "https://bfl.ai"
+    },
+    "logo_url": "https://bfl.ai/apple-icon.png?f3e2842f59013de0"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/flux/CONNECTOR.md:3",
+    "source": "https://bfl.ai (fetched live, HTTP 200)",
+    "logo_url": "https://bfl.ai/apple-icon.png?f3e2842f59013de0 (the site's own apple-touch-icon, linked from bfl.ai; PNG 180x180, 4,973 bytes, verified live)"
+  }
+}

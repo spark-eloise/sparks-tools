@@ -1,0 +1,16 @@
+{
+  "id": "c-financial-datasets",
+  "fields": {
+    "desc": "Financial Datasets gives Muse company and market data for research, including income statements, balance sheets and cash flows, SEC filings, insider trades, institutional holdings, stock prices, news and macro data. You can also screen stocks by financial metrics.",
+    "source": {
+      "label": "financialdatasets.ai",
+      "url": "https://www.financialdatasets.ai"
+    },
+    "logo_url": "https://www.financialdatasets.ai/apple-touch-icon.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/financial_datasets/CONNECTOR.md:3",
+    "source": "https://www.financialdatasets.ai (fetched live)",
+    "logo_url": "the site's own apple-touch-icon.png, fetched live: HTTP 200, image/png, 6423 bytes, 180x180"
+  }
+}

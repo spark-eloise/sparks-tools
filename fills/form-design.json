@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-form-design",
+  "fields": {
+    "desc": "Design a form end to end: field order, grouping, validation and completion, so forms are clear, forgiving and efficient to complete.",
+    "trigger": "When you ask to design a form",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/form-design/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/form-design/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/form-design/SKILL.md (no schedule stated in the file)"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "s-built-in-flight-tracking",
+  "fields": {
+    "desc": "Check a flight's live status, including a trip already in memory, and monitor a booked trip for schedule, gate, cancellation and fare changes worth acting on.",
+    "trigger": "When you ask to check a flight's live status or monitor a booked trip for changes",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/flight-tracking/skill.yaml:3",
+    "trigger": "/opt/muse/skills/flight-tracking/skill.yaml:3",
+    "freq": "/opt/muse/skills/flight-tracking/SKILL.md (no schedule stated in the file)"
+  }
+}

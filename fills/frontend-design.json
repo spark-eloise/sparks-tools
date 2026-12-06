@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-frontend-design",
+  "fields": {
+    "desc": "Guidance for distinctive, intentional visual design: aesthetic direction, typography, and choices that do not read as templated defaults.",
+    "trigger": "When you ask to build new UI or reshape an existing one",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/frontend-design/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/frontend-design/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/frontend-design/SKILL.md (no schedule stated in the file)"
+  }
+}
