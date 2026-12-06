@@ -1,8 +1,8 @@
 {
-  "id": "s-archived-documentation",
+  "id": "s-custom-documentation",
   "fields": {
-    "desc": "Write and maintain technical documentation.",
-    "trigger": "When you ask to write docs for something, document this, create a README, or write a runbook",
+    "desc": "Write and maintain technical documentation, including API docs, architecture docs, and operational runbooks.",
+    "trigger": "When you ask to write docs, document something, create a README, write a runbook, or create an onboarding guide",
     "freq": "On demand"
   },
   "sources": {
