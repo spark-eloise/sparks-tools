@@ -1,0 +1,16 @@
+{
+  "id": "c-circle",
+  "fields": {
+    "desc": "Run your online community in Circle from Muse: see members, spaces, courses and events, manage access groups and paywalls, publish and pin posts, and schedule live sessions.",
+    "source": {
+      "label": "circle.so",
+      "url": "https://circle.so"
+    },
+    "logo_url": "https://circle.so/apple-icon.png?apple-icon.3stk_m8u92mp7.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/circle/CONNECTOR.md:3",
+    "source": "https://circle.so (fetched live, HTTP 200)",
+    "logo_url": "https://circle.so/apple-icon.png?apple-icon.3stk_m8u92mp7.png (the site's own apple-touch-icon, linked from circle.so; PNG 192x192, 35,287 bytes, verified live)"
+  }
+}

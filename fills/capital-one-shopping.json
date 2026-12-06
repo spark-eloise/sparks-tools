@@ -1,0 +1,16 @@
+{
+  "id": "c-capital-one-shopping",
+  "fields": {
+    "desc": "Find reward rates, coupons and featured offers from Capital One Shopping.",
+    "source": {
+      "label": "capitaloneshopping.com",
+      "url": "https://capitaloneshopping.com"
+    },
+    "logo_url": "https://cdn.ivaws.com/wikibuy-assets/images/upload_content/apple_touch_icon_full_bleed.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/capital_one_shopping/CONNECTOR.md:3",
+    "source": "https://capitaloneshopping.com (fetched live, HTTP 200)",
+    "logo_url": "https://cdn.ivaws.com/wikibuy-assets/images/upload_content/apple_touch_icon_full_bleed.png (the site's own apple-touch-icon, linked from capitaloneshopping.com; PNG 180x180, 2,546 bytes, verified live)"
+  }
+}

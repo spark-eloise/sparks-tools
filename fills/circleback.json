@@ -1,0 +1,16 @@
+{
+  "id": "c-circleback",
+  "fields": {
+    "desc": "Search Circleback meeting notes, transcripts and action items, and update meetings, action items, tags and sharing with approval.",
+    "source": {
+      "label": "circleback.ai",
+      "url": "https://www.circleback.ai"
+    },
+    "logo_url": "https://www.circleback.ai/apple-touch-icon.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/circleback/CONNECTOR.md:3",
+    "source": "https://www.circleback.ai (fetched live, HTTP 200)",
+    "logo_url": "https://www.circleback.ai/apple-touch-icon.png (the site's own apple-touch-icon, linked from circleback.ai; PNG 1024x1024, 96,479 bytes, verified live)"
+  }
+}

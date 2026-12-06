@@ -1,0 +1,16 @@
+{
+  "id": "c-bulkpublish",
+  "fields": {
+    "desc": "Draft, schedule and publish social posts, manage media, reply to comments and inbox messages, and read analytics in BulkPublish.",
+    "source": {
+      "label": "bulkpublish.com",
+      "url": "https://www.bulkpublish.com"
+    },
+    "logo_url": "https://www.bulkpublish.com/favicon.svg"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/bulkpublish/CONNECTOR.md:3",
+    "source": "https://www.bulkpublish.com (fetched live, HTTP 200)",
+    "logo_url": "https://www.bulkpublish.com/favicon.svg (the site's own favicon, linked from bulkpublish.com; SVG viewBox 0 0 900 900, 1,737 bytes, no scripts or outside hrefs, verified live)"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-certarc",
+  "fields": {
+    "desc": "Prepare for the CISSP, CISM, CISA, AAISM and AAIA certifications with CertArc: take free practice questions and quizzes, explore exam domains and study guides, and check answers with full explanations.",
+    "source": {
+      "label": "certarc.com",
+      "url": "https://certarc.com"
+    },
+    "logo_url": "https://certarc.com/apple-icon.png?apple-icon.3p0l8l9uo8fdo.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/certarc/CONNECTOR.md:3",
+    "source": "https://certarc.com (fetched live, HTTP 200)",
+    "logo_url": "https://certarc.com/apple-icon.png?apple-icon.3p0l8l9uo8fdo.png (the site's own apple-touch-icon, linked from certarc.com; PNG 180x180, 3,240 bytes, verified live)"
+  }
+}

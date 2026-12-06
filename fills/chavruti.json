@@ -1,0 +1,16 @@
+{
+  "id": "c-chavruti",
+  "fields": {
+    "desc": "Study Jewish texts and Hebrew with Chavruti: read Tanakh, Mishnah, Talmud, Rashi and the siddur word by word, track what you know, follow daily cycles, learn the aleph-bet, check the Hebrew calendar, and study in groups.",
+    "source": {
+      "label": "thechavruta.com",
+      "url": "https://thechavruta.com"
+    },
+    "logo_url": "https://thechavruta.com/icon-192.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/chavruti/CONNECTOR.md:3",
+    "source": "https://thechavruta.com (fetched live, HTTP 200)",
+    "logo_url": "https://thechavruta.com/icon-192.png (the site's own icon, linked from thechavruta.com; PNG 192x192, 18,378 bytes, verified live)"
+  }
+}

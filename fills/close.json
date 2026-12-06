@@ -1,0 +1,16 @@
+{
+  "id": "c-close",
+  "fields": {
+    "desc": "Work your sales pipeline in Close from Muse: find leads, contacts and opportunities, see what needs follow-up, report on closed revenue and calls, and create tasks, notes, email drafts and opportunities.",
+    "source": {
+      "label": "close.com",
+      "url": "https://close.com"
+    },
+    "logo_url": "https://close.com/apple-touch-icon.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/close/CONNECTOR.md:3",
+    "source": "https://close.com (fetched live, HTTP 200)",
+    "logo_url": "https://close.com/apple-touch-icon.png (the site's own apple-touch-icon, linked from close.com; PNG 256x256, 12,882 bytes, verified live)"
+  }
+}

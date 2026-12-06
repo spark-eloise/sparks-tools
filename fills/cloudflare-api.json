@@ -1,0 +1,11 @@
+{
+  "id": "c-cloudflare-api",
+  "fields": {
+    "desc": "The Cloudflare REST API, called with a registered API token and only on api.cloudflare.com. One helper runs a single API request per call, and a second helper deploys a folder of static files to a Cloudflare Pages project by direct upload.",
+    "logo_url": "https://github.com/cloudflare.png?size=192"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-connectors/custom.cloudflare-api/CONNECTOR.md:3, :5 and :7",
+    "logo_url": "https://github.com/cloudflare.png?size=192 (Cloudflare's official GitHub organization avatar, 192x192 JPEG, 2,982 bytes, fetched live; cloudflare.com itself serves only an ICO favicon)"
+  }
+}
