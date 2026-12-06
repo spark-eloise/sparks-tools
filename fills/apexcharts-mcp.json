@@ -2,10 +2,10 @@
   "id": "c-apexcharts-mcp",
   "fields": {
     "desc": "ApexCharts through its official MCP server, running locally with no account or key. Its 23 tools generate and validate chart configurations and read the embedded reference docs for ApexCharts, ApexGantt, ApexTree, ApexSankey, ApexGrid, ApexStock and ApexMaps.",
-    "logo_url": "https://apexcharts.com/favicon.svg"
+    "logo_url": "https://apexcharts.com/apple-touch-icon.png"
   },
   "sources": {
     "desc": "~/workspace/custom-connectors/custom.apexcharts/CONNECTOR.md:3 and :14",
-    "logo_url": "https://apexcharts.com/favicon.svg (the site's own favicon, linked from apexcharts.com; SVG, 11,850 bytes, fetched live)"
+    "logo_url": "https://apexcharts.com/apple-touch-icon.png (the site's own apple touch icon; PNG, 180x180, 17,906 bytes, fetched live)"
   }
 }
