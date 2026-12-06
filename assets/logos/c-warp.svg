@@ -1,0 +1,10 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="112" fill="#0a0a0a"/>
+  <!-- The "A" from the Warp wordmark = a road in perspective (two edges + dashed centerline) -->
+  <g transform="translate(-453,25) scale(2.5)">
+    <path d="M215.919 131.608H234.648L266.182 53.2756H247.453L215.919 131.608Z" fill="#00FF33"/>
+    <path d="M300.976 53.2756L332.509 131.608H351.239L319.705 53.2756H300.976Z" fill="#00FF33"/>
+    <path d="M292.04 76.1794H275.219V94.1557H292.04V76.1794Z" fill="#00FF33"/>
+    <path d="M275.219 131.615H292.04V113.84H275.219V131.615Z" fill="#00FF33"/>
+  </g>
+</svg>
