@@ -1,0 +1,14 @@
+{
+  "id": "c-google-sheets",
+  "fields": {
+    "desc": "Create, read and edit Google Sheets spreadsheets, including cells, formulas, tabs and formatting, while preserving the rest of the workbook.",
+    "source": {
+      "label": "workspace.google.com",
+      "url": "https://workspace.google.com/products/sheets/"
+    }
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/google_sheets/CONNECTOR.md:3",
+    "source": "https://workspace.google.com/products/sheets/ (fetched live, HTTP 200)"
+  }
+}

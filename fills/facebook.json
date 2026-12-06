@@ -1,0 +1,16 @@
+{
+  "id": "c-facebook",
+  "fields": {
+    "desc": "Work with your Facebook account: read friends, profiles, timelines, posts, comments and reactions, browse feeds, stories, groups, events and saved items, post and comment as you, and buy and sell on Marketplace.",
+    "source": {
+      "label": "facebook.com",
+      "url": "https://www.facebook.com"
+    },
+    "logo_url": "https://www.facebook.com/images/fb_icon_325x325.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/facebook_cli/CONNECTOR.md:3",
+    "source": "https://www.facebook.com (fetched live, HTTP 200)",
+    "logo_url": "https://www.facebook.com/images/fb_icon_325x325.png (official Facebook icon file on facebook.com; 325x325 PNG, 2,998 bytes, verified live)"
+  }
+}

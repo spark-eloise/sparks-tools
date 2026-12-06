@@ -1,0 +1,14 @@
+{
+  "id": "c-cloudflare",
+  "fields": {
+    "desc": "Search Cloudflare documentation and manage Cloudflare resources through the Cloudflare API.",
+    "source": {
+      "label": "cloudflare.com",
+      "url": "https://www.cloudflare.com"
+    }
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/cloudflare/CONNECTOR.md:3",
+    "source": "https://www.cloudflare.com (fetched live, HTTP 200)"
+  }
+}

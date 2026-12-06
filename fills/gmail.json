@@ -1,0 +1,16 @@
+{
+  "id": "c-gmail",
+  "fields": {
+    "desc": "Gmail is your own Google mailbox: search, read and send email, with shortcuts for triage, reading and sending.",
+    "source": {
+      "label": "workspace.google.com",
+      "url": "https://workspace.google.com/products/gmail/"
+    },
+    "logo_url": "https://www.gstatic.com/images/branding/product/2x/gmail_2020q4_48dp.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/gmail/CONNECTOR.md:3",
+    "source": "https://workspace.google.com/products/gmail/ (fetched live, HTTP 200)",
+    "logo_url": "https://www.gstatic.com/images/branding/product/2x/gmail_2020q4_48dp.png (Google's official product icon on gstatic.com; 96x96 PNG, 1,227 bytes, verified live)"
+  }
+}

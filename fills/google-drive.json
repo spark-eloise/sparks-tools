@@ -1,0 +1,16 @@
+{
+  "id": "c-google-drive",
+  "fields": {
+    "desc": "Google Drive holds your files, including the documents, notes and notebooks you keep there: find, upload, download, organize and share them.",
+    "source": {
+      "label": "workspace.google.com",
+      "url": "https://workspace.google.com/products/drive/"
+    },
+    "logo_url": "https://www.gstatic.com/images/branding/product/2x/drive_2020q4_48dp.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/google_drive/CONNECTOR.md:3",
+    "source": "https://workspace.google.com/products/drive/ (fetched live, HTTP 200)",
+    "logo_url": "https://www.gstatic.com/images/branding/product/2x/drive_2020q4_48dp.png (Google's official product icon on gstatic.com; 96x96 PNG, 2,168 bytes, verified live)"
+  }
+}

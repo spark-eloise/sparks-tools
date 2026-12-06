@@ -1,0 +1,16 @@
+{
+  "id": "c-google-calendar",
+  "fields": {
+    "desc": "Read your Google calendars and free or busy times, and schedule, change or cancel events and meetings, with Google Meet links.",
+    "source": {
+      "label": "workspace.google.com",
+      "url": "https://workspace.google.com/products/calendar/"
+    },
+    "logo_url": "https://www.gstatic.com/images/branding/product/2x/calendar_2020q4_48dp.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/google_calendar/CONNECTOR.md:3",
+    "source": "https://workspace.google.com/products/calendar/ (fetched live, HTTP 200)",
+    "logo_url": "https://www.gstatic.com/images/branding/product/2x/calendar_2020q4_48dp.png (Google's official product icon on gstatic.com; 96x96 PNG, 907 bytes, verified live)"
+  }
+}
