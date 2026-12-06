@@ -1,0 +1,16 @@
+{
+  "id": "c-gumroad",
+  "fields": {
+    "desc": "Gumroad sells digital products and memberships for creators.",
+    "source": {
+      "label": "gumroad.com",
+      "url": "https://gumroad.com"
+    },
+    "logo_url": "https://assets.gumroad.com/images/pink-icon.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/gumroad_mcp/CONNECTOR.md:3",
+    "source": "https://gumroad.com (fetched live, HTTP 200)",
+    "logo_url": "https://assets.gumroad.com/images/pink-icon.png (the site's own icon, linked from gumroad.com; PNG 81x81, 1,278 bytes, verified live)"
+  }
+}

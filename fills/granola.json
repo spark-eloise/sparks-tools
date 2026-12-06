@@ -1,0 +1,16 @@
+{
+  "id": "c-granola",
+  "fields": {
+    "desc": "Granola keeps notes, summaries and transcripts of the user's past meetings. The connector only reads past notes.",
+    "source": {
+      "label": "granola.ai",
+      "url": "https://www.granola.ai"
+    },
+    "logo_url": "https://www.granola.ai/favicon/apple-touch-icon.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/granola/CONNECTOR.md:3",
+    "source": "https://www.granola.ai (fetched live, HTTP 200)",
+    "logo_url": "https://www.granola.ai/favicon/apple-touch-icon.png (the site's own apple-touch-icon, linked from granola.ai; PNG 180x180, 11,056 bytes, verified live)"
+  }
+}

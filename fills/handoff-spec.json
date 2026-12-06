@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-handoff-spec",
+  "fields": {
+    "desc": "Write the implementation handoff for a design: measurements, behaviours, assets, states and edge cases, so developers have everything needed to implement it accurately.",
+    "trigger": "When you ask for a handoff spec as engineering picks up the work",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/handoff-spec/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/handoff-spec/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/handoff-spec/SKILL.md (no schedule stated in the file)"
+  }
+}

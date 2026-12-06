@@ -1,0 +1,13 @@
+{
+  "id": "s-built-in-grocery-and-food-delivery",
+  "fields": {
+    "desc": "Shop for groceries for delivery or pickup from the user's chosen store or grocery app, including grocery lists, weekly restocking and ingredients for a meal. Also covers takeout and prepared meals from food delivery apps.",
+    "trigger": "When you ask to shop for groceries or order takeout or a prepared meal",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/groceries/skill.yaml:3",
+    "trigger": "/opt/muse/skills/groceries/skill.yaml:3",
+    "freq": "/opt/muse/skills/groceries/SKILL.md (no schedule stated in the file)"
+  }
+}

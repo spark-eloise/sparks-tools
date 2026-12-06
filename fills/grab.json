@@ -1,0 +1,16 @@
+{
+  "id": "c-grab",
+  "fields": {
+    "desc": "Grab supports grocery delivery through GrabMart and restaurant reservations through Dine-out, through your Grab account in Muse.",
+    "source": {
+      "label": "grab.com",
+      "url": "https://www.grab.com"
+    },
+    "logo_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/24/ef/6124ef62-c576-2ad5-c8b2-86399bf152a8/GrabIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/grab_mcp/CONNECTOR.md:3",
+    "source": "https://www.grab.com (fetched live, redirects to https://www.grab.com/sg/)",
+    "logo_url": "official App Store artwork for 'Grab: Taxi Ride, Food Delivery' (seller GRABTAXI HOLDINGS PTE. LTD., id 647268330, via the iTunes lookup API), fetched live: HTTP 200, image/png, 33873 bytes, 512x512"
+  }
+}

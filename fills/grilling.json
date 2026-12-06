@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-grilling",
+  "fields": {
+    "desc": "Grill the user relentlessly about a plan, decision, or idea.",
+    "trigger": "When you ask to stress-test your thinking, or use any 'grill' trigger phrases",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/grilling/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/grilling/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/grilling/SKILL.md (no schedule stated in the file)"
+  }
+}

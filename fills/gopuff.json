@@ -1,0 +1,16 @@
+{
+  "id": "c-gopuff",
+  "fields": {
+    "desc": "Gopuff is an instant-delivery service that stocks its own 5,000+ products in nearby locations and delivers in as little as 15 minutes, selling groceries, snacks, drinks, alcohol and household essentials. Through Muse you can order from your Gopuff account, and track and cancel orders.",
+    "source": {
+      "label": "gopuff.com",
+      "url": "https://www.gopuff.com"
+    },
+    "logo_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fe/10/0c/fe100c24-3716-5eee-f96b-c93e24ad5e93/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/gopuff/CONNECTOR.md:3",
+    "source": "https://www.gopuff.com (fetched live, HTTP 403 bot wall)",
+    "logo_url": "official App Store artwork for 'Gopuff - Grocery Delivery' (seller GoPuff LLC, id 722804810, via the iTunes lookup API), fetched live: HTTP 200, image/png, 11779 bytes, 100x100; the 512x512 PNG was 158179 bytes, over the 100 KB limit, so the 100x100 PNG is used"
+  }
+}

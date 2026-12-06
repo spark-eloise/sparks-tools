@@ -1,0 +1,11 @@
+{
+  "id": "s-archived-grill-with-docs",
+  "fields": {
+    "desc": "A relentless interview to sharpen a plan or design, which also creates docs (ADRs and glossary) as we go.",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/grill-with-docs/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/grill-with-docs/SKILL.md (no schedule stated in the file)"
+  }
+}

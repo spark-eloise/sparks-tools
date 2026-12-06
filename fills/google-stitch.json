@@ -1,0 +1,11 @@
+{
+  "id": "c-google-stitch",
+  "fields": {
+    "desc": "Google Stitch through its official hosted MCP server. It lists and creates Stitch projects, generates and edits screens from text prompts, and manages design systems and DESIGN.md files.",
+    "logo_url": "https://www.gstatic.com/labs-code/stitch/favicon-32x32.png"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-connectors/custom.stitch/CONNECTOR.md:3, :60, :68 and :78",
+    "logo_url": "https://www.gstatic.com/labs-code/stitch/favicon-32x32.png (Stitch's own favicon, linked from stitch.withgoogle.com; PNG 32x32, 1,086 bytes, fetched live; it is the largest icon the site links)"
+  }
+}
