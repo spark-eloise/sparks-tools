@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-design-token",
+  "fields": {
+    "desc": "Define and organise tokens for colour, spacing, type, and elevation with naming and usage rules.",
+    "trigger": "When you ask to establish the token layer",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/design-token/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/design-token/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/design-token/SKILL.md (no schedule stated in the file)"
+  }
+}

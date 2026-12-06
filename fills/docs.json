@@ -1,0 +1,11 @@
+{
+  "id": "s-archived-docs",
+  "fields": {
+    "desc": "Docs are editable documents people share and comment on: the default for any document, report, proposal, resume, cover letter, contract, policy, form, template, essay, handbook, guide or other writing to keep, share, collaborate on, send, submit, print or sign.",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/docs/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/docs/SKILL.md (no schedule stated in the file)"
+  }
+}

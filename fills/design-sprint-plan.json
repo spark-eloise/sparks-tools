@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-design-sprint-plan",
+  "fields": {
+    "desc": "Plan and facilitate a design sprint from challenge framing through prototype testing.",
+    "trigger": "When you ask to compress discovery into days",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/design-sprint-plan/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/design-sprint-plan/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/design-sprint-plan/SKILL.md (no schedule stated in the file)"
+  }
+}

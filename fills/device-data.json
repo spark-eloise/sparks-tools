@@ -1,0 +1,41 @@
+{
+  "id": "s-built-in-device-data",
+  "fields": {
+    "desc": "Read cached contacts and calendar events from Muse storage. Delete Muse's local copy of either source without modifying paired devices.",
+    "trigger": "When you ask to read cached contacts or calendar events, or delete Muse's local copy of them",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "device-data contacts status",
+        "does": "Show the cached contacts sync status, consulted when freshness matters",
+        "example": null
+      },
+      {
+        "cmd": "device-data contacts search --match-mode ranked [--query <text>] [--device <node_id>]",
+        "does": "Search cached contacts, combining display-name, phone and email matches with ranked name matching",
+        "example": null
+      },
+      {
+        "cmd": "device-data calendar search [--query <text>] [--start-date <YYYY-MM-DD>] [--end-date <YYYY-MM-DD>]",
+        "does": "Search cached calendar events, with inclusive YYYY-MM-DD date bounds",
+        "example": null
+      },
+      {
+        "cmd": "device-data contacts --delete-all",
+        "does": "Delete Muse's locally stored contacts across all devices, without contacting or modifying a device",
+        "example": null
+      },
+      {
+        "cmd": "device-data calendar --delete-all",
+        "does": "Delete Muse's locally stored calendar data across all devices, without contacting or modifying a device",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/device-data/skill.yaml:3",
+    "trigger": "/opt/muse/skills/device-data/skill.yaml:3",
+    "freq": "/opt/muse/skills/device-data/SKILL.md (no schedule stated in the file)",
+    "commands": "/opt/muse/skills/device-data/SKILL.md:11-26"
+  }
+}

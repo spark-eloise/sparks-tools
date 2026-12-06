@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-design-token-audit",
+  "fields": {
+    "desc": "Audit token usage across a product for coverage, drift, and hard-coded values.",
+    "trigger": "When you ask to audit tokens you suspect are being bypassed",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/design-token-audit/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/design-token-audit/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/design-token-audit/SKILL.md (no schedule stated in the file)"
+  }
+}

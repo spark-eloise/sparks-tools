@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-documentation-template",
+  "fields": {
+    "desc": "Generate a reusable documentation scaffold for components, patterns, or guidelines.",
+    "trigger": "When you ask to standardise how a design system is documented",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/documentation-template/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/documentation-template/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/documentation-template/SKILL.md (no schedule stated in the file)"
+  }
+}

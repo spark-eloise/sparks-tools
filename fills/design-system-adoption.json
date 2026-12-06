@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-design-system-adoption",
+  "fields": {
+    "desc": "Create adoption strategy and enablement materials to drive design system usage.",
+    "trigger": "When you ask to drive uptake of a design system that teams ignore",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/design-system-adoption/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/design-system-adoption/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/design-system-adoption/SKILL.md (no schedule stated in the file)"
+  }
+}

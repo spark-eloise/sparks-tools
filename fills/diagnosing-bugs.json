@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-diagnosing-bugs",
+  "fields": {
+    "desc": "Diagnosis loop for hard bugs and performance regressions.",
+    "trigger": "When you ask to diagnose or debug something broken, throwing, failing or slow",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/diagnosing-bugs/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/diagnosing-bugs/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/diagnosing-bugs/SKILL.md (no schedule stated in the file)"
+  }
+}

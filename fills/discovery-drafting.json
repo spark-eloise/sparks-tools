@@ -1,0 +1,31 @@
+{
+  "id": "s-custom-discovery-drafting",
+  "fields": {
+    "desc": "Draft a story by discovery, with retrospective bible reconciliation. It covers discovery writing, story kernels, reconciling a chapter, dead ends, and drafting sprints.",
+    "trigger": "When you ask about discovery writing, drafting without an outline, a story kernel, or reconciling a chapter",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "story reindex .",
+        "does": "Rebuilds the _index.md registry tables; run after each reconcile loop",
+        "example": null
+      },
+      {
+        "cmd": "story wordcount . --write",
+        "does": "Update word counts; run after each reconcile loop",
+        "example": null
+      },
+      {
+        "cmd": "story check .",
+        "does": "Check the story project; run after each reconcile loop",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/discovery-drafting/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/discovery-drafting/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/discovery-drafting/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/discovery-drafting/SKILL.md:109-111 and :123"
+  }
+}

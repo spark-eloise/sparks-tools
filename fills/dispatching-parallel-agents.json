@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-dispatching-parallel-agents",
+  "fields": {
+    "desc": "Dispatch parallel agents for two or more independent tasks that can be worked on without shared state or sequential dependencies.",
+    "trigger": "When you ask to handle 2+ independent tasks that can run in parallel without shared state",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/dispatching-parallel-agents/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/dispatching-parallel-agents/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/dispatching-parallel-agents/SKILL.md (no schedule stated in the file)"
+  }
+}

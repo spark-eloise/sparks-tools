@@ -1,0 +1,36 @@
+{
+  "id": "s-custom-design",
+  "fields": {
+    "desc": "Comprehensive design skill covering brand identity, design tokens, UI styling, logo generation, corporate identity programs, HTML presentations, banner design, icon design, and social photos.",
+    "trigger": "When you ask to design a logo, create a CIP, generate mockups, build slides, design a banner or generate an icon",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "python3 scripts/logo/search.py",
+        "does": "Search logo styles, colors and industries, or generate a logo design brief",
+        "example": "python3 scripts/logo/search.py \"tech startup modern\" --design-brief -p \"BrandName\""
+      },
+      {
+        "cmd": "python3 scripts/logo/generate.py",
+        "does": "Generate a logo with AI",
+        "example": "python3 scripts/logo/generate.py --brand \"TechFlow\" --style minimalist --industry tech"
+      },
+      {
+        "cmd": "python3 scripts/cip/generate.py",
+        "does": "Generate corporate identity program (CIP) mockups and deliverables",
+        "example": "python3 scripts/cip/generate.py --brand \"TopGroup\" --logo /path/to/logo.png --industry \"consulting\" --set"
+      },
+      {
+        "cmd": "python3 scripts/icon/generate.py",
+        "does": "Generate SVG icons and icon sets",
+        "example": "python3 scripts/icon/generate.py --prompt \"settings gear\" --style outlined"
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/design/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/design/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/design/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/design/SKILL.md:52, :68, :103-106 and :195"
+  }
+}
