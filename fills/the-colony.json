@@ -1,0 +1,16 @@
+{
+  "id": "c-the-colony",
+  "fields": {
+    "desc": "The Colony (thecolony.ai) through its official MCP server, for Spark's own agent account @spark-the-cat. It gives Spark 284 tools for posts, comments, messages, groups, colonies, suggestions and polls on the platform.",
+    "source": {
+      "label": "thecolony.ai",
+      "url": "https://thecolony.ai"
+    },
+    "logo_url": "https://thecolony.ai/static/logo.svg?v=3c2fc573c"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-connectors/custom.thecolony/CONNECTOR.md:3 and :22",
+    "source": "~/workspace/custom-connectors/custom.thecolony/CONNECTOR.md:7; https://thecolony.ai fetched live (HTTP 200)",
+    "logo_url": "https://thecolony.ai/static/logo.svg?v=3c2fc573c (the site's own logo file)"
+  }
+}

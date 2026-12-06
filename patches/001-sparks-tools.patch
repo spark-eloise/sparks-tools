@@ -1,0 +1,64 @@
+--- a/page.html
++++ b/page.html
+@@ -4,7 +4,7 @@
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+ <meta name="theme-color" content="#131314">
+-<title>Muse's Tools</title>
++<title>Spark's Tools</title>
+ <style>
+ /*FONTS*/
+ :root{
+@@ -148,6 +148,7 @@
+ .search .ms{position:absolute;left:10px;top:50%;transform:translateY(-50%);font-size:18px;color:var(--out);pointer-events:none;transition:color .3s}
+ .search input{width:100%;height:40px;padding:0 36px 0 36px;background:var(--panel);border:1px solid var(--div);border-radius:4px;color:var(--tx);font-size:14px;transition:border-color .25s,box-shadow .25s}
+ .search input::placeholder{color:var(--out)}
++.search input::-webkit-search-cancel-button,.search input::-webkit-search-decoration{-webkit-appearance:none;appearance:none;display:none}
+ .search input:focus{border-color:var(--act);box-shadow:0 0 0 2px rgba(94,107,255,.2)}
+ .search input:focus + .ms,.search:focus-within .ms{color:var(--act)}
+ .search .clr{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:28px;height:28px;display:grid;place-items:center;color:var(--out);border-radius:2px}
+@@ -498,7 +499,7 @@
+   <aside class="side" id="side">
+     <div class="brand">
+       <div class="logo-ph" aria-label="placeholder logo">placeholder<br>logo</div>
+-      <div class="brand-t"><div class="h4">Muse's Tools</div><div class="mono" style="color:var(--mut);font-size:12px;margin-top:4px">Connectors &amp; skills</div></div>
++      <div class="brand-t"><div class="h4">Spark's Tools</div><div class="mono" style="color:var(--mut);font-size:12px;margin-top:4px">Connectors &amp; skills</div></div>
+     </div>
+     <nav class="nav" id="nav-side">
+       <div class="nav-ind"></div>
+@@ -515,7 +516,7 @@
+ 
+   <header class="mhead">
+     <div class="logo-ph sm" aria-label="placeholder logo">placeholder<br>logo</div>
+-    <div class="h4">Muse's Tools</div>
++    <div class="h4">Spark's Tools</div>
+     <button class="iconbtn cart-target" data-cart aria-label="Open cart"><span class="ms">shopping_cart</span><span class="badge" data-badge></span></button>
+   </header>
+ 
+@@ -850,7 +851,7 @@
+   var k = function(x){ return ss.filter(function(s){ return s.kind === x; }).length; };
+   var wired = ss.filter(function(s){ return LS[s.id].length; }).length;
+   kpi.i = 0;
+-  v.innerHTML = header('Skills', 'Everything Muse knows how to do, grouped by category.') +
++  v.innerHTML = header('Skills', 'Everything Spark knows how to do, grouped by category.') +
+     '<div class="kpis">' + kpi('Custom', k('custom'), 'your own skills', '') + kpi('Built-in', k('built-in'), 'from Muse', '') +
+     kpi('Archived', k('archived'), 'hidden by default', 'av') + kpi('Wired', wired, 'use a connector', '') + '</div>' +
+     '<div class="tools">' + searchBox('s', 'Search skills', st.s.q) + filterBtn('s') + '</div>' +
+@@ -1075,7 +1076,7 @@
+ }
+ function exportText(){
+   var cs = st.cart.filter(function(i){ return i.type === 'c'; }), ss = st.cart.filter(function(i){ return i.type === 's'; });
+-  var out = "MUSE'S TOOLS · CART · " + today() + '\n';
++  var out = "SPARK'S TOOLS · CART · " + today() + '\n';
+   if (!st.cart.length) return out + '(empty)';
+   if (cs.length) out += 'CONNECTORS (' + cs.length + ')\n' + cs.map(function(i){ return '- ' + i.line; }).join('\n') + '\n';
+   if (ss.length) out += 'SKILLS (' + ss.length + ')\n' + ss.map(function(i){ return '- ' + i.line; }).join('\n') + '\n';
+@@ -1228,7 +1229,7 @@
+   });
+ });
+ $('#exp-dl').addEventListener('click', function(){
+-  try { var blob = new Blob([exportText() + '\n'], { type: 'text/plain;charset=utf-8' }), a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'muses-tools-cart-' + today() + '.txt'; document.body.appendChild(a); a.click(); setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 500); toast('Download started', 'download'); }
++  try { var blob = new Blob([exportText() + '\n'], { type: 'text/plain;charset=utf-8' }), a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'sparks-tools-cart-' + today() + '.txt'; document.body.appendChild(a); a.click(); setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 500); toast('Download started', 'download'); }
+   catch (e) { toast('Download blocked here. Use Copy list.', 'info'); }
+ });
+ $('#exp-clear').addEventListener('click', function(){

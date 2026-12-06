@@ -1,0 +1,38 @@
+{
+  "id": "s-custom-google-workspace",
+  "fields": {
+    "desc": "Guidance for working with Google Docs, Sheets and Slides through the Google connectors: which connector does what, the rules that keep every edit in the user's existing file, and a tested reference for how each app's API behaves.",
+    "trigger": "When you ask to create or change a Google Docs, Sheets, Slides or Drive file",
+    "freq": "On demand",
+    "source": null,
+    "commands": [
+      {
+        "cmd": "docs_index.py outline, find, new-table, fill-table",
+        "does": "Docs positions, text search with bold and suggestion state, adding a filled table in one call, filling an existing table",
+        "example": null
+      },
+      {
+        "cmd": "sheets_helper.py range, format, cells",
+        "does": "A1 ranges to grid ranges, formatting batches from a short spec, reading formulas and error cells",
+        "example": null
+      },
+      {
+        "cmd": "slides_helper.py outline, build",
+        "does": "Real slide geometry with overflow and overlap warnings, building slides from an inch-based spec",
+        "example": null
+      },
+      {
+        "cmd": "render_export.py",
+        "does": "Decoding a PDF export into page images to look at",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/google-workspace/SKILL.md:3 and :8",
+    "trigger": "~/workspace/custom-skills/google-workspace/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/google-workspace/SKILL.md:3 (trigger-based, no schedule stated)",
+    "source": "left empty: no repository or website named in SKILL.md; INDEX.md:153 says it came in a zip from Claude",
+    "commands": "~/workspace/custom-skills/google-workspace/SKILL.md:63-66 (helper scripts table)"
+  }
+}

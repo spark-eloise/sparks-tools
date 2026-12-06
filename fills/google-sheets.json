@@ -1,0 +1,9 @@
+{
+  "id": "c-google-sheets",
+  "fields": {
+    "logo_url": "https://www.gstatic.com/images/branding/product/2x/sheets_2020q4_48dp.png"
+  },
+  "sources": {
+    "logo_url": "https://www.gstatic.com/images/branding/product/2x/sheets_2020q4_48dp.png (Google's own branding files, 96x96 PNG)"
+  }
+}
