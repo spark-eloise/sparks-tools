@@ -1,9 +1,1 @@
-{
-  "id": "c-ifixai",
-  "fields": {
-    "desc": "iFixAi through its hosted MCP server, connected by an OAuth browser sign-in. The connection is authorized only: no audit or other operation runs until it is explicitly approved in chat."
-  },
-  "sources": {
-    "desc": "~/workspace/custom-connectors/custom.ifixai/CONNECTOR.md:3 and :9-13"
-  }
-}
+{"fields":{"source":{"label":"ifixai.ai","url":"https://www.ifixai.ai"}},"id":"c-ifixai","sources":{"source":"https://www.ifixai.ai/ (fetched live via Firecrawl search and scrape on 2026-12-06; page title: iFixAi: the Independent Auditor for AI Agents)"}}
