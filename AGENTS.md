@@ -94,12 +94,8 @@ A GitHub Action (`.github/workflows/format-check.yml`) reads every issue and pul
 
 A second Action (`.github/workflows/privacy-scan.yml`) scans every issue, comment, pull request and push to `main` for emails, phone numbers, street addresses, keys and similar. It never repeats what it finds. It only says where, labels the item `code-black` and notifies the owner. Remove the information at once. A false positive can be silenced by writing `privacy-scan: ignore` on that line.
 
-A third Action (`.github/workflows/metadata.yml`) fills in what is missing on every open issue and pull request, when it changes and once a day:
+A third Action (`.github/workflows/metadata.yml`) fills in what is missing on every open issue and pull request (assignee, type, label, milestone, fields) and fixes a type and a label that contradict each other. Its defaults are a safety net, not a choice: set the right values yourself.
 
-- **Issues:** assignee `spark-eloise`, a type and its matching label, a milestone, and the 4 fields. Defaults: Priority High for a Bug and Medium otherwise, Start date the day the issue was opened (Toronto time), Target date the next day, Effort Low.
-- **Pull requests:** assignee `spark-eloise`, a label from the ticked **Type of Change** box (Refactor / Chore gives `setup`), and a milestone.
-- **Milestone:** the open milestone due soonest, otherwise the newest open one, otherwise a new `Backlog` milestone.
-- **Contradictions:** if the type and the type label disagree, the type wins, unless a type label was added later: then that label wins and the type follows. Other type labels are removed.
-- **Code Black:** an issue with the `code-black` label gets Priority Code Black and a Target date of today.
+## Robots and ROBOTS.md
 
-It only fills empty values, so set the right ones yourself: the defaults are a safety net, not a choice.
+`ROBOTS.md` describes every workflow and what it really does. When you change anything in `.github/workflows/`, `.github/scripts/` or `scripts/`, update `ROBOTS.md` in the same commit or pull request so it stays true. The CI Pipeline fails otherwise.
