@@ -1,1 +1,0 @@
-{"fields":{"source":{"label":"muse.ai","url":"https://muse.ai"}},"id":"c-muse-mail","sources":{"source":"https://muse.ai (fetched live via Firecrawl scrape on 2026-12-06; official Muse landing page, mailboxes use the muse.ai domain per /opt/hatch/connectors/muse_mail/CONNECTOR.md)"}}

@@ -1,16 +1,26 @@
 {
-  "id": "c-notion",
+  "id": "s-custom-notion",
   "fields": {
-    "desc": "Notion holds your pages, notes and databases, reached through Notion's hosted MCP server.",
-    "source": {
-      "label": "notion.com",
-      "url": "https://www.notion.com"
-    },
-    "logo_url": "https://www.notion.com/front-static/logo-ios.png"
+    "desc": "Search, read, create, and update Notion pages via the Notion MCP.",
+    "trigger": "When you ask to search, read, create, or update a Notion page",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "notion-cli <subcommand> [options]",
+        "does": "Run the Notion CLI to interact with Notion pages, databases, and workspace content via the hosted Notion MCP server",
+        "example": "notion-cli status"
+      },
+      {
+        "cmd": "notion-cli call-tool --name <tool> --arguments-json '<json-object>'",
+        "does": "Call an MCP tool; use list-tools first to discover the tool catalogue and each tool's input_schema",
+        "example": null
+      }
+    ]
   },
   "sources": {
-    "desc": "/opt/hatch/connectors/notion/CONNECTOR.md:3",
-    "source": "https://www.notion.com (fetched live, HTTP 200)",
-    "logo_url": "https://www.notion.com/front-static/logo-ios.png (the site's own apple-touch-icon, linked from notion.com; 512x512 PNG, 8,078 bytes, verified live)"
+    "desc": "~/workspace/custom-skills/notion/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/notion/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/notion/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/notion/SKILL.md:16-35"
   }
 }
