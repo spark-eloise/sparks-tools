@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-critique-color",
+  "fields": {
+    "desc": "Critique a rendered screen's colour: contrast ratios, palette coherence, and semantic meaning.",
+    "trigger": "When you ask to review colour on one screen",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/critique-color/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/critique-color/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/critique-color/SKILL.md (no schedule stated in the file)"
+  }
+}

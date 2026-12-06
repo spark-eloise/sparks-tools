@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-critique-brand-consistency",
+  "fields": {
+    "desc": "Critique a rendered screen against mood.md, voice.md, and tokens.md.",
+    "trigger": "When you ask to check brand compliance and mood.md, voice.md and tokens.md exist",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/critique-brand-consistency/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/critique-brand-consistency/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/critique-brand-consistency/SKILL.md (no schedule stated in the file)"
+  }
+}

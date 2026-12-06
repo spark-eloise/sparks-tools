@@ -1,0 +1,13 @@
+{
+  "id": "s-built-in-customer-outreach",
+  "fields": {
+    "desc": "Plan and send consented email, SMS and newsletter outreach to the user's customers or subscribers, then measure replies and results.",
+    "trigger": "When you ask to plan or send outreach to your customers or subscribers",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/customer-outreach/skill.yaml:3",
+    "trigger": "/opt/muse/skills/customer-outreach/skill.yaml:3",
+    "freq": "/opt/muse/skills/customer-outreach/SKILL.md (no schedule stated in the file)"
+  }
+}

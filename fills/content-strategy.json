@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-content-strategy",
+  "fields": {
+    "desc": "Define what content a product needs, how it is structured, and who owns it.",
+    "trigger": "When you ask for help where content itself is the problem",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/content-strategy/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/content-strategy/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/content-strategy/SKILL.md (no schedule stated in the file)"
+  }
+}

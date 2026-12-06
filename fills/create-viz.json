@@ -1,0 +1,21 @@
+{
+  "id": "s-custom-create-viz",
+  "fields": {
+    "desc": "Create publication-quality visualizations with Python.",
+    "trigger": "When you ask to turn query results or a DataFrame into a chart or plot for a report or presentation",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "/create-viz <data source> [chart type] [additional instructions]",
+        "does": "Create a visualization from a data source, with an optional chart type and additional instructions",
+        "example": "/create-viz Show monthly revenue for the last 12 months as a line chart with the trend highlighted"
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/create-viz/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/create-viz/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/create-viz/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/create-viz/SKILL.md:16 and :138"
+  }
+}

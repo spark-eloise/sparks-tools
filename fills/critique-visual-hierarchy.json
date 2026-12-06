@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-critique-visual-hierarchy",
+  "fields": {
+    "desc": "Critique a rendered screen's hierarchy: entry point, eye flow, weight distribution, and emphasis.",
+    "trigger": "When you ask about a screen where attention lands in the wrong place",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/critique-visual-hierarchy/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/critique-visual-hierarchy/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/critique-visual-hierarchy/SKILL.md (no schedule stated in the file)"
+  }
+}

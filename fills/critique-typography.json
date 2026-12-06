@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-critique-typography",
+  "fields": {
+    "desc": "Critique a rendered screen's typography: scale usage, readability, consistency, and token compliance.",
+    "trigger": "When you ask to review type on a screen",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/critique-typography/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/critique-typography/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/critique-typography/SKILL.md (no schedule stated in the file)"
+  }
+}

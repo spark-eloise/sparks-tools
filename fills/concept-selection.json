@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-concept-selection",
+  "fields": {
+    "desc": "Choose between competing concepts against criteria fixed in advance, and record what each rejected concept was testing.",
+    "trigger": "When you ask to pick a winner among several live concepts",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/concept-selection/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/concept-selection/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/concept-selection/SKILL.md (no schedule stated in the file)"
+  }
+}

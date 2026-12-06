@@ -1,0 +1,31 @@
+{
+  "id": "s-custom-create-slack-app",
+  "fields": {
+    "desc": "Create, scaffold, or bootstrap a new Slack app or agent from scratch with the Slack CLI. It covers prerequisites, authentication, choosing a workspace to install into, and creating a project from a Bolt template locally.",
+    "trigger": "When you ask to create a Slack app, a new Bolt app, or start a Slack agent",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "SLACK_CMD version",
+        "does": "Verify the Slack CLI version to confirm everything is working",
+        "example": null
+      },
+      {
+        "cmd": "SLACK_CMD sandbox list --team <team_id>",
+        "does": "List existing developer sandboxes, passing --team so the CLI does not stop to ask which authentication to use",
+        "example": null
+      },
+      {
+        "cmd": "SLACK_CMD create <project-name> -t <template-repo>",
+        "does": "Create a new Slack app project from a Bolt template",
+        "example": "SLACK_CMD create my-slack-app -t slack-samples/bolt-js-starter-template"
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/create-slack-app/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/create-slack-app/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/create-slack-app/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/create-slack-app/SKILL.md:25, :61 and :156-169"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-critique-composition",
+  "fields": {
+    "desc": "Critique a rendered screen's composition: balance, whitespace, rhythm, and gestalt grouping.",
+    "trigger": "When you ask about a layout that feels off but whose hierarchy is fine",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/critique-composition/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/critique-composition/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/critique-composition/SKILL.md (no schedule stated in the file)"
+  }
+}

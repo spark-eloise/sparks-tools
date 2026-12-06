@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-critique-affordance",
+  "fields": {
+    "desc": "Critique a rendered screen's affordances: what looks clickable, state visibility, CTA clarity, and action discoverability.",
+    "trigger": "When you ask to review an existing screen's affordances",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/critique-affordance/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/critique-affordance/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/critique-affordance/SKILL.md (no schedule stated in the file)"
+  }
+}

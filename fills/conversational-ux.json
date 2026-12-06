@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-conversational-ux",
+  "fields": {
+    "desc": "Design voice and conversational interfaces: dialog flows, error recovery, and persona.",
+    "trigger": "When you ask to design an interface that speaks and listens rather than being tapped",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/conversational-ux/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/conversational-ux/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/conversational-ux/SKILL.md (no schedule stated in the file)"
+  }
+}

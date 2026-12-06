@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-computer-use",
+  "fields": {
+    "desc": "Guidance to read before doing something in an app on the person's own computer, looking at their screen, or using computer use. Computer use lets Claude take screenshots of the desktop and control it with clicks, typing and scrolling through the Claude desktop app.",
+    "trigger": "When you ask to do something in an app on your own computer, look at your screen, or use computer use",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/computer-use/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/computer-use/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/computer-use/SKILL.md (no schedule stated in the file)"
+  }
+}

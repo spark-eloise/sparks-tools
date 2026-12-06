@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-critique-information-density",
+  "fields": {
+    "desc": "Critique a rendered screen's density: cognitive load, content prioritisation, scanning patterns, and progressive disclosure.",
+    "trigger": "When you ask about a screen that feels overwhelming",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/critique-information-density/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/critique-information-density/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/critique-information-density/SKILL.md (no schedule stated in the file)"
+  }
+}
