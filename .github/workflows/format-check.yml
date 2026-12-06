@@ -1,0 +1,120 @@
+name: Format check
+
+# Checks every issue and pull request, whoever or whatever created it
+# (website, API, connector, gh, an agent). It only reads the text from the
+# event and never checks out or runs any pull request code.
+on:
+  issues:
+    types: [opened, edited, reopened]
+  pull_request_target:
+    types: [opened, edited, reopened, synchronize]
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+  pull-requests: write
+
+jobs:
+  check:
+    name: Check the format
+    if: github.event_name == 'issues' || github.event_name == 'pull_request_target'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const MARK = '<!-- format-check -->';
+            const isPR = context.eventName === 'pull_request_target';
+            const item = isPR ? context.payload.pull_request : context.payload.issue;
+            if (item.user && item.user.type === 'Bot') { core.info('Bot author, skipped.'); return; }
+            const body = item.body || '';
+            const title = item.title || '';
+
+            // Split the text into { heading: content }, ignoring HTML comments.
+            function sections(text) {
+              const clean = text.replace(/<!--[\s\S]*?-->/g, '').replace(/\r/g, '');
+              const out = {}; let cur = null;
+              for (const line of clean.split('\n')) {
+                const m = line.match(/^#{2,4}\s+(.+?)\s*$/);
+                if (m) { cur = m[1].trim().toLowerCase(); out[cur] = ''; }
+                else if (cur !== null) out[cur] += line + '\n';
+              }
+              return out;
+            }
+            const words = (s) => s.replace(/^\s*[-*]\s*\[[ xX]\].*$/gm, '').replace(/_No response_/g, '').trim();
+
+            const problems = [];
+            const need = (secs, heading, minLen, label) => {
+              const v = secs[heading.toLowerCase()];
+              if (v === undefined) { problems.push(`Missing the **${label || heading}** section.`); return; }
+              if (words(v).length < minLen) problems.push(`The **${label || heading}** section is empty or too short (at least ${minLen} characters).`);
+            };
+
+            if (isPR) {
+              const s = sections(body);
+              const summary = s['summary'];
+              if (summary === undefined) problems.push('Missing the **Summary** section.');
+              else if (words(summary.replace(/^\s*Closes\s*#\s*$/gim, '')).length < 20) problems.push('The **Summary** section is empty or too short (at least 20 characters). Say what changed and why.');
+              const type = s['type of change'];
+              if (type === undefined) problems.push('Missing the **Type of Change** section.');
+              else if (!/^\s*[-*]\s*\[[xX]\]/m.test(type)) problems.push('Tick at least one box in **Type of Change**.');
+              const tested = s['how was this tested?'];
+              if (tested === undefined) problems.push('Missing the **How Was This Tested?** section.');
+              else if (!/^\s*[-*]\s*\[[xX]\]/m.test(tested) && words(tested).length < 15) problems.push('In **How Was This Tested?**, tick a box or describe the test (at least 15 characters).');
+            } else {
+              const s = sections(body);
+              const bug = () => { need(s, 'What happened?', 10); need(s, 'Steps to Reproduce', 10);
+                if ((s['steps to reproduce'] || '').includes("Go to '...'")) problems.push('**Steps to Reproduce** still has the template placeholder text. Write the real steps.');
+                need(s, 'Severity', 3); need(s, 'Environment & Version', 3); };
+              const feat = () => { need(s, 'Problem Statement', 10); need(s, 'Proposed Solution', 10); };
+              if (/^\[bug\]/i.test(title)) bug();
+              else if (/^\[feat\]/i.test(title)) feat();
+              else {
+                const before = problems.length; bug(); const bugProblems = problems.splice(before);
+                feat(); const featProblems = problems.splice(before);
+                if (bugProblems.length && featProblems.length) problems.push('This issue does not follow either issue form. Open it with **Bug Report** or **Feature Request** at /issues/new/choose and fill every required field.');
+              }
+            }
+
+            const number = item.number;
+            const { owner, repo } = context.repo;
+            const comments = await github.paginate(github.rest.issues.listComments, { owner, repo, issue_number: number, per_page: 100 });
+            const mine = comments.find(c => c.body && c.body.startsWith(MARK));
+
+            if (!problems.length) {
+              if (mine) await github.rest.issues.deleteComment({ owner, repo, comment_id: mine.id });
+              try { await github.rest.issues.removeLabel({ owner, repo, issue_number: number, name: 'needs-format' }); } catch (e) { /* not labelled */ }
+              core.info('Format OK.');
+              return;
+            }
+            const what = isPR ? 'pull request description' : 'issue';
+            const text = MARK + `\n**Format check failed.** Please edit this ${what} (do not open a new one) and fix:\n\n` +
+              problems.map(p => '- ' + p).join('\n') +
+              (isPR ? '\n\nUse the headings from `.github/pull_request_template.md`.' : '\n\nUse the issue forms: https://github.com/' + owner + '/' + repo + '/issues/new/choose') +
+              '\n\nIt is checked again automatically when you edit it.' +
+              (isPR ? '' : ' Issues still failing a day after the last activity are closed automatically.');
+            if (mine) await github.rest.issues.updateComment({ owner, repo, comment_id: mine.id, body: text });
+            else await github.rest.issues.createComment({ owner, repo, issue_number: number, body: text });
+            await github.rest.issues.addLabels({ owner, repo, issue_number: number, labels: ['needs-format'] });
+            core.setFailed('Format check failed: ' + problems.join(' | '));
+
+  close-stale:
+    name: Close issues that were never fixed
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            const cutoff = Date.now() - 24 * 3600 * 1000;
+            const issues = await github.paginate(github.rest.issues.listForRepo, { owner, repo, state: 'open', labels: 'needs-format', per_page: 100 });
+            for (const i of issues) {
+              if (i.pull_request) continue;
+              if (new Date(i.updated_at).getTime() > cutoff) continue;
+              await github.rest.issues.createComment({ owner, repo, issue_number: i.number, body: 'Closed: this issue still did not follow the issue form after a day. Please open a new one with the form: https://github.com/' + owner + '/' + repo + '/issues/new/choose' });
+              await github.rest.issues.update({ owner, repo, issue_number: i.number, state: 'closed', state_reason: 'not_planned' });
+            }
