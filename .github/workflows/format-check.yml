@@ -6,7 +6,7 @@ name: Format check
 on:
   issues:
     types: [opened, edited, reopened]
-  pull_request_target:
+  pull_request:
     types: [opened, edited, reopened, synchronize]
   schedule:
     - cron: '17 4 * * *'
@@ -20,14 +20,14 @@ permissions:
 jobs:
   check:
     name: Check the format
-    if: github.event_name == 'issues' || github.event_name == 'pull_request_target'
+    if: github.event_name == 'issues' || github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/github-script@v7
         with:
           script: |
             const MARK = '<!-- format-check -->';
-            const isPR = context.eventName === 'pull_request_target';
+            const isPR = context.eventName === 'pull_request';
             const item = isPR ? context.payload.pull_request : context.payload.issue;
             if (item.user && item.user.type === 'Bot') { core.info('Bot author, skipped.'); return; }
             const body = item.body || '';
