@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-algorithmic-art",
+  "fields": {
+    "desc": "Create algorithmic art using p5.js with seeded randomness and interactive parameter exploration, making original work rather than copying existing artists.",
+    "trigger": "When you ask to create art using code, generative art, algorithmic art, flow fields, or particle systems",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/algorithmic-art/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/algorithmic-art/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/algorithmic-art/SKILL.md (no schedule stated in the file)"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-animation-principles",
+  "fields": {
+    "desc": "Apply animation principles (easing, staging, follow-through) to one specific UI motion.",
+    "trigger": "When you ask to tune how one specific animation feels",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/animation-principles/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/animation-principles/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/animation-principles/SKILL.md (no schedule stated in the file)"
+  }
+}

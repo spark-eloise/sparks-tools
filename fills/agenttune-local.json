@@ -1,0 +1,46 @@
+{
+  "id": "s-custom-agenttune-local",
+  "fields": {
+    "desc": "Private, local-only AgentTune toolset: lists and fetches the 43 communication templates from a local clone, merges a bounded preferences block into an instruction file with backup and diff preview, and lints instruction files. No network calls.",
+    "trigger": "When you ask to tune Spark's communication rules, apply a template, or merge a rule block into a core file",
+    "freq": "On demand",
+    "source": {
+      "label": "github.com/bernardjhuang/agenttune",
+      "url": "https://github.com/bernardjhuang/agenttune"
+    },
+    "commands": [
+      {
+        "cmd": "agenttune_local.py list",
+        "does": "List the 43 templates stored in the local clone",
+        "example": "python3 ~/workspace/tools-agenttune-local/agenttune_local.py <command>"
+      },
+      {
+        "cmd": "agenttune_local.py get <system> <slug>",
+        "does": "Print one template body",
+        "example": null
+      },
+      {
+        "cmd": "agenttune_local.py merge --target <file> --add-file <file>",
+        "does": "Preview a merge of a preferences block into an instruction file (diff shown, nothing written); add --yes to apply",
+        "example": null
+      },
+      {
+        "cmd": "agenttune_local.py check --file <file>",
+        "does": "Local lint of an instruction file: duplicate lines, lines over 300 chars, absolute wording, uncertainty-suppression candidates",
+        "example": null
+      },
+      {
+        "cmd": "agenttune_local.py recommend --goal <goal>",
+        "does": "Research-backed rules for one of 8 goals (directness, anti-sycophancy, conciseness, reasoning, precedence, warmth-without-flattery, multi-agent, coding)",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/agenttune-local/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/agenttune-local/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/agenttune-local/SKILL.md (no schedule stated in the file)",
+    "source": "~/workspace/custom-skills/agenttune-local/SKILL.md:3",
+    "commands": "~/workspace/custom-skills/agenttune-local/SKILL.md:14-37"
+  }
+}

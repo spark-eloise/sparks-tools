@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-beautiful-prose",
+  "fields": {
+    "desc": "A hard-edged writing style contract for timeless, forceful English prose without modern AI tics.",
+    "trigger": "When you ask for prose or rewrites that must be clean, exact, concrete, and free of AI cadence or filler",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/beautiful-prose/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/beautiful-prose/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/beautiful-prose/SKILL.md (no schedule stated in the file)"
+  }
+}

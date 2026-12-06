@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-animation-performance",
+  "fields": {
+    "desc": "Keep web animations inside the frame budget: animate composite-only properties, keep motion off the main thread when the page is busy, and find the cause when an animation drops frames.",
+    "trigger": "When you ask about an animation that is janky, choppy, stutters, or drops frames",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/animation-performance/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/animation-performance/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/animation-performance/SKILL.md (no schedule stated in the file)"
+  }
+}

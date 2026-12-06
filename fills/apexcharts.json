@@ -1,0 +1,18 @@
+{
+  "id": "s-custom-apexcharts",
+  "fields": {
+    "desc": "AI skill for building ApexCharts.js charts and data visualizations (targets v8). Covers correct data formats, lifecycle, formatters, tree-shaking, SSR, and the feature platform, and knows which chart types ship in the default bundle and which need an explicit import or the full bundle.",
+    "trigger": "When you ask to create, configure, or troubleshoot any chart using ApexCharts",
+    "freq": "On demand",
+    "source": {
+      "label": "github.com/apexcharts/apexcharts.js",
+      "url": "https://github.com/apexcharts/apexcharts.js"
+    }
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/apexcharts/SKILL.md:4",
+    "trigger": "~/workspace/custom-skills/apexcharts/SKILL.md:5",
+    "freq": "~/workspace/custom-skills/apexcharts/SKILL.md (no schedule stated in the file)",
+    "source": "~/workspace/custom-skills/apexcharts/SKILL.md:24"
+  }
+}

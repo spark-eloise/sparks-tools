@@ -1,0 +1,31 @@
+{
+  "id": "s-archived-basin",
+  "fields": {
+    "desc": "Build and troubleshoot Cloudflare Basin analytics workflows with Basin Pipelines, Basin Catalog, and Basin SQL. Use for streaming data into R2 Iceberg tables, managing catalogs, or querying those tables.",
+    "trigger": "When you ask to stream data into R2 Iceberg tables, manage catalogs, or query those tables",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "wrangler basin pipelines",
+        "does": "Basin Pipelines: receive events, transform rows, and deliver to R2",
+        "example": null
+      },
+      {
+        "cmd": "wrangler basin catalog",
+        "does": "Basin Catalog: manage Iceberg metadata, table maintenance, and engine access",
+        "example": null
+      },
+      {
+        "cmd": "wrangler basin sql",
+        "does": "Basin SQL: query Iceberg tables with analytical SQL",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/basin/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/basin/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/basin/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills-archive/basin/SKILL.md:24"
+  }
+}

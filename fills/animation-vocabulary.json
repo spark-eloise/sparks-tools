@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-animation-vocabulary",
+  "fields": {
+    "desc": "Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term.",
+    "trigger": "When you ask \"what's it called when...\" or describe a motion effect without knowing its name",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/animation-vocabulary/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/animation-vocabulary/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/animation-vocabulary/SKILL.md (no schedule stated in the file)"
+  }
+}

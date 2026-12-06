@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-ask-matt",
+  "fields": {
+    "desc": "Ask which skill or flow fits your situation: a router over the skills in this repo.",
+    "trigger": "When you ask which skill or flow fits your situation",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/ask-matt/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/ask-matt/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/ask-matt/SKILL.md (no schedule stated in the file)"
+  }
+}

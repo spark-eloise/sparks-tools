@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-apple-design",
+  "fields": {
+    "desc": "Apple's approach to interface design and fluid, physical motion, translated for the web, covering gesture-driven UI, springs, drag and swipe, translucent materials, and typography.",
+    "trigger": "When you ask to build or review gesture-driven UI, spring animations, or Apple-style interfaces",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/apple-design/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/apple-design/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/apple-design/SKILL.md (no schedule stated in the file)"
+  }
+}

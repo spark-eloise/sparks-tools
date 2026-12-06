@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-banner-design",
+  "fields": {
+    "desc": "Design banners for social media, ads, website heroes, creative assets, and print, with multiple art direction options and optional generated or supplied visuals.",
+    "trigger": "When you ask to design, create, or generate a banner for a platform such as Facebook, LinkedIn, or a website hero",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/banner-design/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/banner-design/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/banner-design/SKILL.md (no schedule stated in the file)"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "s-custom-ai-agents-architect",
+  "fields": {
+    "desc": "Expert guidance on designing and building autonomous AI agents, covering tool use, memory systems, planning strategies, and multi-agent orchestration.",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/ai-agents-architect/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/ai-agents-architect/SKILL.md (no schedule stated in the file)"
+  }
+}

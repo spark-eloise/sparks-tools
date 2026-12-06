@@ -1,0 +1,11 @@
+{
+  "id": "s-custom-better-accessibility",
+  "fields": {
+    "desc": "Reviews and fixes keyboard and focus behavior, ARIA, accessible names, forms, screen-reader announcements, motion and zoom against WCAG 2.2.",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/better-accessibility/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/better-accessibility/SKILL.md (no schedule stated in the file)"
+  }
+}

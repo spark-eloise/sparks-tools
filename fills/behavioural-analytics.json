@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-behavioural-analytics",
+  "fields": {
+    "desc": "Read funnels, retention curves, and event data as a designer, separating a design problem from a tracking artefact.",
+    "trigger": "When you ask why people drop off, handing over product data you did not design",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/behavioural-analytics/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/behavioural-analytics/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/behavioural-analytics/SKILL.md (no schedule stated in the file)"
+  }
+}

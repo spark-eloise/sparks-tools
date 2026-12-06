@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-animate",
+  "fields": {
+    "desc": "Build an animation from scratch, deciding whether it should animate at all, its purpose, tool, properties, curve and duration, interruption, and exit, then write the implementation.",
+    "trigger": "When you ask to animate something, add motion, make a component feel alive, or build a transition",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/animate/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/animate/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/animate/SKILL.md (no schedule stated in the file)"
+  }
+}
