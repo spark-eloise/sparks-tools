@@ -1,0 +1,16 @@
+{
+  "id": "c-shelvio",
+  "fields": {
+    "desc": "Manage your resale items in Shelvio: find items, create listings from photos, edit listing text and prices, and get copy to paste into other marketplaces. A Shelvio account is required.",
+    "source": {
+      "label": "shelvio.ai",
+      "url": "https://shelvio.ai"
+    },
+    "logo_url": "https://shelvio.ai/apple-touch-icon.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/shelvio/CONNECTOR.md:3",
+    "source": "https://shelvio.ai (fetched live)",
+    "logo_url": "https://shelvio.ai/apple-touch-icon.png (the site's own logo file)"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-todoist",
+  "fields": {
+    "desc": "Todoist holds the user's tasks and projects.",
+    "source": {
+      "label": "todoist.com",
+      "url": "https://todoist.com"
+    },
+    "logo_url": "https://todoist.com/static/apple-touch-icon.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/todoist/CONNECTOR.md:3",
+    "source": "https://todoist.com (fetched live, HTTP 200)",
+    "logo_url": "https://todoist.com/static/apple-touch-icon.png (the site's own apple-touch-icon; PNG 180x180, 4,759 bytes, verified live)"
+  }
+}

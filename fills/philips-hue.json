@@ -1,0 +1,16 @@
+{
+  "id": "c-philips-hue",
+  "fields": {
+    "desc": "Control the user's Hue lights through the Hue Remote API v2, through Hue's cloud with the bridge already set up in the Hue app.",
+    "source": {
+      "label": "philips-hue.com",
+      "url": "https://www.philips-hue.com"
+    },
+    "logo_url": "https://www.philips-hue.com/etc.clientlibs/signify-brand-hue/clientlibs/clientlib-main-v2/resources/favicons/favicon.svg"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/philips_hue/CONNECTOR.md:3",
+    "source": "https://www.philips-hue.com (fetched live, HTTP 200)",
+    "logo_url": "https://www.philips-hue.com/etc.clientlibs/signify-brand-hue/clientlibs/clientlib-main-v2/resources/favicons/favicon.svg (the site's own favicon, linked from philips-hue.com; SVG viewBox 0 0 48 48, 4,499 bytes, no scripts, handlers or outside references, verified live)"
+  }
+}

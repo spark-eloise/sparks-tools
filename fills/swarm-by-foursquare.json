@@ -1,0 +1,16 @@
+{
+  "id": "c-swarm-by-foursquare",
+  "fields": {
+    "desc": "Work with your Swarm check-ins in Muse.",
+    "source": {
+      "label": "swarmapp.com",
+      "url": "https://www.swarmapp.com"
+    },
+    "logo_url": "https://swarmapp.com/wp-content/uploads/sites/6/2025/07/cropped-AppIcon@3x.png?w=192"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/swarm_by_foursquare/CONNECTOR.md:3",
+    "source": "https://www.swarmapp.com (fetched live)",
+    "logo_url": "https://swarmapp.com/wp-content/uploads/sites/6/2025/07/cropped-AppIcon@3x.png?w=192 (the site's own logo file)"
+  }
+}

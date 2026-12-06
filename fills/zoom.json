@@ -1,0 +1,16 @@
+{
+  "id": "c-zoom",
+  "fields": {
+    "desc": "Reach the user's Zoom meetings, recordings, transcripts and summaries, plus Team Chat, Canvas, Tasks, Whiteboard and Revenue Accelerator, through Zoom's official MCP servers.",
+    "source": {
+      "label": "zoom.com",
+      "url": "https://www.zoom.com"
+    },
+    "logo_url": "https://st1.zoom.us/homepage/20261204-0903/primary/favicon.ico"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/zoom/CONNECTOR.md:3",
+    "source": "https://www.zoom.com (fetched live, HTTP 200)",
+    "logo_url": "https://st1.zoom.us/homepage/20261204-0903/primary/favicon.ico (Zoom's own favicon, linked from zoom.com; ICO, 4,286 bytes, 32x32, verified live)"
+  }
+}

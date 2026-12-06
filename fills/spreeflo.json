@@ -1,0 +1,16 @@
+{
+  "id": "c-spreeflo",
+  "fields": {
+    "desc": "Analyze and manage marketing and CRM data in a Spreeflo account: read campaign, form and website results, work with contacts, companies, deals, tasks and notes, and create segments, tags, templates, forms and popups.",
+    "source": {
+      "label": "spreeflo.com",
+      "url": "https://spreeflo.com"
+    },
+    "logo_url": "https://spreeflo.com/favicon.svg"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/spreeflo/CONNECTOR.md:3",
+    "source": "https://spreeflo.com (fetched live)",
+    "logo_url": "https://spreeflo.com/favicon.svg (the site's own logo file)"
+  }
+}

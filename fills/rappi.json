@@ -1,0 +1,16 @@
+{
+  "id": "c-rappi",
+  "fields": {
+    "desc": "Rappi enables restaurant discovery, cart preparation and checkout handoff in Mexico and Brazil, including recommendations and past-order suggestions. Checkout happens through Rappi via a returned link; Muse can't place orders.",
+    "source": {
+      "label": "rappi.com",
+      "url": "https://www.rappi.com"
+    },
+    "logo_url": "https://www.rappi.com/apple-touch-icon.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/rappi_mcp/CONNECTOR.md:3",
+    "source": "https://www.rappi.com (fetched live)",
+    "logo_url": "https://www.rappi.com/apple-touch-icon.png (the site's own logo file)"
+  }
+}

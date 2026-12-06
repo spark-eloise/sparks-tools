@@ -1,0 +1,16 @@
+{
+  "id": "c-opusclip",
+  "fields": {
+    "desc": "Create and schedule social clips from your OpusClip projects.",
+    "source": {
+      "label": "opus.pro",
+      "url": "https://www.opus.pro"
+    },
+    "logo_url": "https://cdn.prod.website-files.com/6388604483b03a9ecb34d695/6435197bfb1d6e486e04c37b_webclip.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/opusclip/CONNECTOR.md:3",
+    "source": "https://www.opus.pro (fetched live)",
+    "logo_url": "https://cdn.prod.website-files.com/6388604483b03a9ecb34d695/6435197bfb1d6e486e04c37b_webclip.png (the site's own logo file)"
+  }
+}
