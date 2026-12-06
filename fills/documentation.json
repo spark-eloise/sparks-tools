@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-documentation",
+  "fields": {
+    "desc": "Write and maintain technical documentation.",
+    "trigger": "When you ask to write docs for something, document this, create a README, or write a runbook",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/documentation/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/documentation/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/documentation/SKILL.md (no schedule stated in the file)"
+  }
+}

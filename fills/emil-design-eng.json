@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-emil-design-eng",
+  "fields": {
+    "desc": "Emil Kowalski's design-engineering philosophy for UI polish, component design, animation decisions, and the invisible details that make software feel great.",
+    "trigger": "When you ask to build or review a UI component's interactions and polish",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/emil-design-eng/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/emil-design-eng/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/emil-design-eng/SKILL.md (no schedule stated in the file)"
+  }
+}

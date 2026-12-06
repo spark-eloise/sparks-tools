@@ -1,0 +1,11 @@
+{
+  "id": "s-custom-embedding-strategies",
+  "fields": {
+    "desc": "A guide to selecting and optimizing embedding models for vector search applications.",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/embedding-strategies/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/embedding-strategies/SKILL.md (no schedule stated in the file)"
+  }
+}

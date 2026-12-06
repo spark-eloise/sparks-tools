@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-durable-objects",
+  "fields": {
+    "desc": "Build, debug, or review Cloudflare Durable Objects code for persistent state and coordination.",
+    "trigger": "When you ask to build, debug, or review Cloudflare Durable Objects code",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/durable-objects/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/durable-objects/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/durable-objects/SKILL.md (no schedule stated in the file)"
+  }
+}

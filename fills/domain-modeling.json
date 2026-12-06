@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-domain-modeling",
+  "fields": {
+    "desc": "Build and sharpen a project's domain model, including its terminology, a GLOSSARY.md, and architecture decision records (ADRs).",
+    "trigger": "When you ask to discuss codebase terminology, write or edit a GLOSSARY.md, or record an ADR",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/domain-modeling/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/domain-modeling/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/domain-modeling/SKILL.md (no schedule stated in the file)"
+  }
+}

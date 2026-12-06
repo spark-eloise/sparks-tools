@@ -1,0 +1,41 @@
+{
+  "id": "s-custom-docx",
+  "fields": {
+    "desc": "Create, read, edit, or manipulate Word documents (.docx) or Word templates (.dotx), including extracting or reorganizing content, inserting or replacing images, find-and-replace, and working with tracked changes or comments.",
+    "trigger": "When you ask for a Word document, or to work on a .docx or .dotx file",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "pandoc -t markdown file.docx",
+        "does": "Read content from a .docx file",
+        "example": null
+      },
+      {
+        "cmd": "python scripts/office/soffice.py --headless --convert-to pdf output.docx",
+        "does": "Render a .docx to PDF to verify the output",
+        "example": null
+      },
+      {
+        "cmd": "python scripts/merge_runs.py unpacked/",
+        "does": "Coalesce fragmented runs so text is findable",
+        "example": null
+      },
+      {
+        "cmd": "python scripts/office/validate.py out.docx --original doc.docx",
+        "does": "XSD checks; --auto-repair fixes common issues",
+        "example": null
+      },
+      {
+        "cmd": "python scripts/accept_changes.py in.docx out.docx",
+        "does": "Produce a clean copy with all tracked changes accepted",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/docx/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/docx/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/docx/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/docx/SKILL.md:17, :42, :56, :59 and :67"
+  }
+}

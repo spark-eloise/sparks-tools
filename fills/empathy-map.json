@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-empathy-map",
+  "fields": {
+    "desc": "Build a Says, Thinks, Does, Feels empathy map for one user or segment, to synthesize user research and share user understanding quickly.",
+    "trigger": "When you ask to share user understanding quickly with an empathy map",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/empathy-map/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/empathy-map/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/empathy-map/SKILL.md (no schedule stated in the file)"
+  }
+}

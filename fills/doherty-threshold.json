@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-doherty-threshold",
+  "fields": {
+    "desc": "Apply the Doherty Threshold: keep system response under 400ms to preserve user flow.",
+    "trigger": "When you ask to diagnose perceived slowness or set a performance budget",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/doherty-threshold/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/doherty-threshold/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/doherty-threshold/SKILL.md (no schedule stated in the file)"
+  }
+}

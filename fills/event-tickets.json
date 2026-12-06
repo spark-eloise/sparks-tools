@@ -1,0 +1,13 @@
+{
+  "id": "s-built-in-event-tickets",
+  "fields": {
+    "desc": "Find the right event and seats, compare primary and resale offers by delivered total, and buy, transfer or resell tickets within the event's rules.",
+    "trigger": "When you ask to find, buy, transfer or resell event tickets",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/event-tickets/skill.yaml:3",
+    "trigger": "/opt/muse/skills/event-tickets/skill.yaml:3",
+    "freq": "/opt/muse/skills/event-tickets/SKILL.md (no schedule stated in the file)"
+  }
+}

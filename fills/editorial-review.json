@@ -1,0 +1,31 @@
+{
+  "id": "s-custom-editorial-review",
+  "fields": {
+    "desc": "Run human editorial, ethics, permissions and collaboration workflows around a story project: sensitivity and authenticity readers, defamation risk, permissions for quoted material, AI-use disclosure, editorial rounds and co-author collaboration.",
+    "trigger": "When you ask for a sensitivity or authenticity reader, a cultural review, or permissions help for a story",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "story build . --format docx",
+        "does": "Build what the reader receives, for readers who comment in Word",
+        "example": "story build . --format html"
+      },
+      {
+        "cmd": "story similarity . --against ../sources",
+        "does": "Compare the chapters with a source, an earlier book, or another writer; each run of shared words is a warning with both locations and the words",
+        "example": "story similarity . --against ../book-one --min-words 12"
+      },
+      {
+        "cmd": "story reindex ., story wordcount . --write, story check .",
+        "does": "CLI maintenance after adding or editing research notes, matter pages, story.md metadata, or chapters",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/editorial-review/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/editorial-review/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/editorial-review/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/editorial-review/SKILL.md:50, :58-59, :113-114 and :241-243"
+  }
+}

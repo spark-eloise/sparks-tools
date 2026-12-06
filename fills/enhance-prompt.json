@@ -1,0 +1,11 @@
+{
+  "id": "s-custom-enhance-prompt",
+  "fields": {
+    "desc": "Transform vague UI ideas into polished, Stitch-optimized prompts: it enhances specificity, adds UI/UX keywords, injects design system context, and structures the output for better generation results.",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/enhance-prompt/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/enhance-prompt/SKILL.md (no schedule stated in the file)"
+  }
+}

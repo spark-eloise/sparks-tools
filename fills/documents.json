@@ -1,0 +1,13 @@
+{
+  "id": "s-built-in-documents",
+  "fields": {
+    "desc": "Read, write and revise documents, PDFs, spreadsheets and presentations, with findings tied to the source and an editable source kept for later changes.",
+    "trigger": "When you ask to read, write or revise a document, PDF, spreadsheet or presentation",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/documents/skill.yaml:3",
+    "trigger": "/opt/muse/skills/documents/skill.yaml:3",
+    "freq": "/opt/muse/skills/documents/SKILL.md (no schedule stated in the file)"
+  }
+}

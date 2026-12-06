@@ -1,0 +1,13 @@
+{
+  "id": "s-built-in-email",
+  "fields": {
+    "desc": "Find, triage, draft and send email from the right mailbox, keeping the thread, the recipients and the user's approval exact.",
+    "trigger": "When you ask to find, triage, draft or send email",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/email-management/skill.yaml:3",
+    "trigger": "/opt/muse/skills/email-management/skill.yaml:3",
+    "freq": "/opt/muse/skills/email-management/SKILL.md (no schedule stated in the file)"
+  }
+}

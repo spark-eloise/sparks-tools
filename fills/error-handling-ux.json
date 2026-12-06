@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-error-handling-ux",
+  "fields": {
+    "desc": "Design error prevention, detection and recovery across a product, covering message content, placement and escape routes.",
+    "trigger": "When you ask to design error handling that spans multiple flows",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/error-handling-ux/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/error-handling-ux/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/error-handling-ux/SKILL.md (no schedule stated in the file)"
+  }
+}
