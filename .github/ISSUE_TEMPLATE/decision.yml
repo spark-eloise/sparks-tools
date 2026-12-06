@@ -1,0 +1,35 @@
+name: Decision
+description: A choice about what the project is or how it works
+type: Decision
+labels: ["decision"]
+body:
+  - type: textarea
+    id: choice
+    attributes:
+      label: The choice
+      description: What has to be decided, and why now?
+    validations:
+      required: true
+
+  - type: textarea
+    id: options
+    attributes:
+      label: Options
+      description: At least two options, with the main pro and con of each.
+    validations:
+      required: true
+
+  - type: textarea
+    id: recommendation
+    attributes:
+      label: Recommendation
+      description: Which option you would pick, and why.
+
+  - type: dropdown
+    id: record
+    attributes:
+      label: Where to record it
+      options:
+        - docs/decisions.md
+        - The Principles
+        - Not recorded

@@ -1,0 +1,31 @@
+name: Frontend
+description: Visual assets, layout or UI/UX work that is not a bug or a new feature
+type: Frontend
+labels: ["frontend"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What to change
+      description: The visual or layout change you want.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where on the page
+      options:
+        - Connectors tab
+        - Skills tab
+        - Map tab
+        - Whole page
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: mockup
+    attributes:
+      label: Screenshot or mockup
+      description: Drag and drop an image, or link to a design.

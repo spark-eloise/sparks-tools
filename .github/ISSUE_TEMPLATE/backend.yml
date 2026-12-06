@@ -1,0 +1,32 @@
+name: Backend
+description: Scripts, data or engine logic that is not a bug fix or a new feature
+type: Backend
+labels: ["backend"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What to change
+      description: The change to the scripts, data or engine logic.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: part
+    attributes:
+      label: Which part
+      options:
+        - Robot and workflows
+        - Scripts
+        - Data (data.json and fills)
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: How will we know it is finished?
+    validations:
+      required: true

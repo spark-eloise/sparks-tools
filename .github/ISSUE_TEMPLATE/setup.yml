@@ -1,0 +1,28 @@
+name: Setup
+description: Tools, repository, board or project housekeeping
+type: Setup
+labels: ["setup"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What to set up
+      description: The tool, setting, repository or board that needs work.
+    validations:
+      required: true
+
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: What does this unblock or protect?
+    validations:
+      required: true
+
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: How will we know it is finished?
+    validations:
+      required: true

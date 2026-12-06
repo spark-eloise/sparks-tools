@@ -1,0 +1,34 @@
+name: Experiment
+description: A test or a measurement, where the result is the output
+type: Experiment
+labels: ["experiment"]
+body:
+  - type: textarea
+    id: hypothesis
+    attributes:
+      label: Hypothesis
+      description: What do you expect to find, and why?
+    validations:
+      required: true
+
+  - type: textarea
+    id: method
+    attributes:
+      label: How to test it
+      description: The steps, tools and data the test will use.
+    validations:
+      required: true
+
+  - type: textarea
+    id: measure
+    attributes:
+      label: What to measure
+      description: The result that decides success or failure.
+    validations:
+      required: true
+
+  - type: textarea
+    id: result
+    attributes:
+      label: Result
+      description: Fill this in once the test is done.
