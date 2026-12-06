@@ -1,0 +1,59 @@
+name: CI Pipeline
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+# Cancel in-progress runs on the same branch/PR when new commits arrive
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Syntax and data checks
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Check the Python scripts
+        run: python3 -m py_compile scripts/*.py
+
+      - name: Check the shell and Node scripts
+        run: |
+          bash -n scripts/prepare.sh
+          node --check scripts/check.js
+
+      - name: Check that data.json and every fill are valid JSON
+        run: |
+          python3 - <<'PY'
+          import glob, json, sys
+          bad = []
+          for p in ['data.json'] + sorted(glob.glob('fills/*.json')):
+              try:
+                  json.load(open(p, encoding='utf-8'))
+              except FileNotFoundError:
+                  continue
+              except Exception as e:
+                  bad.append(f'{p}: {e}')
+          if bad:
+              print('\n'.join(bad)); sys.exit(1)
+          print('JSON ok')
+          PY

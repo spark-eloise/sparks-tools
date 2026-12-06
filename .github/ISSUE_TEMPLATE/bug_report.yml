@@ -1,0 +1,59 @@
+name: Bug Report
+description: Report a reproducible bug or unexpected behavior
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this issue. Please fill out the sections below so we can reproduce and resolve it quickly.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: A clear and concise description of the bug.
+      placeholder: Tell us what you expected to happen vs. what actually happened.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to Reproduce
+      description: Exact steps required to trigger the behavior.
+      value: |
+        1. Go to '...'
+        2. Run or click on '...'
+        3. Observe error
+    validations:
+      required: true
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      description: How severely does this block your workflow?
+      options:
+        - Low (Minor visual or edge-case issue)
+        - Medium (Feature degraded, workaround exists)
+        - High (Core functionality broken, no workaround)
+        - Critical (Data loss, security issue, or total outage)
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Environment & Version
+      description: OS, browser, runtime, or app version.
+      placeholder: e.g., macOS 15.1, Node v22.x, App v1.4.0
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant Logs or Screenshots
+      description: Paste stack traces or drag-and-drop screenshots here.
+      render: shell
