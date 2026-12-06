@@ -1,0 +1,36 @@
+{
+  "id": "s-custom-handoff",
+  "fields": {
+    "desc": "Compact the current conversation into a handoff document for another agent to pick up, saving it to a configured location, redacting secrets before writing, and suggesting skills for the next session.",
+    "trigger": "When you ask to hand work off, or summarize this conversation for a new session",
+    "freq": "On demand",
+    "source": {
+      "label": "github.com/mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills"
+    },
+    "commands": [
+      {
+        "cmd": "/cs:handoff [optional next-session description]",
+        "does": "Generate the handoff",
+        "example": "/cs:handoff \"finish wiring the redaction linter and open a draft PR\""
+      },
+      {
+        "cmd": "/cs:handoff-setup",
+        "does": "Reconfigure save location, retention, redaction",
+        "example": null
+      },
+      {
+        "cmd": "python3 scripts/handoff_template_generator.py --refresh --goal \"<updated goal>\"",
+        "does": "Refresh an existing handoff in place instead of creating a new file; prints the path of the most recent handoff",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/handoff/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/handoff/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/handoff/SKILL.md (no schedule stated in the file)",
+    "source": "~/workspace/custom-skills/handoff/SKILL.md:9",
+    "commands": "~/workspace/custom-skills/handoff/SKILL.md:124-126 and :141-144, example :155; source :9 (inspired_by)"
+  }
+}

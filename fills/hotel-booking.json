@@ -1,0 +1,26 @@
+{
+  "id": "s-built-in-hotel-booking",
+  "fields": {
+    "desc": "Compare places to stay across hotel sites, booking platforms and rentals by full-stay price, location, room and terms, then book the chosen rate.",
+    "trigger": "When you ask to compare places to stay or book the chosen rate",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "/opt/hatch/bin/hotels seller-read --site SITE ...",
+        "does": "Print the assignment for a rate check on one seller's site for a one-room stay, an area's hotels or a named hotel, started on its search_url",
+        "example": null
+      },
+      {
+        "cmd": "hotels compare --report",
+        "does": "Take the browser's saved seller-read report so each stay the read found gets a card whose Book opens the seller",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/hotel-booking/skill.yaml:3",
+    "trigger": "/opt/muse/skills/hotel-booking/skill.yaml:3",
+    "freq": "/opt/muse/skills/hotel-booking/SKILL.md (no schedule stated in the file)",
+    "commands": "/opt/muse/skills/hotel-booking/SKILL.md:146"
+  }
+}

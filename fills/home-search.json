@@ -1,0 +1,13 @@
+{
+  "id": "s-built-in-home-search",
+  "fields": {
+    "desc": "Find and compare homes to buy or rent in the market where the user is looking, then plan open-house visits or request tours.",
+    "trigger": "When you ask to find or compare homes to buy or rent, or plan open-house visits",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/home-search/skill.yaml:3",
+    "trigger": "/opt/muse/skills/home-search/skill.yaml:3",
+    "freq": "/opt/muse/skills/home-search/SKILL.md (no schedule stated in the file)"
+  }
+}

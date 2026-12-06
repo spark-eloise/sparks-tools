@@ -1,0 +1,13 @@
+{
+  "id": "s-built-in-health-review-and-visit-preparation",
+  "fields": {
+    "desc": "Organize the user's health records and recent changes into a clear summary and useful questions for a clinician visit.",
+    "trigger": "When you ask to organize health records or prepare for a clinician visit",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/health-review/skill.yaml:3",
+    "trigger": "/opt/muse/skills/health-review/skill.yaml:3",
+    "freq": "/opt/muse/skills/health-review/SKILL.md (no schedule stated in the file)"
+  }
+}

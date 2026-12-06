@@ -1,0 +1,16 @@
+{
+  "id": "c-highlevel",
+  "fields": {
+    "desc": "HighLevel is a CRM and marketing platform for small businesses and agencies, organized into sub-accounts. This connector reaches it through HighLevel's MCP service.",
+    "source": {
+      "label": "gohighlevel.com",
+      "url": "https://www.gohighlevel.com"
+    },
+    "logo_url": "https://storage.googleapis.com/msgsndr/knES3eSWYIsc5YSZ3YLl/media/62b48689c85eccb36ca941fc.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/ghl/CONNECTOR.md:3",
+    "source": "https://www.gohighlevel.com (fetched live, HTTP 200)",
+    "logo_url": "https://storage.googleapis.com/msgsndr/knES3eSWYIsc5YSZ3YLl/media/62b48689c85eccb36ca941fc.png (the site's own icon, linked from gohighlevel.com; PNG, 32x32, 1,923 bytes, verified live)"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-hicks-law",
+  "fields": {
+    "desc": "Apply Hick's Law, where decision time grows with the number of simultaneous choices, to reduce decision time and cognitive burden.",
+    "trigger": "When you ask about a screen that offers too many options at once",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/hicks-law/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/hicks-law/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/hicks-law/SKILL.md (no schedule stated in the file)"
+  }
+}

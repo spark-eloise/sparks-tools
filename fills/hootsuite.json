@@ -1,0 +1,16 @@
+{
+  "id": "c-hootsuite",
+  "fields": {
+    "desc": "Read Hootsuite social profiles, drafts, Planner content, analytics, Inbox conversations and Parliament content. Changes are unavailable through the connector; perform them in Hootsuite.",
+    "source": {
+      "label": "hootsuite.com",
+      "url": "https://www.hootsuite.com"
+    },
+    "logo_url": "https://www.hootsuite.com/images/apple-touch-icon.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/hootsuite/CONNECTOR.md:3",
+    "source": "https://www.hootsuite.com (fetched live, HTTP 200)",
+    "logo_url": "https://www.hootsuite.com/images/apple-touch-icon.png (the site's own apple-touch icon, linked from hootsuite.com; PNG, 180x180, 4,376 bytes, verified live)"
+  }
+}

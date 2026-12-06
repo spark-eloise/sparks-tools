@@ -1,0 +1,13 @@
+{
+  "id": "s-built-in-home-control",
+  "fields": {
+    "desc": "Control the user's home devices and routines, check recorded camera events, and confirm each change reached the requested state.",
+    "trigger": "When you ask to control a home device or routine, or check recorded camera events",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/home-control/skill.yaml:3",
+    "trigger": "/opt/muse/skills/home-control/skill.yaml:3",
+    "freq": "/opt/muse/skills/home-control/SKILL.md (no schedule stated in the file)"
+  }
+}

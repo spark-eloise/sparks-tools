@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-heuristic-evaluation",
+  "fields": {
+    "desc": "Run an expert review against Nielsen's heuristics and domain criteria, with severity ratings, to identify usability problems before user testing.",
+    "trigger": "When you ask for findings without recruiting participants",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/heuristic-evaluation/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/heuristic-evaluation/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/heuristic-evaluation/SKILL.md (no schedule stated in the file)"
+  }
+}
