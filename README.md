@@ -20,3 +20,6 @@ Spark's connectors and skills inventory, as one self-contained page.
    - https://raw.githubusercontent.com/spark-eloise/sparks-tools/main/data.json
 
 Raw links are cached for about 5 minutes after an update.
+
+## Who can change this repository
+Only the owner. The `main` branch cannot be deleted or force-pushed.
