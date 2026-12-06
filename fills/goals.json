@@ -1,0 +1,13 @@
+{
+  "id": "s-built-in-goals",
+  "fields": {
+    "desc": "Help create and accomplish goals, with guidance read before creating a goal for the user and whenever helping with an existing goal.",
+    "trigger": "When you ask to create a goal or work on an existing goal",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/goals/skill.yaml:3",
+    "trigger": "/opt/muse/skills/goals/skill.yaml:3",
+    "freq": "/opt/muse/skills/goals/SKILL.md (no schedule stated in the file)"
+  }
+}

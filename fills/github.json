@@ -1,0 +1,16 @@
+{
+  "id": "c-github",
+  "fields": {
+    "desc": "Work with repositories on public GitHub through GitHub's official MCP server.",
+    "source": {
+      "label": "github.com",
+      "url": "https://github.com"
+    },
+    "logo_url": "https://github.githubassets.com/favicons/favicon.svg"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/github/CONNECTOR.md:3",
+    "source": "https://github.com (fetched live, HTTP 200)",
+    "logo_url": "https://github.githubassets.com/favicons/favicon.svg (GitHub's own favicon, linked from github.com; SVG, viewBox 32x32, 959 bytes, no scripts or external hrefs, verified live)"
+  }
+}

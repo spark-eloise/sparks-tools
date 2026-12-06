@@ -1,0 +1,16 @@
+{
+  "id": "c-google-contacts",
+  "fields": {
+    "desc": "Google Contacts reaches the user's Google address book.",
+    "source": {
+      "label": "contacts.google.com",
+      "url": "https://contacts.google.com"
+    },
+    "logo_url": "https://www.gstatic.com/images/branding/product/1x/contacts_48dp.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/google_contacts/CONNECTOR.md:3",
+    "source": "https://contacts.google.com (fetched live, HTTP 200, redirects to the Google sign-in page)",
+    "logo_url": "https://www.gstatic.com/images/branding/product/1x/contacts_48dp.png (Google's official Contacts product icon on gstatic.com; PNG 48x48, 923 bytes, fetched live and visually confirmed as the Contacts icon)"
+  }
+}

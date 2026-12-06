@@ -1,0 +1,16 @@
+{
+  "id": "c-getmattered",
+  "fields": {
+    "desc": "GetMattered helps you find job matches, prepare resumes and cover letters, apply to jobs, track applications and follow-ups, and reply to email.",
+    "source": {
+      "label": "getmattered.com",
+      "url": "https://getmattered.com"
+    },
+    "logo_url": "https://getmattered.com/favicon.svg"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/getmattered/CONNECTOR.md:3",
+    "source": "https://getmattered.com (fetched live)",
+    "logo_url": "the site's own favicon.svg, fetched live: HTTP 200, image/svg+xml, 1113 bytes, viewBox 0 0 512 512, no script, no event handlers, no external hrefs"
+  }
+}

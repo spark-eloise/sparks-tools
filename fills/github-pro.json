@@ -1,0 +1,21 @@
+{
+  "id": "s-custom-github-pro",
+  "fields": {
+    "desc": "Master GitHub: Actions workflows, PR automation, branch protection, Codespaces, and API/CLI usage.",
+    "trigger": "When you ask to build GitHub workflows or manage GitHub repos",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "gh pr create/checkout/merge, gh issue, gh run watch, gh release create, gh api",
+        "does": "The gh CLI for everything: scriptable, composable automation instead of clicking through the website",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/github-pro/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/github-pro/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/github-pro/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/github-pro/SKILL.md:41-43"
+  }
+}

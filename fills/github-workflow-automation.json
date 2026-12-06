@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-github-workflow-automation",
+  "fields": {
+    "desc": "Automate GitHub with Actions and the native API: CI/CD, issue/PR automation, and repository management.",
+    "trigger": "When you ask to streamline GitHub-centered development workflows",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/github-workflow-automation/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/github-workflow-automation/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/github-workflow-automation/SKILL.md (no schedule stated in the file)"
+  }
+}

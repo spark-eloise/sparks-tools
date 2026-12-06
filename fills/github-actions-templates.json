@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-github-actions-templates",
+  "fields": {
+    "desc": "Use production-ready GitHub Actions templates: CI, releases, deployments, and scheduled jobs.",
+    "trigger": "When you ask to set up GitHub Actions quickly without reinventing pipeline patterns",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/github-actions-templates/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/github-actions-templates/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/github-actions-templates/SKILL.md (no schedule stated in the file)"
+  }
+}

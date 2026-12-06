@@ -1,0 +1,21 @@
+{
+  "id": "s-custom-github-api-automation",
+  "fields": {
+    "desc": "Automate GitHub via its native REST API and Actions: scripts, bulk operations and integrations without middleware, for programmatic control over repositories, issues and PRs.",
+    "trigger": "When you ask for programmatic control over repositories, issues and PRs",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "gh api, gh pr list --json",
+        "does": "The official gh CLI, covering most API operations with clean scripting",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/github-api-automation/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/github-api-automation/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/github-api-automation/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/github-api-automation/SKILL.md:33-34"
+  }
+}

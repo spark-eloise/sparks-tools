@@ -1,0 +1,21 @@
+{
+  "id": "s-custom-git-guardrails-claude-code",
+  "fields": {
+    "desc": "Set up Claude Code hooks to block dangerous git commands such as push, reset --hard, clean and branch -D before they execute.",
+    "trigger": "When you ask to prevent destructive git operations or add git safety hooks in Claude Code",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "scripts/block-dangerous-git.sh",
+        "does": "The bundled hook script: a PreToolUse hook that intercepts and blocks dangerous git commands before Claude executes them",
+        "example": "echo '{\"tool_input\":{\"command\":\"git push origin main\"}}' | <path-to-script>"
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/git-guardrails-claude-code/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/git-guardrails-claude-code/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/git-guardrails-claude-code/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/git-guardrails-claude-code/SKILL.md:8 and :28 (bundled script), test example :92"
+  }
+}

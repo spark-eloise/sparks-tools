@@ -1,0 +1,16 @@
+{
+  "id": "c-google-forms",
+  "fields": {
+    "desc": "Create and edit Google Forms, publish them, and read their responses.",
+    "source": {
+      "label": "workspace.google.com",
+      "url": "https://workspace.google.com/products/forms/"
+    },
+    "logo_url": "https://www.gstatic.com/images/branding/product/1x/forms_2020q4_48dp.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/google_forms/CONNECTOR.md:21 and :45",
+    "source": "https://workspace.google.com/products/forms/ (fetched live, HTTP 200; https://www.google.com/forms/about/ redirects there)",
+    "logo_url": "https://www.gstatic.com/images/branding/product/1x/forms_2020q4_48dp.png (Google's official Forms product icon on gstatic.com; PNG 48x48, 311 bytes, fetched live and visually confirmed as the Forms icon)"
+  }
+}
