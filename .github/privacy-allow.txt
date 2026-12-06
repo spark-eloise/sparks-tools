@@ -1,0 +1,3 @@
+# Emails the privacy scanner should accept. One per line.
+# Write a full address, or a whole domain with a leading @ sign.
+# This file is public: only list addresses that are fine for everyone to see.
