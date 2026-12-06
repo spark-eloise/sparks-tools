@@ -1,0 +1,16 @@
+{
+  "id": "c-descript",
+  "fields": {
+    "desc": "Find, edit and publish Descript audio, video and podcast projects, import media into them and export their transcripts and timelines.",
+    "source": {
+      "label": "descript.com",
+      "url": "https://www.descript.com"
+    },
+    "logo_url": "https://static-cdn.descript.com/web/icons/apple-touch-icon.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/descript/CONNECTOR.md:3",
+    "source": "https://www.descript.com (fetched live, HTTP 200)",
+    "logo_url": "https://static-cdn.descript.com/web/icons/apple-touch-icon.png (the site's own apple-touch-icon, linked from descript.com; PNG 180x180, 3,175 bytes, verified live)"
+  }
+}

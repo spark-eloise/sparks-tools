@@ -1,0 +1,16 @@
+{
+  "id": "c-dns-doctor",
+  "fields": {
+    "desc": "DNS Doctor checks the email setup and DNS of any domain, scanning for SPF, DKIM and DMARC problems, checking records and global propagation, and looking up registration. With a free account it can also monitor domains and read alerts.",
+    "source": {
+      "label": "dnsdoctor.dev",
+      "url": "https://dnsdoctor.dev"
+    },
+    "logo_url": "https://dnsdoctor.dev/favicon.svg"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/dns_doctor/CONNECTOR.md:3",
+    "source": "https://dnsdoctor.dev (fetched live)",
+    "logo_url": "the site's own favicon.svg, fetched live: HTTP 200, image/svg+xml, 331 bytes, viewBox 0 0 32 32, no script, no event handlers, no external hrefs"
+  }
+}

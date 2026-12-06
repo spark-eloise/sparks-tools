@@ -1,0 +1,16 @@
+{
+  "id": "c-deglaze",
+  "fields": {
+    "desc": "Deglaze stores your recipes in one place. Through Muse you can read and update your recipes, meal plans, cooking history and grocery lists.",
+    "source": {
+      "label": "deglaze.app",
+      "url": "https://deglaze.app"
+    },
+    "logo_url": "https://www.deglaze.app/apple-touch-icon.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/deglaze/CONNECTOR.md:3",
+    "source": "https://deglaze.app (fetched live, redirects to https://www.deglaze.app/)",
+    "logo_url": "the site's own apple-touch-icon.png, fetched live: HTTP 200, image/png, 79242 bytes, 1024x1024"
+  }
+}

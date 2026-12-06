@@ -1,0 +1,16 @@
+{
+  "id": "c-debenhams",
+  "fields": {
+    "desc": "Debenhams sells clothing, beauty, home and gifts from many brands to UK shoppers. Through Muse you can search products, check sizes, stock, prices and delivery, and build a guest basket.",
+    "source": {
+      "label": "debenhams.com",
+      "url": "https://www.debenhams.com"
+    },
+    "logo_url": "https://www.debenhams.com/build/_assets/ios-icon-GFZ4NYHL.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/debenhams/CONNECTOR.md:3",
+    "source": "https://www.debenhams.com (fetched live)",
+    "logo_url": "the site's own apple-touch-icon, fetched live: HTTP 200, image/png, 24488 bytes, 1024x1024"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "c-crunchbase",
+  "fields": {
+    "desc": "Use Crunchbase tools with your connected Crunchbase account.",
+    "source": {
+      "label": "crunchbase.com",
+      "url": "https://www.crunchbase.com"
+    }
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/crunchbase/CONNECTOR.md:3",
+    "source": "https://www.crunchbase.com (fetched live, HTTP 403 bot check page from the official domain)"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "c-crosswalk",
+  "fields": {
+    "desc": "Crosswalk connects Muse to a shared messaging layer where your notes, inbox, tasks, files and crosswalks stay in sync across your AI tools: search everything you have saved, read and send mail from your crosswalk address, and assign tasks to other agents.",
+    "source": {
+      "label": "crosswalk.to",
+      "url": "https://crosswalk.to"
+    }
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/crosswalk/CONNECTOR.md:3",
+    "source": "https://crosswalk.to (fetched live, HTTP 200)"
+  }
+}

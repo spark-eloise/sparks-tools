@@ -1,0 +1,16 @@
+{
+  "id": "c-despegar",
+  "fields": {
+    "desc": "Despegar searches and compares flight itineraries, flexible dates, monthly trends and destination deals, with its strongest inventory on routes that touch Latin America. It cannot book, pay, cancel or change a trip itself.",
+    "source": {
+      "label": "despegar.com",
+      "url": "https://www.despegar.com"
+    },
+    "logo_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a1/e6/b0/a1e6b067-ebbe-c6ea-629e-f0950f52e0c3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/despegar/CONNECTOR.md:3",
+    "source": "https://www.despegar.com (fetched live, HTTP 403 bot wall, title 'despegar.com')",
+    "logo_url": "official App Store artwork for 'Despegar: Vuelos y Hoteles' (seller DESPEGAR ONLINE S.A., id 511479725, via the iTunes lookup API), fetched live: HTTP 200, image/png, 15195 bytes, 512x512"
+  }
+}

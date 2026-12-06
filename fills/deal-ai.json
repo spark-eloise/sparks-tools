@@ -1,0 +1,16 @@
+{
+  "id": "c-deal-ai",
+  "fields": {
+    "desc": "Deal.ai connects your assistant to real-time US product prices and deals across major stores including Amazon, Walmart, Target and Best Buy. You can get buying recommendations, compare products side by side, browse live deals and watch items for price drops.",
+    "source": {
+      "label": "deal.ai",
+      "url": "https://deal.ai"
+    },
+    "logo_url": "https://deal.ai/icon.svg"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/deal_ai/CONNECTOR.md:3",
+    "source": "https://deal.ai (fetched live)",
+    "logo_url": "the site's own icon.svg, fetched live: HTTP 200, image/svg+xml, 342 bytes, viewBox 0 0 64 64, no script, no event handlers, no external hrefs"
+  }
+}

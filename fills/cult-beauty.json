@@ -1,0 +1,16 @@
+{
+  "id": "c-cult-beauty",
+  "fields": {
+    "desc": "CULT BEAUTY sells skincare, makeup, fragrance and haircare. Through Muse you can search its catalogue, check orders, deliveries and rewards points, and build a basket and wishlist.",
+    "source": {
+      "label": "cultbeauty.com",
+      "url": "https://www.cultbeauty.com"
+    },
+    "logo_url": "https://www.cultbeauty.com/ssr-assets/cultbeauty/favicon-v1.svg"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/cult_beauty/CONNECTOR.md:3",
+    "source": "https://www.cultbeauty.com (fetched live)",
+    "logo_url": "the site's own favicon.svg, fetched live: HTTP 200, image/svg+xml, 3322 bytes, viewBox 0 0 192 192, no script, no event handlers, no external hrefs"
+  }
+}

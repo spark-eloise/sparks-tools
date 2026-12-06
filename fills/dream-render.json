@@ -1,0 +1,14 @@
+{
+  "id": "c-dream-render",
+  "fields": {
+    "desc": "Dream Render makes finished multi-scene videos (product ads, brand stories, promos, Reels) from a brief, a product link, photos or clips, and keeps each one as an editable project.",
+    "source": {
+      "label": "dreamrender.com",
+      "url": "https://dreamrender.com"
+    }
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/dreamrender/CONNECTOR.md:3",
+    "source": "https://dreamrender.com (fetched live, HTTP 200)"
+  }
+}
