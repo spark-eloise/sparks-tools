@@ -1,0 +1,11 @@
+{
+  "id": "s-custom-calendar-guardian",
+  "fields": {
+    "desc": "Protect your time with Muse as calendar guardian: time-blocking, buffer time, declining gracefully, weekly calendar audits, and defending focus and personal time.",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/calendar-guardian/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/calendar-guardian/SKILL.md (no schedule stated in the file)"
+  }
+}

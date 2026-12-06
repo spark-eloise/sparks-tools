@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-build-threejs-scroll-worlds",
+  "fields": {
+    "desc": "Build rich, scroll-controlled real-time Three.js experiences as one persistent 3D world whose camera, lighting, atmosphere, materials, objects, DOM story, and interactions evolve across authored chapters.",
+    "trigger": "When you ask for 3D scrollytelling, a scroll-driven WebGL world, a camera journey, or a spatial narrative website",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/build-threejs-scroll-worlds/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/build-threejs-scroll-worlds/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/build-threejs-scroll-worlds/SKILL.md (no schedule stated in the file)"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-business-design",
+  "fields": {
+    "desc": "Read financials, map competitive landscapes, and argue design decisions in the language of value.",
+    "trigger": "When you ask to defend a design decision to commercial stakeholders",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/business-design/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/business-design/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/business-design/SKILL.md (no schedule stated in the file)"
+  }
+}

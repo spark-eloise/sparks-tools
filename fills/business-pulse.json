@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-business-pulse",
+  "fields": {
+    "desc": "Produces a one-page cross-functional business snapshot for SMB owners: cash position, sales trend, pipeline movement, this week's commitments, and urgent watch-list items.",
+    "trigger": "When you ask how the business is doing, want a snapshot or daily brief, or say \"what am I missing\"",
+    "freq": "On demand, or on scheduled Monday / Friday presets"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/business-pulse/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/business-pulse/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/business-pulse/SKILL.md:148"
+  }
+}

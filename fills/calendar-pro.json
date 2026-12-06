@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-calendar-pro",
+  "fields": {
+    "desc": "Run your calendar like a pro: timeboxing, calendar layering, meeting hygiene, buffer design, and weekly planning rituals.",
+    "trigger": "When you ask for help because your schedule feels chaotic or your calendar controls you instead of the reverse",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/calendar-pro/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/calendar-pro/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/calendar-pro/SKILL.md (no schedule stated in the file)"
+  }
+}

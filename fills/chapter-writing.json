@@ -1,0 +1,36 @@
+{
+  "id": "s-custom-chapter-writing",
+  "fields": {
+    "desc": "Write story chapters using an outline-first workflow: gather context, build a beat-by-beat outline for approval, then write full prose and record continuity.",
+    "trigger": "When you ask to \"write a chapter\", \"next chapter\", \"continue the story\", or \"write a scene\"",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "story context chapter-{NN} --path .",
+        "does": "Print a chapter's packed context (outline, cast, story essentials) within a token budget",
+        "example": null
+      },
+      {
+        "cmd": "story reindex .",
+        "does": "Rebuild the generated registry tables from the entity files",
+        "example": null
+      },
+      {
+        "cmd": "story wordcount . --write",
+        "does": "Record word counts after writing",
+        "example": null
+      },
+      {
+        "cmd": "story check .",
+        "does": "Run validate, links, and continuity checks over the story project",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/chapter-writing/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/chapter-writing/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/chapter-writing/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/chapter-writing/SKILL.md:39, 137-139"
+  }
+}

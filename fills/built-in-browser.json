@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-built-in-browser",
+  "fields": {
+    "desc": "Guidance to read before the first step that uses the built-in browser, the browser pane inside the Claude desktop app. It covers the pane's persistent sign-ins, tabs and preview_start, reading pages as text, site approvals, and what the pane cannot open.",
+    "trigger": "When you ask to use the built-in browser, the browser pane inside the Claude desktop app",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/built-in-browser/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/built-in-browser/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/built-in-browser/SKILL.md (no schedule stated in the file)"
+  }
+}

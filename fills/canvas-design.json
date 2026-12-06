@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-canvas-design",
+  "fields": {
+    "desc": "Create beautiful visual art in .png and .pdf documents using design philosophy, making original designs rather than copying existing artists' work.",
+    "trigger": "When you ask to create a poster, piece of art, design, or other static piece",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/canvas-design/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/canvas-design/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/canvas-design/SKILL.md (no schedule stated in the file)"
+  }
+}

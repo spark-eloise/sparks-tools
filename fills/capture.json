@@ -1,0 +1,31 @@
+{
+  "id": "s-custom-capture",
+  "fields": {
+    "desc": "Captures and organizes chaotic brain dumps into a structured, actionable system with zero information loss, in four sections: Projects/Ideas, Tasks, Connections, and How I Can Help.",
+    "trigger": "When you say \"capture this\" or \"brain dump\", or paste a long unstructured block of mixed ideas",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "scripts/workspace_inventory.py",
+        "does": "Glob+Grep helper: returns matches by keyword + folder structure",
+        "example": "python workspace_inventory.py --root . --keywords \"k1,k2\""
+      },
+      {
+        "cmd": "scripts/dump_classifier.py",
+        "does": "Regex-classifies each dump line into task / decision / question / idea / project-component",
+        "example": null
+      },
+      {
+        "cmd": "scripts/complexity_estimator.py",
+        "does": "Counts items, detects clustering signal, recommends format=full or format=compressed",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/capture/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/capture/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/capture/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/capture/SKILL.md:198-200"
+  }
+}

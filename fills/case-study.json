@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-case-study",
+  "fields": {
+    "desc": "Craft a portfolio case study with narrative arc, process evidence, and outcomes.",
+    "trigger": "When you ask to tell a project's story to an external audience",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/case-study/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/case-study/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/case-study/SKILL.md (no schedule stated in the file)"
+  }
+}

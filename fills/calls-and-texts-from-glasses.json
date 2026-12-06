@@ -1,0 +1,21 @@
+{
+  "id": "s-built-in-calls-and-texts-from-glasses",
+  "fields": {
+    "desc": "Place a native call or text from the user's glasses to the right person, answer, decline or cancel a call on them, or change how they announce phone calls and texts.",
+    "trigger": "When you ask to call or text from your glasses, or change how they announce calls and texts",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "/opt/hatch/bin/device-data contacts search --match-mode ranked --device DEVICE_ID --query NAME",
+        "does": "Search the selected device's stored contacts first when finding the person and number for a call or text from the glasses",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/wearables-comms/skill.yaml:3",
+    "trigger": "/opt/muse/skills/wearables-comms/skill.yaml:3",
+    "freq": "/opt/muse/skills/wearables-comms/SKILL.md (no schedule stated in the file)",
+    "commands": "/opt/muse/skills/wearables-comms/SKILL.md:49-53"
+  }
+}

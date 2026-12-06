@@ -1,0 +1,46 @@
+{
+  "id": "s-custom-character-management",
+  "fields": {
+    "desc": "Create and manage rich character profiles for a story project, cross-referenced with other story elements.",
+    "trigger": "When you ask to \"create a character\", \"update a character\", \"build a family tree\", or manage story characters",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "story names '{Name}'",
+        "does": "Check a character name: errors on an exact clash with an existing character",
+        "example": null
+      },
+      {
+        "cmd": "story add character '{Name}' --role '{role}'",
+        "does": "Create a character file when the CLI is available",
+        "example": null
+      },
+      {
+        "cmd": "story reindex .",
+        "does": "Rebuild the characters index table from the character files",
+        "example": null
+      },
+      {
+        "cmd": "story wordcount . --write",
+        "does": "Record word counts (CLI maintenance)",
+        "example": null
+      },
+      {
+        "cmd": "story check .",
+        "does": "Check the story project (CLI maintenance)",
+        "example": null
+      },
+      {
+        "cmd": "story diagram relationships",
+        "does": "Print Mermaid source for the character relationship graph, with family edges styled distinctly",
+        "example": "story diagram relationships --out dist/relationships.mmd"
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/character-management/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/character-management/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/character-management/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/character-management/SKILL.md:20, 31, 37-39, 118-119"
+  }
+}

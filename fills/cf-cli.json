@@ -1,0 +1,41 @@
+{
+  "id": "s-custom-cf-cli",
+  "fields": {
+    "desc": "Cloudflare's official cf CLI (beta) for the public Cloudflare API and Workers projects, for finding and running Cloudflare commands from the terminal.",
+    "trigger": "When you ask to find or run Cloudflare commands, sign in, or choose between cf and Wrangler in a project",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "cf --version",
+        "does": "Check the cf CLI installation",
+        "example": null
+      },
+      {
+        "cmd": "cf auth whoami",
+        "does": "Check who cf is signed in as",
+        "example": null
+      },
+      {
+        "cmd": "cf cli search \"create a DNS record\"",
+        "does": "Find commands for a task: local, no credentials; returns up to 5 JSON matches",
+        "example": null
+      },
+      {
+        "cmd": "cf schema d1 create",
+        "does": "Show the API request shape: method, path, params, body fields",
+        "example": null
+      },
+      {
+        "cmd": "cf <command> --help",
+        "does": "Show a command's arguments and options",
+        "example": "cf deploy --help"
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/cf-cli/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/cf-cli/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/cf-cli/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/cf-cli/SKILL.md:34-35, 54-56"
+  }
+}

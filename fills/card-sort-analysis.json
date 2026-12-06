@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-card-sort-analysis",
+  "fields": {
+    "desc": "Analyse open or closed card sort results into a proposed grouping and label set.",
+    "trigger": "When you ask to analyse results after running a card sort study",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/card-sort-analysis/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/card-sort-analysis/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/card-sort-analysis/SKILL.md (no schedule stated in the file)"
+  }
+}
