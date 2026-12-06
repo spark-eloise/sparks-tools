@@ -1,0 +1,16 @@
+{
+  "id": "c-meta-business-manager",
+  "fields": {
+    "desc": "Meta Business Manager runs Facebook and Instagram advertising, with every operation inside Meta as your linked Facebook account.",
+    "source": {
+      "label": "facebook.com/business",
+      "url": "https://www.facebook.com/business"
+    },
+    "logo_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/b9/a7/ecb9a76f-57b8-bed9-dd1a-37d2b8fe4da2/MBS-LiquidGlass-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/meta_ads/CONNECTOR.md:3",
+    "source": "https://www.facebook.com/business (fetched live, HTTP 200)",
+    "logo_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/b9/a7/ecb9a76f-57b8-bed9-dd1a-37d2b8fe4da2/MBS-LiquidGlass-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.png (official Meta Business Suite app icon, App Store artwork for app id 514643583; 256x256 PNG, 59,219 bytes, verified live)"
+  }
+}

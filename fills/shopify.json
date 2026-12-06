@@ -1,0 +1,16 @@
+{
+  "id": "c-shopify",
+  "fields": {
+    "desc": "Connects to Shopify's official merchant MCP service to work with a Shopify store.",
+    "source": {
+      "label": "shopify.com",
+      "url": "https://www.shopify.com"
+    },
+    "logo_url": "https://shopify-assets.shopifycdn.com/b/shopify-brochure2-assets/c97c60ca19c64a8b5378d9f9e971f7bd.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/shopify/CONNECTOR.md:3",
+    "source": "https://www.shopify.com (fetched live, HTTP 200)",
+    "logo_url": "https://shopify-assets.shopifycdn.com/b/shopify-brochure2-assets/c97c60ca19c64a8b5378d9f9e971f7bd.png (the site's own apple-touch-icon, linked from shopify.com; 120x120 PNG, 3,754 bytes, verified live)"
+  }
+}

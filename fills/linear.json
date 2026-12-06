@@ -1,0 +1,16 @@
+{
+  "id": "c-linear",
+  "fields": {
+    "desc": "Linear tracks software issues, projects and cycles, reached through Linear's official MCP server.",
+    "source": {
+      "label": "linear.app",
+      "url": "https://linear.app"
+    },
+    "logo_url": "https://linear.app/static/favicon.svg"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/linear/CONNECTOR.md:3",
+    "source": "https://linear.app (fetched live, HTTP 200)",
+    "logo_url": "https://linear.app/static/favicon.svg (the site's own icon, linked from linear.app; SVG, square viewBox, 697 bytes, no scripts, verified live)"
+  }
+}

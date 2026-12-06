@@ -1,0 +1,9 @@
+{
+  "id": "c-muse-mail",
+  "fields": {
+    "desc": "Muse Mail is Muse's own mailbox, never the user's account: mail sent to Muse's own address lands here, and Muse sends from it."
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/muse_mail/CONNECTOR.md:3"
+  }
+}

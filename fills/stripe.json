@@ -1,0 +1,16 @@
+{
+  "id": "c-stripe",
+  "fields": {
+    "desc": "Stripe runs payments for your own business, reached through Stripe's official MCP service.",
+    "source": {
+      "label": "stripe.com",
+      "url": "https://stripe.com"
+    },
+    "logo_url": "https://images.stripeassets.com/fzn2n1nzq965/1hgcBNd12BfT9VLgbId7By/01d91920114b124fb4cf6d448f9f06eb/favicon.svg"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/stripe/CONNECTOR.md:3",
+    "source": "https://stripe.com (fetched live, HTTP 200)",
+    "logo_url": "https://images.stripeassets.com/fzn2n1nzq965/1hgcBNd12BfT9VLgbId7By/01d91920114b124fb4cf6d448f9f06eb/favicon.svg (the site's own icon, linked from stripe.com; SVG, 512x512 viewBox, 412 bytes, no scripts, verified live)"
+  }
+}

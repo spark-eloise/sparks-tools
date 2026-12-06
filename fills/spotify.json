@@ -1,0 +1,16 @@
+{
+  "id": "c-spotify",
+  "fields": {
+    "desc": "Search the Spotify catalog, read and edit your library and playlists, and control playback on your devices. It also manages the shows and episodes created with Save to Spotify.",
+    "source": {
+      "label": "spotify.com",
+      "url": "https://www.spotify.com"
+    },
+    "logo_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/cd/17/64cd17f1-38e2-34d0-4c84-2237462a742c/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/256x256bb.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/spotify/CONNECTOR.md:3",
+    "source": "https://www.spotify.com (fetched live, redirects to open.spotify.com, HTTP 200)",
+    "logo_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/cd/17/64cd17f1-38e2-34d0-4c84-2237462a742c/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/256x256bb.png (official Spotify app icon, App Store artwork for app id 324684580; 256x256 PNG, 44,838 bytes, verified live)"
+  }
+}

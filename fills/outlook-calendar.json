@@ -1,0 +1,16 @@
+{
+  "id": "c-outlook-calendar",
+  "fields": {
+    "desc": "Outlook Calendar reaches your personal Microsoft calendars and Microsoft 365 work or school calendars.",
+    "source": {
+      "label": "microsoft.com",
+      "url": "https://www.microsoft.com/en-us/microsoft-365/outlook/email-and-calendar-software-microsoft-outlook"
+    },
+    "logo_url": "https://res-1.cdn.office.net/files/fabric-cdn-prod_20230815.002/assets/brand-icons/product/svg/outlook_48x1.svg"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/outlook_calendar/CONNECTOR.md:3",
+    "source": "https://www.microsoft.com/en-us/microsoft-365/outlook/email-and-calendar-software-microsoft-outlook (Microsoft's official Outlook page, fetched live; Outlook Calendar is part of Outlook)",
+    "logo_url": "https://res-1.cdn.office.net/files/fabric-cdn-prod_20230815.002/assets/brand-icons/product/svg/outlook_48x1.svg (official Microsoft Outlook brand icon on Microsoft's Office Fabric CDN; SVG, 48x48 viewBox, 3,935 bytes, no scripts, verified live)"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-threads",
+  "fields": {
+    "desc": "Work with the Threads accounts linked through Meta Accounts Center: read profiles, posts, replies, feeds, activity, insights, trends and search results, and publish posts.",
+    "source": {
+      "label": "threads.com",
+      "url": "https://www.threads.com"
+    },
+    "logo_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/a0/95/7da09558-b065-df5f-6d00-2d75f7e1b1cd/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/threads/CONNECTOR.md:3",
+    "source": "https://www.threads.com (fetched live, HTTP 200)",
+    "logo_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/a0/95/7da09558-b065-df5f-6d00-2d75f7e1b1cd/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.png (official Threads app icon, App Store artwork for app id 6446901002; 256x256 PNG, 44,674 bytes, verified live)"
+  }
+}
