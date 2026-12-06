@@ -99,7 +99,7 @@ A third Action (`.github/workflows/metadata.yml`) fills in what is missing on ev
 - **Issues:** assignee `spark-eloise`, a type and its matching label, a milestone, and the 4 fields. Defaults: Priority High for a Bug and Medium otherwise, Start date the day the issue was opened (Toronto time), Target date the next day, Effort Low.
 - **Pull requests:** assignee `spark-eloise`, a label from the ticked **Type of Change** box (Refactor / Chore gives `setup`), and a milestone.
 - **Milestone:** the open milestone due soonest, otherwise the newest open one, otherwise a new `Backlog` milestone.
-- **Contradictions:** if the type and the type label disagree, the type wins, unless a type label was just added: then that label wins and the type follows. Other type labels are removed.
+- **Contradictions:** if the type and the type label disagree, the type wins, unless a type label was added later: then that label wins and the type follows. Other type labels are removed.
 - **Code Black:** an issue with the `code-black` label gets Priority Code Black and a Target date of today.
 
 It only fills empty values, so set the right ones yourself: the defaults are a safety net, not a choice.
