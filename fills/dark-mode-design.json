@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-dark-mode-design",
+  "fields": {
+    "desc": "Adapt an existing palette to dark mode: surface elevation, contrast rebalancing, and desaturation rules.",
+    "trigger": "When you ask to translate an existing light palette to dark mode",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/dark-mode-design/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/dark-mode-design/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/dark-mode-design/SKILL.md (no schedule stated in the file)"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-design-impact-reporting",
+  "fields": {
+    "desc": "Communicate design's contribution to business and user outcomes in stakeholder language.",
+    "trigger": "When you ask to report design results upward",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/design-impact-reporting/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/design-impact-reporting/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/design-impact-reporting/SKILL.md (no schedule stated in the file)"
+  }
+}

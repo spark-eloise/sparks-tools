@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-deep-research",
+  "fields": {
+    "desc": "Research a topic across multiple sources and synthesize it into a comprehensive, narrative report. It coordinates research subagents and covers comparing options, analyzing trends or history, understanding markets, or reviewing literature.",
+    "trigger": "When you ask to research a topic across multiple sources and synthesize a comprehensive report",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/deep-research/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/deep-research/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/deep-research/SKILL.md (no schedule stated in the file)"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-design-critique",
+  "fields": {
+    "desc": "Get structured design feedback on usability, hierarchy, and consistency.",
+    "trigger": "When you ask to review this design, critique this mockup, or share a Figma link or screenshot for feedback",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/design-critique/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/design-critique/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/design-critique/SKILL.md (no schedule stated in the file)"
+  }
+}

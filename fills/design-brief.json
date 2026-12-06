@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-design-brief",
+  "fields": {
+    "desc": "Write a project brief: problem space, constraints, audience, and success criteria.",
+    "trigger": "When you ask for a brief at kickoff for one specific project",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/design-brief/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/design-brief/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/design-brief/SKILL.md (no schedule stated in the file)"
+  }
+}

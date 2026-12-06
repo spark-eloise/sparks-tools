@@ -1,0 +1,11 @@
+{
+  "id": "s-custom-design-md",
+  "fields": {
+    "desc": "Analyze Stitch projects and synthesize a semantic design system into DESIGN.md files.",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/design-md/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/design-md/SKILL.md (no schedule stated in the file)"
+  }
+}

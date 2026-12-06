@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-data-visualization",
+  "fields": {
+    "desc": "Select chart types and design data encodings: marks, axes, labels, and accessible chart styling. It covers chart selection and encoding only.",
+    "trigger": "When you ask to present data graphically",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/data-visualization/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/data-visualization/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/data-visualization/SKILL.md (no schedule stated in the file)"
+  }
+}

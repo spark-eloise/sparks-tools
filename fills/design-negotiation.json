@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-design-negotiation",
+  "fields": {
+    "desc": "Advocate for design quality, scope, and timeline with partners and leadership using evidence and shared goals.",
+    "trigger": "When you ask for help advocating for design in a conversation with partners or leadership",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/design-negotiation/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/design-negotiation/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/design-negotiation/SKILL.md (no schedule stated in the file)"
+  }
+}

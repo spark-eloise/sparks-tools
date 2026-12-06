@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-design-review-process",
+  "fields": {
+    "desc": "Establish review gates: criteria, checkpoints, and approval flow.",
+    "trigger": "When you ask to fix work shipping without consistent review",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/design-review-process/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/design-review-process/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/design-review-process/SKILL.md (no schedule stated in the file)"
+  }
+}

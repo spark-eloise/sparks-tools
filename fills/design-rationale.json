@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-design-rationale",
+  "fields": {
+    "desc": "Write rationale connecting decisions to user needs, business goals, and principles.",
+    "trigger": "When you ask to defend a design decision in writing",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/design-rationale/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/design-rationale/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/design-rationale/SKILL.md (no schedule stated in the file)"
+  }
+}

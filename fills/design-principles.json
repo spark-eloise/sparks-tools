@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-design-principles",
+  "fields": {
+    "desc": "Define actionable principles that resolve trade-offs when the team disagrees.",
+    "trigger": "When you ask for principles because the same decisions keep getting relitigated",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/design-principles/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/design-principles/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/design-principles/SKILL.md (no schedule stated in the file)"
+  }
+}

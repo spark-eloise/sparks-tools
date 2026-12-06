@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-design-debt-audit",
+  "fields": {
+    "desc": "Inventory and prioritise accumulated design inconsistencies across a product.",
+    "trigger": "When you ask about design drift that has built up over time",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/design-debt-audit/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/design-debt-audit/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/design-debt-audit/SKILL.md (no schedule stated in the file)"
+  }
+}

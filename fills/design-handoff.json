@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-design-handoff",
+  "fields": {
+    "desc": "Generate developer handoff specs from a design, covering layout, design tokens, component props, interaction states, responsive breakpoints, edge cases, and animation details.",
+    "trigger": "When you ask for a spec sheet for a design that is ready for engineering",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/design-handoff/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/design-handoff/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/design-handoff/SKILL.md (no schedule stated in the file)"
+  }
+}
