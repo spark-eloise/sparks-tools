@@ -1,0 +1,16 @@
+{
+  "id": "c-sweetgreen",
+  "fields": {
+    "desc": "Find US Sweetgreen restaurants and menus, build a bag and get a checkout link.",
+    "source": {
+      "label": "sweetgreen.com",
+      "url": "https://www.sweetgreen.com"
+    },
+    "logo_url": "https://www.sweetgreen.com/icon.svg"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/sweetgreen/CONNECTOR.md:3",
+    "source": "https://www.sweetgreen.com (fetched live)",
+    "logo_url": "https://www.sweetgreen.com/icon.svg (the site's own logo file)"
+  }
+}

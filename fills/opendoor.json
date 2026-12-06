@@ -1,0 +1,16 @@
+{
+  "id": "c-opendoor",
+  "fields": {
+    "desc": "Get Opendoor home value estimates, selling comparisons, and mortgage estimates.",
+    "source": {
+      "label": "opendoor.com",
+      "url": "https://www.opendoor.com"
+    },
+    "logo_url": "https://www.opendoor.com/icon.svg?icon.2f_ftzx3nb6vw.svg"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/opendoor/CONNECTOR.md:3",
+    "source": "https://www.opendoor.com (fetched live)",
+    "logo_url": "https://www.opendoor.com/icon.svg?icon.2f_ftzx3nb6vw.svg (the site's own logo file)"
+  }
+}

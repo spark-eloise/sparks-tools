@@ -1,0 +1,16 @@
+{
+  "id": "c-readwise",
+  "fields": {
+    "desc": "Readwise keeps the user's reading highlights, and its Reader app holds their saved articles and documents.",
+    "source": {
+      "label": "readwise.io",
+      "url": "https://readwise.io"
+    },
+    "logo_url": "https://d34adp677peecb.cloudfront.net/static/images/favicons/favicon-32x32.8706bd85b82f.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/readwise_mcp/CONNECTOR.md:3",
+    "source": "https://readwise.io (fetched live, HTTP 200)",
+    "logo_url": "https://d34adp677peecb.cloudfront.net/static/images/favicons/favicon-32x32.8706bd85b82f.png (the site's own favicon, linked from readwise.io; PNG 32x32, 834 bytes, verified live)"
+  }
+}

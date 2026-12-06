@@ -1,0 +1,16 @@
+{
+  "id": "c-walmart",
+  "fields": {
+    "desc": "Search Walmart's US catalog, ask Sparky (Walmart's shopping assistant), build a cart and place orders the user approves.",
+    "source": {
+      "label": "walmart.com",
+      "url": "https://www.walmart.com"
+    },
+    "logo_url": "https://www.walmart.com/apple-touch-icon.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/walmart/CONNECTOR.md:3",
+    "source": "https://www.walmart.com (fetched live)",
+    "logo_url": "https://www.walmart.com/apple-touch-icon.png (the site's own logo file)"
+  }
+}
