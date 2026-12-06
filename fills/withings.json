@@ -1,0 +1,16 @@
+{
+  "id": "c-withings",
+  "fields": {
+    "desc": "Read your Withings account: activity, sleep and workouts, plus body measurements such as weight, blood pressure and heart readings, depending on the permissions you grant.",
+    "source": {
+      "label": "withings.com",
+      "url": "https://www.withings.com"
+    },
+    "logo_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/41/88/95/41889526-7d6d-4191-c0d9-32510be45d0c/AppIcon-Release-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/withings/CONNECTOR.md:3 and :5",
+    "source": "https://www.withings.com (fetched live, HTTP 403 bot check page from the official domain)",
+    "logo_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/41/88/95/41889526-7d6d-4191-c0d9-32510be45d0c/AppIcon-Release-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg (official App Store artwork for the Withings app by Withings, from the itunes.apple.com lookup; JPEG 512x512, 21,752 bytes, verified live)"
+  }
+}
