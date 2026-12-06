@@ -64,18 +64,34 @@ jobs:
               if (tested === undefined) problems.push('Missing the **How Was This Tested?** section.');
               else if (!/^\s*[-*]\s*\[[xX]\]/m.test(tested) && words(tested).length < 15) problems.push('In **How Was This Tested?**, tick a box or describe the test (at least 15 characters).');
             } else {
-              const s = sections(body, ['what happened?', 'steps to reproduce', 'severity', 'environment & version', 'relevant logs or screenshots', 'problem statement', 'proposed solution', 'alternatives considered', 'contribution']);
-              const bug = () => { need(s, 'What happened?', 10); need(s, 'Steps to Reproduce', 10);
-                if ((s['steps to reproduce'] || '').includes("Go to '...'")) problems.push('**Steps to Reproduce** still has the template placeholder text. Write the real steps.');
-                need(s, 'Severity', 3); need(s, 'Environment & Version', 3); };
-              const feat = () => { need(s, 'Problem Statement', 10); need(s, 'Proposed Solution', 10); };
-              const labels = (item.labels || []).map(l => l.name);
-              if (labels.includes('bug')) bug();
-              else if (labels.includes('enhancement')) feat();
+              // One entry per issue form: its type name, the label it sets, and its required sections.
+              const FORMS = {
+                bug:        { type: 'Bug',        label: 'bug',         req: [['What happened?', 10], ['Steps to Reproduce', 10], ['Severity', 3], ['Environment & Version', 3]], extra: ['Relevant Logs or Screenshots'] },
+                feature:    { type: 'Feature',    label: 'enhancement', req: [['Problem Statement', 10], ['Proposed Solution', 10]], extra: ['Alternatives Considered', 'Contribution'] },
+                decision:   { type: 'Decision',   label: 'decision',    req: [['The choice', 10], ['Options', 10]], extra: ['Recommendation', 'Where to record it'] },
+                experiment: { type: 'Experiment', label: 'experiment',  req: [['Hypothesis', 10], ['How to test it', 10], ['What to measure', 10]], extra: ['Result'] },
+                idea:       { type: 'Idea',       label: 'idea',        req: [['The idea', 10]], extra: ['Why it might matter'] },
+                setup:      { type: 'Setup',      label: 'setup',       req: [['What to set up', 10], ['Why', 10], ['Done when', 10]], extra: [] },
+                frontend:   { type: 'Frontend',   label: 'frontend',    req: [['What to change', 10], ['Where on the page', 3]], extra: ['Screenshot or mockup'] },
+                backend:    { type: 'Backend',    label: 'backend',     req: [['What to change', 10], ['Which part', 3], ['Done when', 10]], extra: [] },
+              };
+              const known = [...new Set(Object.values(FORMS).flatMap(f => [...f.req.map(r => r[0]), ...f.extra]).map(h => h.toLowerCase()))];
+              const s = sections(body, known);
+              const check = (key) => {
+                const f = FORMS[key];
+                for (const [h, n] of f.req) need(s, h, n);
+                if (key === 'bug' && (s['steps to reproduce'] || '').includes("Go to '...'")) problems.push('**Steps to Reproduce** still has the template placeholder text. Write the real steps.');
+              };
+              // Pick the form from the issue type, then from the label; otherwise accept any form that fits.
+              const typeName = ((item.type && item.type.name) || '').toLowerCase();
+              const labels = (item.labels || []).map(l => l.name.toLowerCase());
+              let key = Object.keys(FORMS).find(k => FORMS[k].type.toLowerCase() === typeName)
+                     || Object.keys(FORMS).find(k => labels.includes(FORMS[k].label));
+              if (key) check(key);
               else {
-                const before = problems.length; bug(); const bugProblems = problems.splice(before);
-                feat(); const featProblems = problems.splice(before);
-                if (bugProblems.length && featProblems.length) problems.push('This issue does not follow either issue form. Open it with **Bug Report** or **Feature Request** at /issues/new/choose and fill every required field.');
+                const before = problems.length; let ok = false;
+                for (const k of Object.keys(FORMS)) { check(k); if (problems.length === before) { ok = true; break; } problems.splice(before); }
+                if (!ok) problems.push('This issue does not follow any of the issue forms. Open it with one of them at /issues/new/choose and fill every required field.');
               }
             }
 

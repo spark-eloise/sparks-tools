@@ -14,6 +14,14 @@ Open issues with the forms (https://github.com/spark-eloise/sparks-tools/issues/
 
 - **Bug Report**: What happened? · Steps to Reproduce · Severity · Environment & Version
 - **Feature Request**: Problem Statement · Proposed Solution
+- **Decision**: The choice · Options
+- **Experiment**: Hypothesis · How to test it · What to measure
+- **Idea**: The idea
+- **Setup**: What to set up · Why · Done when
+- **Frontend**: What to change · Where on the page
+- **Backend**: What to change · Which part · Done when
+
+The forms set the issue type and the label themselves. Optional headings (for example Recommendation or Result) may be left out.
 
 If you create an issue through the API, the connector or `gh`, you must reproduce these headings yourself (`### Heading` then the content). Do not leave the placeholder text (`Go to '...'`).
 
@@ -25,14 +33,16 @@ Set a type and every field on each issue you create. Never leave one empty. Sing
 
 Choose the first type that fits, in this order:
 
-1. **Bug**: an unexpected problem or behavior. Also set the label `bug`.
-2. **Feature**: a request or new functionality. Also set the label `enhancement`.
+1. **Bug**: an unexpected problem or behavior.
+2. **Feature**: a request or new functionality.
 3. **Decision**: a choice about what the project is or how it works, recorded in `docs/decisions.md` or the Principles.
 4. **Experiment**: work whose main output is a test result or a measurement.
 5. **Idea**: a raw thought that isn't work yet.
 6. **Setup**: tools, repository, board and project housekeeping.
 7. **Frontend**: visual assets, layout and UI/UX work that is neither a bug nor a new feature.
 8. **Backend**: changes to scripts, data or engine logic that are neither a bug fix nor a new feature.
+
+Set one label that matches the type: the type name in lowercase (`bug`, `decision`, `experiment`, `idea`, `setup`, `frontend`, `backend`), except Feature, which uses `enhancement`.
 
 A problem on the page is a Bug, and a new capability is a Feature, even if it touches the frontend or the backend. If no type fits, use **Idea** and say in the issue why nothing fit.
 
