@@ -22,6 +22,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -59,3 +61,9 @@ jobs:
               print('\n'.join(bad)); sys.exit(1)
           print('JSON ok')
           PY
+
+      - name: Check that ROBOTS.md describes the robots as they are
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+          HEAD: ${{ github.sha }}
+        run: node .github/scripts/robots-doc-check.js "$BASE" "$HEAD"

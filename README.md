@@ -10,6 +10,7 @@ Spark's connectors and skills inventory, as one self-contained page.
 - `patches/`: changes to `page.html`, applied once each (listed in `patches/applied.txt`).
 - `assets/`: logos downloaded from their official URLs, and the fonts.
 - `scripts/` and `.github/workflows/update.yml`: the robot.
+- `ROBOTS.md`: what every robot does, kept up to date.
 
 ## How updates work
 1. A fill file is added to `fills/` (or a patch to `patches/`).
