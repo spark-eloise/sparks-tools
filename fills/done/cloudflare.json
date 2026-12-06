@@ -1,14 +1,13 @@
 {
-  "id": "c-cloudflare",
+  "id": "s-custom-cloudflare",
   "fields": {
-    "desc": "Search Cloudflare documentation and manage Cloudflare resources through the Cloudflare API.",
-    "source": {
-      "label": "cloudflare.com",
-      "url": "https://www.cloudflare.com"
-    }
+    "desc": "Discover and choose Cloudflare products for apps, APIs, AI agents, storage, networking, and security. It covers architecture and product selection, then finds the relevant skill or documentation.",
+    "trigger": "When you ask for architecture or product selection, including a need described without naming a Cloudflare product",
+    "freq": "On demand"
   },
   "sources": {
-    "desc": "/opt/hatch/connectors/cloudflare/CONNECTOR.md:3",
-    "source": "https://www.cloudflare.com (fetched live, HTTP 200)"
+    "desc": "~/workspace/custom-skills/cloudflare/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/cloudflare/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/cloudflare/SKILL.md (no schedule stated in the file)"
   }
 }
