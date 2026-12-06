@@ -1,9 +1,14 @@
 {
   "id": "c-google-docs",
   "fields": {
-    "logo_url": "https://www.gstatic.com/images/branding/product/2x/docs_2020q4_48dp.png"
+    "desc": "Google Docs holds your documents, including the notes and notebooks you keep as Docs: read them and edit them in place.",
+    "source": {
+      "label": "workspace.google.com",
+      "url": "https://workspace.google.com/products/docs/"
+    }
   },
   "sources": {
-    "logo_url": "https://www.gstatic.com/images/branding/product/2x/docs_2020q4_48dp.png (Google's own branding files, 96x96 PNG)"
+    "desc": "/opt/hatch/connectors/google_docs/CONNECTOR.md:3",
+    "source": "https://workspace.google.com/products/docs/ (fetched live, HTTP 200)"
   }
 }

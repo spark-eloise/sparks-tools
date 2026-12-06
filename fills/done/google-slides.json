@@ -1,9 +1,14 @@
 {
   "id": "c-google-slides",
   "fields": {
-    "logo_url": "https://www.gstatic.com/images/branding/product/2x/slides_2020q4_48dp.png"
+    "desc": "Read Google Slides decks and add and edit slides, shapes, text, tables and linked charts.",
+    "source": {
+      "label": "workspace.google.com",
+      "url": "https://workspace.google.com/products/slides/"
+    }
   },
   "sources": {
-    "logo_url": "https://www.gstatic.com/images/branding/product/2x/slides_2020q4_48dp.png (Google's own branding files, 96x96 PNG)"
+    "desc": "/opt/hatch/connectors/google_slides/CONNECTOR.md:3",
+    "source": "https://workspace.google.com/products/slides/ (fetched live, HTTP 200)"
   }
 }
