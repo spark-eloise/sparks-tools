@@ -17,6 +17,41 @@ Open issues with the forms (https://github.com/spark-eloise/sparks-tools/issues/
 
 If you create an issue through the API, the connector or `gh`, you must reproduce these headings yourself (`### Heading` then the content). Do not leave the placeholder text (`Go to '...'`).
 
+## Issue type and fields
+
+Set a type and every field on each issue you create. Never leave one empty. Single-select fields take the option name exactly as GitHub shows it (for example `High`). Date fields take an ISO date, `YYYY-MM-DD`.
+
+### Type
+
+Choose the first type that fits, in this order:
+
+1. **Bug**: an unexpected problem or behavior. Also set the label `bug`.
+2. **Feature**: a request or new functionality. Also set the label `enhancement`.
+3. **Decision**: a choice about what the project is or how it works, recorded in `docs/decisions.md` or the Principles.
+4. **Experiment**: work whose main output is a test result or a measurement.
+5. **Idea**: a raw thought that isn't work yet.
+6. **Setup**: tools, repository, board and project housekeeping.
+7. **Frontend**: visual assets, layout and UI/UX work that is neither a bug nor a new feature.
+8. **Backend**: changes to scripts, data or engine logic that are neither a bug fix nor a new feature.
+
+A problem on the page is a Bug, and a new capability is a Feature, even if it touches the frontend or the backend. If no type fits, use **Idea** and say in the issue why nothing fit.
+
+### Fields
+
+- **Priority**: Code Black, Urgent, High, Medium or Low, from most to least serious.
+  - Code Black is only for personal information exposed in the repository. Its target date is today.
+  - If unsure between two levels, take the higher one.
+- **Start date**: the day the work begins. Default: today.
+- **Target date**: the day the work should be done.
+  - If the owner asked for a date, use exactly that date.
+  - Otherwise use the end of today or the end of tomorrow, never later.
+  - If unsure, choose the earlier date.
+- **Effort**: how much human involvement and risk the work needs. It does not change the target date. Take the highest level that any single criterion reaches.
+  - **Low**: the agent works alone with tools it has, needs no approval and touches only this repository.
+  - **Medium**: the agent has every tool but needs the owner's approval once or twice to finish.
+  - **High**: the agent needs three or more approvals, lacks a tool, skill or connector, or the owner must help.
+  - **Intense**: the agent edits or deletes another project or dependency, so it asks first and shows the change. Another project means another repository, the Muse Space or any dependency.
+
 ## Pull requests
 
 Start from `.github/pull_request_template.md` and keep its headings:
