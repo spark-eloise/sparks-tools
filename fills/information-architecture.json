@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-information-architecture",
+  "fields": {
+    "desc": "Design content structure, hierarchy, labelling and the navigation model, so users can find what they need and understand where they are.",
+    "trigger": "When you ask to organise what exists",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/information-architecture/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/information-architecture/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/information-architecture/SKILL.md (no schedule stated in the file)"
+  }
+}

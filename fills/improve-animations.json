@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-improve-animations",
+  "fields": {
+    "desc": "Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-contained implementation plans for other agents to execute. It is read-only on source code: it plans improvements and does not apply them.",
+    "trigger": "When you ask to improve the animations, audit the motion, or get a roadmap of animation fixes",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/improve-animations/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/improve-animations/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/improve-animations/SKILL.md (no schedule stated in the file)"
+  }
+}

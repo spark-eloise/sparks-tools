@@ -1,0 +1,16 @@
+{
+  "id": "c-inkspired",
+  "fields": {
+    "desc": "Inkspired gives you AI help across your writing workflow: see where readers drop off and why, get summaries of comments and reviews, and check chapters against your worldbuilding for inconsistencies. You can draft chapters in your style, extract characters and places to your universe glossary, and proofread chapters.",
+    "source": {
+      "label": "getinkspired.com",
+      "url": "https://getinkspired.com"
+    },
+    "logo_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fc/c5/86/fcc58694-ae6a-1470-1965-d8b9a34a40be/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/inkspired/CONNECTOR.md:3",
+    "source": "https://getinkspired.com (fetched live, HTTP 403 bot wall)",
+    "logo_url": "official App Store artwork for 'Inkspired: webnovels & stories' (seller Galo Vargas, id 1543546501, via the iTunes lookup API), fetched live: HTTP 200, image/png, 11482 bytes, 100x100; the 512x512 PNG was 195887 bytes, over the 100 KB limit, so the 100x100 PNG is used"
+  }
+}

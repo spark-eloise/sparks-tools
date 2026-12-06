@@ -1,0 +1,11 @@
+{
+  "id": "c-infomaniak-mail",
+  "fields": {
+    "desc": "Direct IMAP and SMTP access to a mailbox hosted on Infomaniak (My kSuite). The client lists folders, reads messages without marking them read, and sends mail, appending a copy to Sent.",
+    "logo_url": "https://github.com/infomaniak.png?size=192"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-connectors/custom.infomaniak-mail/CONNECTOR.md:15-16 and :20-26",
+    "logo_url": "https://github.com/infomaniak.png?size=192 (Infomaniak's official GitHub organization avatar, 192x192 JPEG, 3,117 bytes, fetched live; infomaniak.com itself serves only an ICO favicon and data-URI icons)"
+  }
+}

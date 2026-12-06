@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-incident-response",
+  "fields": {
+    "desc": "Run an incident response workflow: triage, communicate, and write a postmortem.",
+    "trigger": "Trigger with \"we have an incident\" or \"production is down\", an alert needing severity assessment, or a postmortem",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/plugin-engineering-incident-response/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/plugin-engineering-incident-response/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/plugin-engineering-incident-response/SKILL.md (no schedule stated in the file)"
+  }
+}

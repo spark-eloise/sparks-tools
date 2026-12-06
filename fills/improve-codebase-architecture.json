@@ -1,0 +1,11 @@
+{
+  "id": "s-custom-improve-codebase-architecture",
+  "fields": {
+    "desc": "Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick.",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/improve-codebase-architecture/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/improve-codebase-architecture/SKILL.md (no schedule stated in the file)"
+  }
+}

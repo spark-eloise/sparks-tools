@@ -1,0 +1,11 @@
+{
+  "id": "s-custom-implement",
+  "fields": {
+    "desc": "Implement a piece of work based on a spec or set of tickets.",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/implement/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/implement/SKILL.md (no schedule stated in the file)"
+  }
+}

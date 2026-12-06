@@ -1,0 +1,16 @@
+{
+  "id": "c-inkmotion",
+  "fields": {
+    "desc": "InkMotion prepares and renders videos from documents. Through Muse you can inspect renders, edit scenes and check your remaining balance.",
+    "source": {
+      "label": "inkmotion.app",
+      "url": "https://inkmotion.app"
+    },
+    "logo_url": "https://inkmotion.app/apple-touch-icon.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/inkmotion/CONNECTOR.md:3",
+    "source": "https://inkmotion.app (fetched live)",
+    "logo_url": "the site's own apple-touch-icon.png, fetched live: HTTP 200, image/png, 4553 bytes, 180x180"
+  }
+}

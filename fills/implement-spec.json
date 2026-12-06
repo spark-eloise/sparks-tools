@@ -1,0 +1,11 @@
+{
+  "id": "s-custom-implement-spec",
+  "fields": {
+    "desc": "Implement the result of /to-spec and /to-tickets in code.",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/implement-spec/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/implement-spec/SKILL.md (no schedule stated in the file)"
+  }
+}

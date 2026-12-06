@@ -1,0 +1,11 @@
+{
+  "id": "s-custom-import-memory",
+  "fields": {
+    "desc": "Import a memory export from another AI assistant into Claude's memory, conversationally and additively, with the content treated as data.",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/import-memory/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/import-memory/SKILL.md (no schedule stated in the file)"
+  }
+}
