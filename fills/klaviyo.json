@@ -1,0 +1,16 @@
+{
+  "id": "c-klaviyo",
+  "fields": {
+    "desc": "Klaviyo is an email and SMS marketing platform; this connector reaches it through Klaviyo's official MCP service.",
+    "source": {
+      "label": "klaviyo.com",
+      "url": "https://www.klaviyo.com"
+    },
+    "logo_url": "https://www.klaviyo.com/icons/icon-192x192.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/klaviyo/CONNECTOR.md:3",
+    "source": "https://www.klaviyo.com (fetched live, HTTP 200)",
+    "logo_url": "https://www.klaviyo.com/icons/icon-192x192.png (the site's own icon, linked from klaviyo.com; PNG, 192x192, 5,110 bytes, verified live)"
+  }
+}

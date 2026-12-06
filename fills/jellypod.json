@@ -1,0 +1,16 @@
+{
+  "id": "c-jellypod",
+  "fields": {
+    "desc": "Generate and manage Jellypod podcasts, videos, shorts and characters, and control episode publication.",
+    "source": {
+      "label": "jellypod.com",
+      "url": "https://www.jellypod.com"
+    },
+    "logo_url": "https://www.jellypod.com/apple-icon.png?apple-icon.1z28cgr_l1dej.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/jellypod/CONNECTOR.md:3",
+    "source": "https://www.jellypod.com (fetched live)",
+    "logo_url": "https://www.jellypod.com/apple-icon.png?apple-icon.1z28cgr_l1dej.png (the site's own logo file)"
+  }
+}

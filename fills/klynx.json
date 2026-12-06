@@ -1,0 +1,16 @@
+{
+  "id": "c-klynx",
+  "fields": {
+    "desc": "Turn business photos into post packs with Klynx: an enhanced image plus captions for Instagram, Facebook, TikTok and LinkedIn. Muse can also publish or schedule posts on connected Facebook Pages and Instagram accounts.",
+    "source": {
+      "label": "klynx.ai",
+      "url": "https://klynx.ai"
+    },
+    "logo_url": "https://app.klynx.ai/apple-icon.png?36277f1e89d8559e"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/klynx/CONNECTOR.md:3",
+    "source": "https://klynx.ai (fetched live)",
+    "logo_url": "https://app.klynx.ai/apple-icon.png?36277f1e89d8559e (the site's own logo file)"
+  }
+}

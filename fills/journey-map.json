@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-journey-map",
+  "fields": {
+    "desc": "Map one persona's end-to-end experience with stages, touchpoints, emotions and pain points.",
+    "trigger": "When you ask to improve an existing experience with a journey map",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/journey-map/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/journey-map/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/journey-map/SKILL.md (no schedule stated in the file)"
+  }
+}

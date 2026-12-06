@@ -1,0 +1,13 @@
+{
+  "id": "s-mapped-knowledge-organization",
+  "fields": {
+    "desc": "Find, add to and organize the user's notes, notebooks and documents in apps like Notion, Evernote, Google Docs and Drive, keeping the structure they already use.",
+    "trigger": "When you ask to find, add to or organize your notes, notebooks or documents",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/knowledge-organization/skill.yaml:3",
+    "trigger": "/opt/muse/skills/knowledge-organization/skill.yaml:3",
+    "freq": "/opt/muse/skills/knowledge-organization/SKILL.md (no schedule stated in the file)"
+  }
+}

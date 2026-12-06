@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-k2",
+  "fields": {
+    "desc": "Build and troubleshoot Cloudflare K2 or K2 Streams durable logs.",
+    "trigger": "When you ask to set up a K2 stream, configure retention and inputs, or consume through subscriptions",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/k2/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/k2/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/k2/SKILL.md (no schedule stated in the file)"
+  }
+}

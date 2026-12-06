@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-jobs-to-be-done",
+  "fields": {
+    "desc": "Map functional, emotional and social jobs with outcome expectations, to understand the deeper motivations behind user behavior.",
+    "trigger": "When you ask to reframe decisions around motivation rather than features",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/jobs-to-be-done/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/jobs-to-be-done/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/jobs-to-be-done/SKILL.md (no schedule stated in the file)"
+  }
+}

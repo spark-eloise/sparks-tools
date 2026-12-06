@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-jakobs-law",
+  "fields": {
+    "desc": "Apply Jakob's Law, where users expect your product to work like the others they already use, to identify which conventions carry strong expectations and when to innovate.",
+    "trigger": "When you ask whether to innovate on a familiar pattern",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/jakobs-law/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/jakobs-law/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/jakobs-law/SKILL.md (no schedule stated in the file)"
+  }
+}
