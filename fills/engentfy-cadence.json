@@ -1,0 +1,16 @@
+{
+  "id": "c-engentfy-cadence",
+  "fields": {
+    "desc": "Engentfy Cadence helps licensed U.S. residential real-estate agents stay on top of every deal and lead. Muse can draft follow-up plans for new leads, write seller updates for active listings, and compute contract-to-close deadline calendars.",
+    "source": {
+      "label": "engentfy.com",
+      "url": "https://engentfy.com"
+    },
+    "logo_url": "https://engentfy.com/favicon.svg"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/engentfy_cadence/CONNECTOR.md:3",
+    "source": "https://engentfy.com (fetched live)",
+    "logo_url": "the site's own favicon.svg, fetched live: HTTP 200, image/svg+xml, 928 bytes, viewBox 0 0 24 24, no script, no event handlers, no external hrefs"
+  }
+}

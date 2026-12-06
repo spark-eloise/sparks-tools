@@ -1,0 +1,16 @@
+{
+  "id": "c-filament",
+  "fields": {
+    "desc": "Filament is a group chat platform for professionals. Through Muse you can chat in and manage your Filament conversations.",
+    "source": {
+      "label": "filament.dm",
+      "url": "https://www.filament.dm"
+    },
+    "logo_url": "https://www.filament.dm/public/favicon.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/filament/CONNECTOR.md:3",
+    "source": "https://www.filament.dm (fetched live)",
+    "logo_url": "the site's own favicon.png, fetched live: HTTP 200, image/png, 3072 bytes, 64x64"
+  }
+}

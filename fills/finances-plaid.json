@@ -1,0 +1,16 @@
+{
+  "id": "c-finances-plaid",
+  "fields": {
+    "desc": "Plaid reads the financial accounts the user links. It only reads: it cannot move money, pay a bill, trade, or open, close or change an account.",
+    "source": {
+      "label": "plaid.com",
+      "url": "https://plaid.com"
+    },
+    "logo_url": "https://plaid.com/assets/img/favicons/apple-touch-icon.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/plaid/CONNECTOR.md:3",
+    "source": "https://plaid.com (fetched live, HTTP 200)",
+    "logo_url": "https://plaid.com/assets/img/favicons/apple-touch-icon.png (the site's own apple-touch-icon, linked from plaid.com; PNG 180x180, 15,186 bytes, verified live)"
+  }
+}

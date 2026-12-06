@@ -1,0 +1,16 @@
+{
+  "id": "c-estimatekit",
+  "fields": {
+    "desc": "EstimateKit helps you manage customers, draft estimates from templates and price books, and review jobs, invoices and business priorities.",
+    "source": {
+      "label": "estimatekit.com",
+      "url": "https://estimatekit.com"
+    },
+    "logo_url": "https://estimatekit.com/favicon.svg"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/estimatekit/CONNECTOR.md:3",
+    "source": "https://estimatekit.com (fetched live)",
+    "logo_url": "the site's own favicon.svg, fetched live: HTTP 200, image/svg+xml, 538 bytes, viewBox 0 0 200 200, no script, no event handlers, no external hrefs"
+  }
+}

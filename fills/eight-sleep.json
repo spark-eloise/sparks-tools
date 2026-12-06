@@ -1,0 +1,16 @@
+{
+  "id": "c-eight-sleep",
+  "fields": {
+    "desc": "Review your sleep data and manage your Eight Sleep Pod settings and alarms.",
+    "source": {
+      "label": "eightsleep.com",
+      "url": "https://www.eightsleep.com"
+    },
+    "logo_url": "https://www.eightsleep.com/apple-touch-icon.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/eight_sleep/CONNECTOR.md:3",
+    "source": "https://www.eightsleep.com (fetched live, HTTP 200)",
+    "logo_url": "https://www.eightsleep.com/apple-touch-icon.png (the site's own apple-touch-icon, linked from eightsleep.com; PNG 180x180, 7,438 bytes, verified live)"
+  }
+}

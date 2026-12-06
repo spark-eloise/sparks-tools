@@ -1,0 +1,16 @@
+{
+  "id": "c-elevenlabs",
+  "fields": {
+    "desc": "ElevenLabs lets you operate ElevenLabs agents and their knowledge base from Muse.",
+    "source": {
+      "label": "elevenlabs.io",
+      "url": "https://elevenlabs.io"
+    },
+    "logo_url": "https://elevenlabs.io/apple-icon.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/elevenlabs/CONNECTOR.md:3",
+    "source": "https://elevenlabs.io (fetched live)",
+    "logo_url": "the site's own apple-touch-icon, fetched live: HTTP 200, image/png, 599 bytes, 180x180"
+  }
+}

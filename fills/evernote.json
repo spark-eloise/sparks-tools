@@ -1,0 +1,16 @@
+{
+  "id": "c-evernote",
+  "fields": {
+    "desc": "Evernote holds the user's notes, notebooks, Spaces, tags, tasks and attachments.",
+    "source": {
+      "label": "evernote.com",
+      "url": "https://evernote.com"
+    },
+    "logo_url": "https://evernote.com/images/evernote-logo-icon.svg"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/evernote/CONNECTOR.md:3",
+    "source": "https://evernote.com (fetched live, HTTP 200)",
+    "logo_url": "https://evernote.com/images/evernote-logo-icon.svg (the site's own icon, linked from evernote.com; SVG viewBox 0 0 112 112, 1,247 bytes, no scripts, handlers or outside references, verified live; its apple-touch-icon PNG was 178,205 bytes, over the limit)"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-easyjet",
+  "fields": {
+    "desc": "easyJet searches easyJet flights and fares, UK holiday packages with flight and hotel, and live flight status. It is read only and needs no connection step.",
+    "source": {
+      "label": "easyjet.com",
+      "url": "https://www.easyjet.com"
+    },
+    "logo_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/ce/57/5ece574d-5e6d-88e0-2610-587bc4fbf0f5/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/easyjet/CONNECTOR.md:3",
+    "source": "https://www.easyjet.com (fetched live, HTTP 403 bot wall)",
+    "logo_url": "official App Store artwork for 'easyJet: Travel App' (seller easyJet Airline Company Limited, id 483568103, via the iTunes lookup API), fetched live: HTTP 200, image/png, 18672 bytes, 512x512"
+  }
+}

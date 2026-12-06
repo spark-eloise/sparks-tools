@@ -1,0 +1,16 @@
+{
+  "id": "c-expedia",
+  "fields": {
+    "desc": "Expedia searches and prices lodging, books rates that support native checkout, and looks up bookings on a connected account. Guest access works without an account.",
+    "source": {
+      "label": "expedia.com",
+      "url": "https://www.expedia.com"
+    },
+    "logo_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/92/af/4a92af11-ddff-10d4-3ea2-f25702aa255e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/expedia/CONNECTOR.md:3",
+    "source": "https://www.expedia.com (fetched live, HTTP 429 rate limit)",
+    "logo_url": "official App Store artwork for 'Expedia: Hotels, Flights, Cars' (seller Expedia, Inc., id 427916203, via the iTunes lookup API), fetched live: HTTP 200, image/png, 11814 bytes, 512x512"
+  }
+}
