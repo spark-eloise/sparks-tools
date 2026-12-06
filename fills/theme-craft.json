@@ -1,0 +1,21 @@
+{
+  "id": "s-custom-theme-craft",
+  "fields": {
+    "desc": "Plan, track, or revise the thematic layer of a story: theme, controlling idea, thematic argument, motifs, and symbolism, including a character's lie, truth, ghost-wound, and arc-type fields.",
+    "trigger": "When you ask about theme, a controlling idea, a thematic argument, motif, symbolism, or a theme audit",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "story reindex ., story wordcount . --write, story check .",
+        "does": "Run after adding or changing premise fields, character arc fields, or the theme audit",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/theme-craft/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/theme-craft/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/theme-craft/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/theme-craft/SKILL.md:90-98"
+  }
+}

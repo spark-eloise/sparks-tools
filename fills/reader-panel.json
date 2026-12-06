@@ -1,0 +1,21 @@
+{
+  "id": "s-custom-reader-panel",
+  "fields": {
+    "desc": "Runs structured simulated persona reads of a chapter range before human beta readers see it, written as feedback files for the existing triage flow.",
+    "trigger": "When you ask for a simulated beta read, reader panel, or persona read of a chapter range",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "story build . --format html --stamp panel-round-{N}",
+        "does": "Build the review copy the panel cites from that text, so its labels match the ones human readers will use",
+        "example": "story context chapter-{NN} --path . --budget 4000"
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/reader-panel/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/reader-panel/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/reader-panel/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/reader-panel/SKILL.md:110"
+  }
+}

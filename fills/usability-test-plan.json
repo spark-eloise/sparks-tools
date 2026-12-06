@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-usability-test-plan",
+  "fields": {
+    "desc": "Design a usability study: research questions, methodology, participant criteria, metrics, and facilitation guide.",
+    "trigger": "When you ask to plan a usability study as a whole",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/usability-test-plan/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/usability-test-plan/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/usability-test-plan/SKILL.md (no schedule stated in the file)"
+  }
+}

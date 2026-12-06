@@ -1,0 +1,31 @@
+{
+  "id": "s-custom-web-design-guidelines-2",
+  "fields": {
+    "desc": "Review UI code for Web Interface Guidelines compliance.",
+    "trigger": "When you ask to review my UI, check accessibility, audit design, or review UX",
+    "freq": "On demand",
+    "source": {
+      "label": "github.com/vercel-labs/web-interface-guidelines",
+      "url": "https://github.com/vercel-labs/web-interface-guidelines"
+    },
+    "commands": [
+      {
+        "cmd": "gh api repos/vercel-labs/web-interface-guidelines/commits/main --jq .sha",
+        "does": "Get the latest commit SHA, to update the guidelines snapshot",
+        "example": null
+      },
+      {
+        "cmd": "shasum -a 256 references/command.md",
+        "does": "Update the Source URL and SHA-256 above for the updated snapshot",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/web-design-guidelines/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/web-design-guidelines/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/web-design-guidelines/SKILL.md (no schedule stated in the file)",
+    "source": "~/workspace/custom-skills/web-design-guidelines/SKILL.md:27",
+    "commands": "~/workspace/custom-skills/web-design-guidelines/SKILL.md:38-40"
+  }
+}

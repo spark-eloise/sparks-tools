@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-report-pack",
+  "fields": {
+    "desc": "Delivers a custom recurring report pack on a set cadence: it runs the saved report definition from report-builder, wraps it in a business-pulse snapshot for context, and hands over one chat summary plus the workbook.",
+    "trigger": "When you ask for your report pack, your weekly or monthly numbers, or numbers on a schedule",
+    "freq": "On a set cadence (weekly or monthly)"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/report-pack/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/report-pack/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/report-pack/SKILL.md:3"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "s-custom-rag-implementation",
+  "fields": {
+    "desc": "RAG (Retrieval-Augmented Generation) implementation workflow covering embedding selection, vector database setup, chunking strategies, and retrieval optimization.",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/rag-implementation/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/rag-implementation/SKILL.md (no schedule stated in the file)"
+  }
+}

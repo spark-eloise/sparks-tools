@@ -1,0 +1,29 @@
+{
+  "id": "s-custom-shadcn-ui",
+  "fields": {
+    "desc": "Expert guidance for integrating and building applications with shadcn/ui components, including component discovery, installation, customization, and best practices.",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "npx shadcn@latest add [component-name]",
+        "does": "Direct installation: downloads the component source code, installs required dependencies, and places files in components/ui/",
+        "example": null
+      },
+      {
+        "cmd": "npx shadcn@latest create",
+        "does": "For new projects, use the create command to customize everything (style, fonts, component library)",
+        "example": null
+      },
+      {
+        "cmd": "npx shadcn@latest init",
+        "does": "For existing projects, initialize configuration: creates components.json with your configuration",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/shadcn-ui/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/shadcn-ui/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/shadcn-ui/SKILL.md:40"
+  }
+}

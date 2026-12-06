@@ -1,0 +1,18 @@
+{
+  "id": "s-custom-writing-guidelines",
+  "fields": {
+    "desc": "Review docs and prose for Writing Guidelines compliance.",
+    "trigger": "When you ask to review my docs, check writing style, audit prose, or review docs voice and tone",
+    "freq": "On demand",
+    "source": {
+      "label": "github.com/vercel-labs/writing-guidelines",
+      "url": "https://github.com/vercel-labs/writing-guidelines"
+    }
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/writing-guidelines/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/writing-guidelines/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/writing-guidelines/SKILL.md (no schedule stated in the file)",
+    "source": "~/workspace/custom-skills/writing-guidelines/SKILL.md:26"
+  }
+}

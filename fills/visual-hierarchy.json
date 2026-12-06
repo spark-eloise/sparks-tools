@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-visual-hierarchy",
+  "fields": {
+    "desc": "Establish hierarchy through size, weight, colour, spacing, and position so the eye lands in the intended order.",
+    "trigger": "When you ask to compose new work with a clear visual hierarchy",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/visual-hierarchy/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/visual-hierarchy/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/visual-hierarchy/SKILL.md (no schedule stated in the file)"
+  }
+}

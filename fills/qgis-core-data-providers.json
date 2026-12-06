@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-qgis-core-data-providers",
+  "fields": {
+    "desc": "Use when loading data into QGIS, constructing layer URIs, or choosing between data formats. Prevents URI format errors that cause silent layer loading failures, covering 12+ data providers, URI patterns, vector, raster and mesh formats, and GeoPackage best practices.",
+    "trigger": "When you ask to load data into QGIS, construct layer URIs, or choose between data formats",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/qgis-core-data-providers/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/qgis-core-data-providers/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/qgis-core-data-providers/SKILL.md (no schedule stated in the file)"
+  }
+}

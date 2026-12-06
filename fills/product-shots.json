@@ -1,0 +1,13 @@
+{
+  "id": "s-built-in-product-shots",
+  "fields": {
+    "desc": "Polish a photo of something you sell for your shop or for selling, or to caption or share it on Instagram, a Facebook Page, Marketplace or your website. Not for selfies or photos of people, pets or other animals, unless a person is wearing or holding an item to sell.",
+    "trigger": "When you share a product photo and ask to make it look better for selling or sharing",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/smb-product-shots/skill.yaml:3",
+    "trigger": "/opt/muse/skills/smb-product-shots/skill.yaml:3",
+    "freq": "/opt/muse/skills/smb-product-shots/SKILL.md (no schedule stated in the file)"
+  }
+}

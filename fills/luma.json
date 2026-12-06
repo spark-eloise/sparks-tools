@@ -1,0 +1,9 @@
+{
+  "id": "c-luma",
+  "fields": {
+    "desc": "Use Luma tools with your connected account."
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/luma/CONNECTOR.md:3"
+  }
+}

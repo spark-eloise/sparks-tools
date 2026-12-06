@@ -1,0 +1,16 @@
+{
+  "id": "c-wix",
+  "fields": {
+    "desc": "Manage and publish the user's Wix websites, and work with their store products, orders, bookings and contacts through site APIs.",
+    "source": {
+      "label": "wix.com",
+      "url": "https://www.wix.com"
+    },
+    "logo_url": "https://www.wix.com/favicon.ico"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/wix/CONNECTOR.md:3",
+    "source": "https://www.wix.com (fetched live, HTTP 200)",
+    "logo_url": "https://www.wix.com/favicon.ico (the site's own favicon; 3,477 bytes, square 192x192 image, verified live)"
+  }
+}

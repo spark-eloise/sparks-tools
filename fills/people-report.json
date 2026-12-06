@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-people-report",
+  "fields": {
+    "desc": "Generate headcount, attrition, diversity, or org health reports.",
+    "trigger": "When you ask for a headcount snapshot, turnover trends, diversity metrics, or org health analysis",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/people-report/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/people-report/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/people-report/SKILL.md (no schedule stated in the file)"
+  }
+}

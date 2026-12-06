@@ -1,0 +1,14 @@
+{
+  "id": "c-kavak",
+  "fields": {
+    "desc": "Kavak is a used-car marketplace. Search its vehicle inventory, compare vehicle details and prices, read policies about buying, selling, warranties and financing, and find showrooms, inspection locations and service hubs.",
+    "source": {
+      "label": "kavak.com",
+      "url": "https://www.kavak.com"
+    }
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/kavak/CONNECTOR.md:3",
+    "source": "https://www.kavak.com (fetched live)"
+  }
+}

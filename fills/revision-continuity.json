@@ -1,0 +1,26 @@
+{
+  "id": "s-custom-revision-continuity",
+  "fields": {
+    "desc": "Runs revision and continuity work on existing story material: continuity checks, inconsistency and timeline audits, character state audits, developmental edits, structural revision, reverse outlines, and revision passes.",
+    "trigger": "When you ask to revise a chapter, run a continuity check, or find inconsistencies",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "story passes . --init",
+        "does": "Writes the default ladder, keeping existing entries",
+        "example": "story passes . --start pacing"
+      },
+      {
+        "cmd": "story passes .",
+        "does": "Checklist with the checks each pass runs",
+        "example": "story passes . --done pacing"
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/revision-continuity/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/revision-continuity/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/revision-continuity/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/revision-continuity/SKILL.md:23"
+  }
+}

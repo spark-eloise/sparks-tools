@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-multi-agent-brainstorming",
+  "fields": {
+    "desc": "Orchestrates a structured, sequential multi-agent design review where each agent has a strict, non-overlapping role. It prevents blind spots, false confidence, and premature convergence.",
+    "trigger": "When a design or idea requires higher confidence, risk reduction, or formal review",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/multi-agent-brainstorming/SKILL.md:4",
+    "trigger": "~/workspace/custom-skills-archive/multi-agent-brainstorming/SKILL.md:4",
+    "freq": "~/workspace/custom-skills-archive/multi-agent-brainstorming/SKILL.md (no schedule stated in the file)"
+  }
+}

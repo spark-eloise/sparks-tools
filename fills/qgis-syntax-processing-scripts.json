@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-qgis-syntax-processing-scripts",
+  "fields": {
+    "desc": "Use when running QGIS processing algorithms, creating custom algorithms, or chaining geoprocessing operations. Prevents hardcoded algorithm IDs, missing feedback handling, and incorrect parameter types, covering processing.run(), custom QgsProcessingAlgorithm, the @alg decorator, and batch processing.",
+    "trigger": "When you ask to run or create QGIS processing algorithms or chain geoprocessing operations",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/qgis-syntax-processing-scripts/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/qgis-syntax-processing-scripts/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/qgis-syntax-processing-scripts/SKILL.md (no schedule stated in the file)"
+  }
+}

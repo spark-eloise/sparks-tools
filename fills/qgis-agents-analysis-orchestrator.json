@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-qgis-agents-analysis-orchestrator",
+  "fields": {
+    "desc": "Helps plan spatial analysis workflows, choose between analysis approaches, and chain multiple operations. Covers vector vs raster decision trees, processing algorithm selection, workflow chaining, CRS/format guidance, and MCP server integration.",
+    "trigger": "When you ask to plan a spatial analysis workflow, choose an analysis approach, or chain operations",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/qgis-agents-analysis-orchestrator/SKILL.md:4",
+    "trigger": "~/workspace/custom-skills-archive/qgis-agents-analysis-orchestrator/SKILL.md:4",
+    "freq": "~/workspace/custom-skills-archive/qgis-agents-analysis-orchestrator/SKILL.md (no schedule stated in the file)"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "s-mapped-music-discovery",
+  "fields": {
+    "desc": "Find the exact recording, recommend music, build or update a playlist and start playback on the device the user wants.",
+    "trigger": "When you ask to find a recording, get music recommendations, or build or update a playlist",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/music-discovery/skill.yaml:3",
+    "trigger": "/opt/muse/skills/music-discovery/skill.yaml:3",
+    "freq": "/opt/muse/skills/music-discovery/SKILL.md (no schedule stated in the file)"
+  }
+}

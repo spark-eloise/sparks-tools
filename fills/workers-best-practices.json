@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-workers-best-practices",
+  "fields": {
+    "desc": "Cloudflare Workers best practices for production applications.",
+    "trigger": "When you ask to write, review, or configure Workers",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/workers-best-practices/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/workers-best-practices/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/workers-best-practices/SKILL.md (no schedule stated in the file)"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "s-custom-roast",
+  "fields": {
+    "desc": "Pressure-tests an idea with a 5-angle panel (Critic, Champion, Analyst, Investigator, Customer) that attacks it from every angle, then a Judge returns one GO, RESHAPE, or KILL verdict with the cheapest test to de-risk it.",
+    "trigger": "When you ask to roast, pressure-test, or validate an idea before building it",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "python scripts/brief_builder.py",
+        "does": "Assembles the brief: it normalizes the four load-bearing inputs into one paragraph and tells you if anything critical is still missing",
+        "example": "python scripts/brief_builder.py --idea \"AI that drafts grant applications for small nonprofits from a 10-min intake call\" --who \"1-3 person nonprofits with no grant writer\" --money \"$99/mo SaaS\" --edge \"I ran a nonprofit for 8 years\" --constraints \"bootstrapped, first dollar in 30 days\""
+      },
+      {
+        "cmd": "python scripts/verdict_synthesizer.py",
+        "does": "Runs the five panel scores through the synthesizer so the call is reproducible weighting, not vibes",
+        "example": "python scripts/verdict_synthesizer.py --critic 4 --champion 8 --analyst 7 --investigator 5 --customer 6"
+      },
+      {
+        "cmd": "python scripts/cheapest_test_designer.py --risk price --price 99",
+        "does": "Designs the cheapest test from the riskiest assumption the panel surfaced",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/roast/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/roast/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/roast/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/roast/SKILL.md:46"
+  }
+}

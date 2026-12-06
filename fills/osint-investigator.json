@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-osint-investigator",
+  "fields": {
+    "desc": "Conduct ethical open-source intelligence investigations using public data, for due diligence, incident enrichment, and brand protection.",
+    "trigger": "When you ask for due diligence, incident enrichment, or brand protection research",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/osint-investigator/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/osint-investigator/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/osint-investigator/SKILL.md (no schedule stated in the file)"
+  }
+}

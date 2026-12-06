@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-second-brain",
+  "fields": {
+    "desc": "Builds a second brain: a trusted external system for capturing, organizing, and retrieving everything you learn and need, so knowledge stops being scattered and ideas compound over time.",
+    "trigger": "When you ask to build a second brain or organize scattered knowledge",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/second-brain/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/second-brain/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/second-brain/SKILL.md (no schedule stated in the file)"
+  }
+}

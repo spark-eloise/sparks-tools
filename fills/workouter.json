@@ -1,0 +1,16 @@
+{
+  "id": "c-workouter",
+  "fields": {
+    "desc": "Build and manage structured workouts and deliver them to an Apple Watch: list saved workouts, create single-goal or interval workouts with warm-up and cooldown steps across many activities, and check the weekly creation quota. Requires a Workouter Pro account.",
+    "source": {
+      "label": "workouter.co",
+      "url": "https://workouter.co"
+    },
+    "logo_url": "https://workouter.co/icon-light.svg"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/workouter/CONNECTOR.md:3",
+    "source": "https://workouter.co (fetched live)",
+    "logo_url": "https://workouter.co/icon-light.svg (the site's own logo file)"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "s-built-in-spoken-audio",
+  "fields": {
+    "desc": "Send the user a voice note or voice message, narrate text for an artifact or scheduled task, or read supplied text aloud as an audio file.",
+    "trigger": "When you ask for a voice note, narration, or supplied text read aloud as an audio file",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "/opt/hatch/bin/tts",
+        "does": "Synthesize speech with /opt/hatch/bin/tts through muse.exec, in one call for a message or script",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/spoken-audio/skill.yaml:3",
+    "trigger": "/opt/muse/skills/spoken-audio/skill.yaml:3",
+    "freq": "/opt/muse/skills/spoken-audio/SKILL.md (no schedule stated in the file)",
+    "commands": "/opt/muse/skills/spoken-audio/SKILL.md:31-33"
+  }
+}

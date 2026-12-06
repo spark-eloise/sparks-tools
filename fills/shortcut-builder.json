@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-shortcut-builder",
+  "fields": {
+    "desc": "Builds iOS and macOS Shortcuts from a plain-language request by generating a Python script with the unqforge library, then delivers the .plist and install steps.",
+    "trigger": "When you ask to build an iOS or macOS Shortcut from a plain-language request",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/shortcut-builder/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/shortcut-builder/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/shortcut-builder/SKILL.md (no schedule stated in the file)"
+  }
+}

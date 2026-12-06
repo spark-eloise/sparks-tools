@@ -1,0 +1,14 @@
+{
+  "id": "c-siftivo",
+  "fields": {
+    "desc": "Search books, authors and series, get recommendations, and manage reading libraries and taste profiles.",
+    "source": {
+      "label": "siftivo.com",
+      "url": "https://siftivo.com"
+    }
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/siftivo/CONNECTOR.md:3",
+    "source": "https://siftivo.com (fetched live)"
+  }
+}

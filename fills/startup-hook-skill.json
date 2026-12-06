@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-startup-hook-skill",
+  "fields": {
+    "desc": "Create and develop startup hooks for Claude Code cloud sessions, so a project can run its tests and linters during cloud sessions.",
+    "trigger": "Use when setting up a repository for cloud sessions or creating a SessionStart hook for tests and linters",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/session-start-hook/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/session-start-hook/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/session-start-hook/SKILL.md (no schedule stated in the file)"
+  }
+}

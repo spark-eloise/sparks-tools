@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-naming-convention",
+  "fields": {
+    "desc": "Establish naming rules for components, tokens, and layers, with patterns and worked examples.",
+    "trigger": "When you ask to set naming rules or fix inconsistent names",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/naming-convention/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/naming-convention/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/naming-convention/SKILL.md (no schedule stated in the file)"
+  }
+}

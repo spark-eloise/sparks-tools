@@ -1,0 +1,14 @@
+{
+  "id": "c-playdrop",
+  "fields": {
+    "desc": "Publish and update browser games, get shareable play links, and manage your game library, account plan and storage usage. It also provides SDK documentation for leaderboards, saves and multiplayer, and private draft versions for testing before going public.",
+    "source": {
+      "label": "playdrop.gg",
+      "url": "https://playdrop.gg"
+    }
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/playdrop/CONNECTOR.md:3",
+    "source": "https://playdrop.gg (fetched live)"
+  }
+}

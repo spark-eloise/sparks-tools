@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-layout-grid",
+  "fields": {
+    "desc": "Define a responsive grid: columns, gutters, margins, and breakpoint behaviour.",
+    "trigger": "When you ask to establish page structure",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/layout-grid/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/layout-grid/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/layout-grid/SKILL.md (no schedule stated in the file)"
+  }
+}

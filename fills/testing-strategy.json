@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-testing-strategy",
+  "fields": {
+    "desc": "Design test strategies and test plans.",
+    "trigger": "Trigger with \"how should we test\", \"test strategy for\", \"write tests for\", \"test plan\", or \"what tests do we need\"",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/plugin-engineering-testing-strategy/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/plugin-engineering-testing-strategy/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/plugin-engineering-testing-strategy/SKILL.md (no schedule stated in the file)"
+  }
+}

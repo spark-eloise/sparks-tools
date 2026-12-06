@@ -1,0 +1,21 @@
+{
+  "id": "s-custom-skill-creator",
+  "fields": {
+    "desc": "Creates new skills, modifies and improves existing skills, and measures skill performance, including running evals, benchmarking with variance analysis, and optimizing a skill's description for triggering accuracy.",
+    "trigger": "When you ask to create a skill from scratch, edit or optimize a skill, or run skill evals",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "python -m scripts.aggregate_benchmark <workspace>/iteration-N --skill-name <name>",
+        "does": "Aggregate into benchmark: produces benchmark.json and benchmark.md with pass rate, time, and tokens for each configuration",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/skill-creator/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/skill-creator/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/skill-creator/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/skill-creator/SKILL.md:229"
+  }
+}

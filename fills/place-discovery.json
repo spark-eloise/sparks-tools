@@ -1,0 +1,13 @@
+{
+  "id": "s-built-in-place-discovery",
+  "fields": {
+    "desc": "Find and compare places to go, such as restaurants, cafes, shops, parks and attractions, with verified locations, hours and a map.",
+    "trigger": "When you ask to find or compare places to go, such as restaurants, cafes, shops or parks",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/place-discovery/skill.yaml:3",
+    "trigger": "/opt/muse/skills/place-discovery/skill.yaml:3",
+    "freq": "/opt/muse/skills/place-discovery/SKILL.md (no schedule stated in the file)"
+  }
+}

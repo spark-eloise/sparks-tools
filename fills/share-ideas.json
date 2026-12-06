@@ -1,0 +1,13 @@
+{
+  "id": "s-built-in-share-ideas",
+  "fields": {
+    "desc": "Publish a reusable native Muse Idea when the user explicitly asks to share or publish an Idea or asks for a muse.ai/ideas link. It is never offered unprompted.",
+    "trigger": "When you explicitly ask to share or publish an Idea, or ask for a muse.ai/ideas link",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/share-ideas/skill.yaml:3",
+    "trigger": "/opt/muse/skills/share-ideas/skill.yaml:3",
+    "freq": "/opt/muse/skills/share-ideas/SKILL.md (no schedule stated in the file)"
+  }
+}

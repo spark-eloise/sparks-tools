@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-tailscale",
+  "fields": {
+    "desc": "Sets up Muse's built-in Tailscale connector, joins a tailnet or Headscale network, checks status, and reaches private machines through the TCP tunnel proxy. It also covers Tailscale, VPN, MagicDNS, network egress, exit-node, and browser routing questions.",
+    "trigger": "When you ask about Tailscale, VPN, MagicDNS, exit nodes, or reaching private machines",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/tailscale/SKILL.md:4",
+    "trigger": "~/workspace/custom-skills/tailscale/SKILL.md:4",
+    "freq": "~/workspace/custom-skills/tailscale/SKILL.md (no schedule stated in the file)"
+  }
+}

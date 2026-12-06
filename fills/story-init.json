@@ -1,0 +1,21 @@
+{
+  "id": "s-custom-story-init",
+  "fields": {
+    "desc": "Starts a new fiction writing project from scratch: it is used to start a new story, initialize a story project, create a story, or set up a new book.",
+    "trigger": "When you ask to start a new story, create a story, or set up a new book",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "story init '{Title}' --synopsis '{synopsis}'",
+        "does": "If the Story CLI is available, prefer using it to create the starter project, then inspect and refine the generated files",
+        "example": "story init '{Title}' --form '{form}' --genre '{genre}' --sub-genre '{sub-genre}' --setting-era '{era}' --pov '{pov-style}' --tense '{tense}' --synopsis '{synopsis}' --theme '{theme-1}' --theme '{theme-2}'"
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/story-init/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/story-init/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/story-init/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/story-init/SKILL.md:37"
+  }
+}

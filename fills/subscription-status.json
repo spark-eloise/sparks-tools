@@ -1,0 +1,13 @@
+{
+  "id": "s-built-in-subscription-status",
+  "fields": {
+    "desc": "Answer questions about the user's Muse subscription, plan, usage, tokens, reset timing, or available plans and prices, or verify information that references the Muse subscription.",
+    "trigger": "When you ask about your Muse subscription, plan, usage, tokens, reset timing or prices",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/subscription-status/skill.yaml:3",
+    "trigger": "/opt/muse/skills/subscription-status/skill.yaml:3",
+    "freq": "/opt/muse/skills/subscription-status/SKILL.md (no schedule stated in the file)"
+  }
+}

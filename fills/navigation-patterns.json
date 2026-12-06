@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-navigation-patterns",
+  "fields": {
+    "desc": "Select and design a navigation pattern, such as tabs, drawer, hierarchy, or hub, matched to product structure and user tasks.",
+    "trigger": "When you ask to choose how users move between sections",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/navigation-patterns/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/navigation-patterns/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/navigation-patterns/SKILL.md (no schedule stated in the file)"
+  }
+}

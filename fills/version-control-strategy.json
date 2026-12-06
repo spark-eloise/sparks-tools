@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-version-control-strategy",
+  "fields": {
+    "desc": "Define version control for design files, components, and libraries: branching, naming, and release.",
+    "trigger": "When your design file history is chaotic and you ask for a version control strategy",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/version-control-strategy/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/version-control-strategy/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/version-control-strategy/SKILL.md (no schedule stated in the file)"
+  }
+}

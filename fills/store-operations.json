@@ -1,0 +1,13 @@
+{
+  "id": "s-built-in-store-operations",
+  "fields": {
+    "desc": "Run an online store's catalog, inventory, orders, refunds and fulfillment, changing only what the merchant asked and verifying each change.",
+    "trigger": "When you ask to run an online store's catalog, inventory, orders, refunds or fulfillment",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/store-operations/skill.yaml:3",
+    "trigger": "/opt/muse/skills/store-operations/skill.yaml:3",
+    "freq": "/opt/muse/skills/store-operations/SKILL.md (no schedule stated in the file)"
+  }
+}

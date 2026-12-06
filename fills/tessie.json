@@ -1,0 +1,16 @@
+{
+  "id": "c-tessie",
+  "fields": {
+    "desc": "Tessie is a service for Tesla vehicles: list the user's vehicles, read their state and send supported commands.",
+    "source": {
+      "label": "tessie.com",
+      "url": "https://www.tessie.com"
+    },
+    "logo_url": "https://cdn.prod.website-files.com/636438cc25b4915a5b7bc573/6552b78d94db7398c3281d27_square_crop_centered.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/tessie/CONNECTOR.md:3",
+    "source": "https://www.tessie.com (fetched live, HTTP 200)",
+    "logo_url": "https://cdn.prod.website-files.com/636438cc25b4915a5b7bc573/6552b78d94db7398c3281d27_square_crop_centered.png (the site's own apple-touch-icon, linked from tessie.com; PNG 256x256, 8,922 bytes, verified live)"
+  }
+}

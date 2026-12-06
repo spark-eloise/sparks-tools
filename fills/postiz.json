@@ -1,0 +1,14 @@
+{
+  "id": "c-postiz",
+  "fields": {
+    "desc": "Draft, schedule and publish social posts, upload or generate media, and turn long videos into short captioned clips.",
+    "source": {
+      "label": "postiz.com",
+      "url": "https://postiz.com"
+    }
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/postiz/CONNECTOR.md:3",
+    "source": "https://postiz.com (fetched live)"
+  }
+}

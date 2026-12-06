@@ -1,0 +1,24 @@
+{
+  "id": "s-custom-product-manager-toolkit",
+  "fields": {
+    "desc": "Essential tools and frameworks for modern product management, from discovery to delivery.",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "python scripts/rice_prioritizer.py features.csv",
+        "does": "RICE prioritization with portfolio analysis; --capacity sets team capacity and --output json changes the format",
+        "example": "python scripts/rice_prioritizer.py sample_features.csv --capacity 15"
+      },
+      {
+        "cmd": "python scripts/customer_interview_analyzer.py interview_transcript.txt",
+        "does": "Analyze a customer interview transcript for pain points, feature requests, and themes",
+        "example": "python scripts/customer_interview_analyzer.py interview.txt json"
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/product-manager-toolkit/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/product-manager-toolkit/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/product-manager-toolkit/SKILL.md:19-25 and :124-154"
+  }
+}

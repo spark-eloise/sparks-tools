@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-qgis-syntax-plugins",
+  "fields": {
+    "desc": "Use when creating QGIS plugins, adding menu items, or integrating custom UI into QGIS. Prevents plugin lifecycle violations and resource cleanup failures, covering plugin structure, metadata.txt, classFactory, initGui and unload, Qt Designer, and Plugin Repository publishing.",
+    "trigger": "When you ask to create a QGIS plugin, add menu items, or integrate custom UI into QGIS",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/qgis-syntax-plugins/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/qgis-syntax-plugins/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/qgis-syntax-plugins/SKILL.md (no schedule stated in the file)"
+  }
+}

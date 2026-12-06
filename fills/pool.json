@@ -1,0 +1,14 @@
+{
+  "id": "c-pool",
+  "fields": {
+    "desc": "Read balances, and manage Pools and debit cards.",
+    "source": {
+      "label": "poolmoney.com",
+      "url": "https://poolmoney.com"
+    }
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/pool/CONNECTOR.md:3",
+    "source": "https://poolmoney.com (fetched live)"
+  }
+}

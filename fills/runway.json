@@ -1,0 +1,16 @@
+{
+  "id": "c-runway",
+  "fields": {
+    "desc": "Runway generates and edits video, images and audio, and runs saved workflows.",
+    "source": {
+      "label": "runwayml.com",
+      "url": "https://runwayml.com"
+    },
+    "logo_url": "https://runwayml.com/icon.png?icon.35ps9bmugbe1e.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/runway_mcp/CONNECTOR.md:3",
+    "source": "https://runwayml.com (fetched live, HTTP 200, redirects to runway.com)",
+    "logo_url": "https://runwayml.com/icon.png?icon.35ps9bmugbe1e.png (the site's own icon, linked from runwayml.com; PNG 320x320, 4,846 bytes, verified live)"
+  }
+}

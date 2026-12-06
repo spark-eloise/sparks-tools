@@ -1,0 +1,21 @@
+{
+  "id": "s-built-in-transcribe-recordings",
+  "fields": {
+    "desc": "Transcribe audio or video in bounded chunks and resume interrupted work without starting over.",
+    "trigger": "When you ask to transcribe audio or video",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "python3 /opt/muse/assets/audio/transcribe_chunks.py --input <file> --model <dir> --output-dir <dir>",
+        "does": "Transcribe locally with the bundled helper: it loads one local model with one CPU worker and transcribes 60-second chunks, reusing completed chunks when the same command and output directory are rerun after an interruption",
+        "example": "python3 /opt/muse/assets/audio/transcribe_chunks.py --input ~/workspace/recording.mp3 --model ~/workspace/models/whisper-small --output-dir ~/workspace/transcripts/recording --language en"
+      }
+    ]
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/transcribe-recordings/skill.yaml:3",
+    "trigger": "/opt/muse/skills/transcribe-recordings/skill.yaml:3",
+    "freq": "/opt/muse/skills/transcribe-recordings/SKILL.md (no schedule stated in the file)",
+    "commands": "/opt/muse/skills/transcribe-recordings/SKILL.md:11-23 and 27"
+  }
+}

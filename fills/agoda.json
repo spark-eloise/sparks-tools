@@ -1,0 +1,16 @@
+{
+  "id": "c-agoda",
+  "fields": {
+    "desc": "Search places to stay, flights, tours, attraction tickets and experiences on Agoda. Booking continues on Agoda's website through a returned link.",
+    "source": {
+      "label": "agoda.com",
+      "url": "https://www.agoda.com"
+    },
+    "logo_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c7/17/38/c7173854-7deb-d41f-d556-151ed3c6181d/AppIcon-0-0-1x_U007epad-0-1-0-0-0-GLES2_U002c0-85-220.png/512x512bb.jpg"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/agoda/CONNECTOR.md:3",
+    "source": "https://www.agoda.com (fetched live, HTTP 200)",
+    "logo_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c7/17/38/c7173854-7deb-d41f-d556-151ed3c6181d/AppIcon-0-0-1x_U007epad-0-1-0-0-0-GLES2_U002c0-85-220.png/512x512bb.jpg (official App Store artwork for Agoda: Cheap Flights & Hotels by Agoda Company Pte. Ltd., from the itunes.apple.com lookup; JPEG 512x512, 20,014 bytes, verified live)"
+  }
+}

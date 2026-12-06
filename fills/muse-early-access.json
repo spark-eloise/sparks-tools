@@ -1,0 +1,31 @@
+{
+  "id": "s-built-in-muse-early-access",
+  "fields": {
+    "desc": "Use for questions about Muse's general early access program, requests to join it, checking or withdrawing a join request, and admission updates.",
+    "trigger": "When you ask about Muse's early access program, or ask to join, check or withdraw a join request",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "/opt/hatch/bin/feature-request show --kind missing-capability --subject early-access-group",
+        "does": "Check an existing early access join request and explain any existing status following the help",
+        "example": null
+      },
+      {
+        "cmd": "/opt/hatch/bin/feature-request file --kind missing-capability --subject early-access-group",
+        "does": "File a new or unconfirmed join request directly, without drafting or asking again",
+        "example": null
+      },
+      {
+        "cmd": "/opt/hatch/bin/feature-request delete --help",
+        "does": "Read before withdrawing a request, and follow its approval steps",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/muse-early-access/skill.yaml:3",
+    "trigger": "/opt/muse/skills/muse-early-access/skill.yaml:3",
+    "freq": "/opt/muse/skills/muse-early-access/SKILL.md (no schedule stated in the file)",
+    "commands": "/opt/muse/skills/muse-early-access/SKILL.md:13-20, 38-44"
+  }
+}

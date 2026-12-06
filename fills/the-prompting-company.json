@@ -1,0 +1,14 @@
+{
+  "id": "c-the-prompting-company",
+  "fields": {
+    "desc": "See how AI answer engines talk about your product: show share of voice against competitors, cited sources, sentiment and traffic, and manage tracked prompts, topics, views and tracked URLs. It can also write, approve and publish content pages on your live site.",
+    "source": {
+      "label": "promptingcompany.com",
+      "url": "https://promptingcompany.com"
+    }
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/the_prompting_company/CONNECTOR.md:3",
+    "source": "https://promptingcompany.com (fetched live)"
+  }
+}

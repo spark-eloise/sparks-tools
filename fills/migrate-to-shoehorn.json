@@ -1,0 +1,21 @@
+{
+  "id": "s-archived-migrate-to-shoehorn",
+  "fields": {
+    "desc": "Migrate test files from `as` type assertions to @total-typescript/shoehorn.",
+    "trigger": "When you mention shoehorn, want to replace `as` in tests, or need partial test data",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "npm i @total-typescript/shoehorn",
+        "does": "Install shoehorn",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/migrate-to-shoehorn/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/migrate-to-shoehorn/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/migrate-to-shoehorn/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills-archive/migrate-to-shoehorn/SKILL.md:23"
+  }
+}

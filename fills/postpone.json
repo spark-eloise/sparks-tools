@@ -1,0 +1,14 @@
+{
+  "id": "c-postpone",
+  "fields": {
+    "desc": "Schedule and edit social posts, find recommended posting times, search media, and compare post and account performance.",
+    "source": {
+      "label": "postpone.app",
+      "url": "https://www.postpone.app"
+    }
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/postpone/CONNECTOR.md:3",
+    "source": "https://www.postpone.app (fetched live)"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-nettoyage-memoire",
+  "fields": {
+    "desc": "Memory cleanup protocol: inventory, classification, deduplication, resolving contradictions, marking what is outdated, and a short final report. It applies only on the exact trigger phrase in the file.",
+    "trigger": "When you ask with the exact phrase « Nettoie ta mémoire »",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/nettoyage-memoire/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/nettoyage-memoire/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/nettoyage-memoire/SKILL.md (no schedule stated in the file)"
+  }
+}

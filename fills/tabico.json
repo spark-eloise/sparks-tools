@@ -1,0 +1,16 @@
+{
+  "id": "c-tabico",
+  "fields": {
+    "desc": "Build and manage trip itineraries directly in conversation: create plans with dates and destinations, add sights, restaurants, hotels and transport legs day by day, track shared expenses with automatic settle-up, and manage packing lists and to-dos. A Tabico account is required.",
+    "source": {
+      "label": "tabico.me",
+      "url": "https://tabico.me"
+    },
+    "logo_url": "https://tabico.me/favicon.svg"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/tabico/CONNECTOR.md:3",
+    "source": "https://tabico.me (fetched live)",
+    "logo_url": "https://tabico.me/favicon.svg (the site's own logo file)"
+  }
+}

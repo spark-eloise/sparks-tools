@@ -1,0 +1,21 @@
+{
+  "id": "s-archived-nextjs-on-cloudflare",
+  "fields": {
+    "desc": "Build, migrate, and deploy Next.js apps on Cloudflare Workers with vinext.",
+    "trigger": "When you ask to start a Next.js project on Cloudflare, move an app to Workers, or set up vinext",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "npx skills add cloudflare/vinext",
+        "does": "Install vinext's upstream skills if missing",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/nextjs-on-cloudflare/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/nextjs-on-cloudflare/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/nextjs-on-cloudflare/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills-archive/nextjs-on-cloudflare/SKILL.md:24"
+  }
+}

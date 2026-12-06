@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-wait-what",
+  "fields": {
+    "desc": "Stop. That last message did not land: re-pitch it.",
+    "trigger": "When you say the last message did not land and ask for it to be re-pitched",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/wait-what/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/wait-what/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/wait-what/SKILL.md (no schedule stated in the file)"
+  }
+}

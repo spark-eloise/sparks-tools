@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-prototype-strategy",
+  "fields": {
+    "desc": "Choose prototype fidelity and method to match the design question and the decision at stake.",
+    "trigger": "When you ask before building a prototype",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/prototype-strategy/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/prototype-strategy/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/prototype-strategy/SKILL.md (no schedule stated in the file)"
+  }
+}

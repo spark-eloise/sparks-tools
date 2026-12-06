@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-presentation-deck",
+  "fields": {
+    "desc": "Structure a design presentation for a specific audience and decision.",
+    "trigger": "When you ask to present a design internally",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/presentation-deck/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/presentation-deck/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/presentation-deck/SKILL.md (no schedule stated in the file)"
+  }
+}

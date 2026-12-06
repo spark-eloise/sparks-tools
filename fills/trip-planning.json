@@ -1,0 +1,13 @@
+{
+  "id": "s-built-in-trip-planning",
+  "fields": {
+    "desc": "Plan a feasible trip in one living itinerary, coordinating flights, stays, transport, dining and activities while keeping ideas, choices and bookings distinct. Also covers a narrow airport, entry, transit, transfer or fast-track question about an active trip.",
+    "trigger": "When you ask to plan a trip, or ask about an active trip's airport, entry or transit",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/trip-planning/skill.yaml:3",
+    "trigger": "/opt/muse/skills/trip-planning/skill.yaml:3",
+    "freq": "/opt/muse/skills/trip-planning/SKILL.md (no schedule stated in the file)"
+  }
+}

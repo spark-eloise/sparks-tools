@@ -1,0 +1,31 @@
+{
+  "id": "s-built-in-remember-products",
+  "fields": {
+    "desc": "Remember or save products you were shown to named lists, and show them again as product cards without a new search, refreshing catalog products' image, name and price first.",
+    "trigger": "When you ask to remember, save, see, remove or delete products on your saved lists",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "product-lists save --list \"<list>\" --results <file> <ID>...",
+        "does": "Save the products the user chose to a named list; run one save per results file",
+        "example": null
+      },
+      {
+        "cmd": "product-lists show --list \"<list>\"",
+        "does": "Show a saved list; its output refreshes catalog products and writes the results files the shopping resolver reads",
+        "example": null
+      },
+      {
+        "cmd": "product-lists",
+        "does": "Run with no arguments to see its remove, move and delete commands",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/remember-products/skill.yaml:3",
+    "trigger": "/opt/muse/skills/remember-products/skill.yaml:3",
+    "freq": "/opt/muse/skills/remember-products/SKILL.md (no schedule stated in the file)",
+    "commands": "/opt/muse/skills/remember-products/SKILL.md:3, 13, 29 and 33"
+  }
+}

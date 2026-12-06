@@ -1,0 +1,16 @@
+{
+  "id": "c-solmarrow",
+  "fields": {
+    "desc": "Plan and schedule posts on the social accounts connected in SolMarrow: save drafts, schedule posts to one or more accounts, upload images and videos, and read likes, comments, shares and views. A SolMarrow account is needed.",
+    "source": {
+      "label": "solmarrow.com",
+      "url": "https://solmarrow.com"
+    },
+    "logo_url": "https://solmarrow.com/icon.svg?icon.2gbd1id5w7wjh.svg?dpl=0da5c54f4f5d"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/solmarrow/CONNECTOR.md:3",
+    "source": "https://solmarrow.com (fetched live)",
+    "logo_url": "https://solmarrow.com/icon.svg?icon.2gbd1id5w7wjh.svg?dpl=0da5c54f4f5d (the site's own logo file)"
+  }
+}

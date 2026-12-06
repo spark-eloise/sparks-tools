@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-vercel-composition-patterns",
+  "fields": {
+    "desc": "React composition patterns that scale, including React 19 API changes: refactoring components with boolean prop proliferation, building flexible component libraries, or designing reusable APIs.",
+    "trigger": "When you ask to refactor components with many boolean props, build a component library, or design a reusable API",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/composition-patterns/SKILL.md:3-8",
+    "trigger": "~/workspace/custom-skills/composition-patterns/SKILL.md:3-8",
+    "freq": "~/workspace/custom-skills/composition-patterns/SKILL.md (no schedule stated in the file)"
+  }
+}

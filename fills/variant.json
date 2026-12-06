@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-variant",
+  "fields": {
+    "desc": "Builds multiple variants of a component you're working on and helps you iterate and pick one.",
+    "trigger": "When you ask for multiple variants of a component to iterate on and pick from",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/variant/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/variant/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/variant/SKILL.md (no schedule stated in the file)"
+  }
+}

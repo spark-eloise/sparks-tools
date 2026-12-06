@@ -1,0 +1,26 @@
+{
+  "id": "s-custom-submission",
+  "fields": {
+    "desc": "Prepares and tracks a finished manuscript's submission to agents, publishers, magazines, anthologies, or retailers: query letters, pitches, blurbs, back cover copy, comp titles, synopses, submission trackers, and short-fiction market submissions.",
+    "trigger": "When you ask to write a query letter, pitch, blurb, or synopsis, or submit to agents or magazines",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "story synopsis . --pages 1 --out submission/synopsis-1-page.md",
+        "does": "Generate the mechanical draft of the synopsis",
+        "example": "story synopsis . --pages 3 --out submission/synopsis-3-page.md"
+      },
+      {
+        "cmd": "story build . --format docx --shunn",
+        "does": "For agents and short-fiction markets, build Shunn manuscript format",
+        "example": "story build . --format shunn"
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/submission/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/submission/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/submission/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/submission/SKILL.md:170"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-writing-for-agents",
+  "fields": {
+    "desc": "Writing documents for agents.",
+    "trigger": "When you ask to create or edit a skill, or modify AGENTS.md or CLAUDE.md",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/writing-for-agents/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/writing-for-agents/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/writing-for-agents/SKILL.md (no schedule stated in the file)"
+  }
+}

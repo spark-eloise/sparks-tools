@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-visionos-design-guidelines",
+  "fields": {
+    "desc": "Apple Human Interface Guidelines for Apple Vision Pro: building spatial computing apps, implementing eye/hand input, or designing immersive experiences.",
+    "trigger": "When you ask to build a visionOS or spatial computing app, or work on RealityKit, spatial UI, or mixed reality",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/platform-design-visionos/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/platform-design-visionos/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/platform-design-visionos/SKILL.md (no schedule stated in the file)"
+  }
+}

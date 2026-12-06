@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-serial-position-effect",
+  "fields": {
+    "desc": "Applies the Serial Position Effect: first and last items in a sequence are recalled best. It is used when ordering menus, lists, and steps.",
+    "trigger": "When you ask about ordering menus, lists, and steps",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/serial-position-effect/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/serial-position-effect/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/serial-position-effect/SKILL.md (no schedule stated in the file)"
+  }
+}

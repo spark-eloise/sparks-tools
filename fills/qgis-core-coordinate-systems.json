@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-qgis-core-coordinate-systems",
+  "fields": {
+    "desc": "Use when handling coordinate reference systems, transforming coordinates, or measuring distances and areas. Prevents silent data corruption from wrong CRS assignment and lat/lon coordinate order confusion, covering CRS creation, transforms, datum transformations, measurement, and the EPSG database.",
+    "trigger": "When you ask to handle coordinate reference systems, transform coordinates, or measure distances or areas",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/qgis-core-coordinate-systems/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/qgis-core-coordinate-systems/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/qgis-core-coordinate-systems/SKILL.md (no schedule stated in the file)"
+  }
+}

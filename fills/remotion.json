@@ -1,0 +1,26 @@
+{
+  "id": "s-custom-remotion",
+  "fields": {
+    "desc": "Generates walkthrough videos from Stitch projects using Remotion, with smooth transitions, zooming, and text overlays.",
+    "trigger": "When you ask to generate a walkthrough video from a Stitch project",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "npm create video@latest -- --blank",
+        "does": "Create new Remotion project (if needed)",
+        "example": null
+      },
+      {
+        "cmd": "npm install @remotion/transitions @remotion/animated-emoji",
+        "does": "Install dependencies",
+        "example": "cd video"
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/remotion/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/remotion/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/remotion/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/remotion/SKILL.md:75"
+  }
+}

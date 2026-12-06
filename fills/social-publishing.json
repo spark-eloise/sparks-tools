@@ -1,0 +1,13 @@
+{
+  "id": "s-built-in-social-publishing",
+  "fields": {
+    "desc": "Write social posts for an account the user manages, from captions, hashtags and replies to post ideas, series, giveaways and content calendars, and publish or schedule once the user approves the exact copy and media.",
+    "trigger": "When you ask to write, publish or schedule a social post",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/social-publishing/skill.yaml:3",
+    "trigger": "/opt/muse/skills/social-publishing/skill.yaml:3",
+    "freq": "/opt/muse/skills/social-publishing/SKILL.md (no schedule stated in the file)"
+  }
+}

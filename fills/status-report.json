@@ -1,0 +1,21 @@
+{
+  "id": "s-custom-status-report",
+  "fields": {
+    "desc": "Generates a status report with KPIs, risks, and action items, summarizing project health with green, yellow, or red status and the risks and decisions that need stakeholder attention.",
+    "trigger": "When you ask for a weekly or monthly status report or leadership update",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "/status-report $ARGUMENTS",
+        "does": "Usage invocation: generate a status report with KPIs, risks, and action items",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/status-report/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/status-report/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/status-report/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/status-report/SKILL.md:16"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-secondpage",
+  "fields": {
+    "desc": "Create, update and share web pages and slide decks directly from your conversations, connect live data sources so pages update automatically, read and reply to comments, manage who can view or edit each page, and check page views.",
+    "source": {
+      "label": "secondpage.cc",
+      "url": "https://secondpage.cc"
+    },
+    "logo_url": "https://secondpage.cc/icon.svg?v=20260918"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/secondpage/CONNECTOR.md:3",
+    "source": "https://secondpage.cc (fetched live)",
+    "logo_url": "https://secondpage.cc/icon.svg?v=20260918 (the site's own logo file)"
+  }
+}

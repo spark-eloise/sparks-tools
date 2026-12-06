@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-worldbuilding-diagnose",
+  "fields": {
+    "desc": "Diagnose world-level story problems: settings that feel thin, institutions that feel designed rather than evolved, economies that don't make sense, or non-human species that feel like humans in costume.",
+    "trigger": "When a story's setting, institutions, economy, or species feel wrong and you ask for a worldbuilding diagnosis",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/worldbuilding-diagnose/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/worldbuilding-diagnose/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/worldbuilding-diagnose/SKILL.md (no schedule stated in the file)"
+  }
+}

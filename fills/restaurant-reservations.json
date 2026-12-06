@@ -1,0 +1,13 @@
+{
+  "id": "s-built-in-restaurant-reservations",
+  "fields": {
+    "desc": "Find a restaurant with a real available table, then book, change or cancel the reservation through its own booking route or a reservation platform.",
+    "trigger": "When you ask to find, book, change or cancel a restaurant reservation",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/restaurant-reservations/skill.yaml:3",
+    "trigger": "/opt/muse/skills/restaurant-reservations/skill.yaml:3",
+    "freq": "/opt/muse/skills/restaurant-reservations/SKILL.md (no schedule stated in the file)"
+  }
+}

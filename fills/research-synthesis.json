@@ -1,0 +1,21 @@
+{
+  "id": "s-custom-research-synthesis",
+  "fields": {
+    "desc": "Synthesizes user research into themes, insights, and recommendations, distilling transcripts, survey results, usability notes, support tickets, or NPS responses into patterns, segments, and prioritized next steps.",
+    "trigger": "When you ask to synthesize interview transcripts, survey results, or other user research",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "/research-synthesis $ARGUMENTS",
+        "does": "Usage invocation for the skill: synthesize user research data into actionable insights",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/research-synthesis/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/research-synthesis/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/research-synthesis/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/research-synthesis/SKILL.md:16"
+  }
+}

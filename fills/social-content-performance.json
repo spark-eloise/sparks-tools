@@ -1,0 +1,13 @@
+{
+  "id": "s-built-in-social-content-performance",
+  "fields": {
+    "desc": "Answer questions about how organic content performs on social accounts the user owns or manages, including post, reel and story results, reach, views, engagement, follower growth, best time to post, and what to post next. Not for ads.",
+    "trigger": "When you ask how your organic social content is performing",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/social-content-performance/skill.yaml:3",
+    "trigger": "/opt/muse/skills/social-content-performance/skill.yaml:3",
+    "freq": "/opt/muse/skills/social-content-performance/SKILL.md (no schedule stated in the file)"
+  }
+}

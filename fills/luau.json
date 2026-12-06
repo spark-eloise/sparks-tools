@@ -1,0 +1,14 @@
+{
+  "id": "c-luau",
+  "fields": {
+    "desc": "Find friends' availability, plan gatherings, send invitations, and manage guest responses, recurring events and sign-up lists.",
+    "source": {
+      "label": "luau.co",
+      "url": "https://luau.co"
+    }
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/luau/CONNECTOR.md:3",
+    "source": "https://luau.co (fetched live)"
+  }
+}

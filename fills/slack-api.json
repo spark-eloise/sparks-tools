@@ -1,0 +1,26 @@
+{
+  "id": "s-custom-slack-api",
+  "fields": {
+    "desc": "Helps a developer discover the right Slack Web API method, read its contract, and call it correctly, covering OAuth scopes and token types, cursor pagination, rate limits, and errors such as missing_scope, invalid_auth, and channel_not_found.",
+    "trigger": "When you ask which Slack Web API method does something or need to call a Slack API method",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "curl -s -X POST 'https://slack.com/api/conversations.list'",
+        "does": "Raw HTTP call, form-encoded (the default for most methods)",
+        "example": "curl -s -X POST 'https://slack.com/api/conversations.list' -H 'Authorization: Bearer <redacted>' -d 'types=public_channel&limit=200'"
+      },
+      {
+        "cmd": "curl -s -X POST 'https://slack.com/api/chat.postMessage'",
+        "does": "Raw HTTP call with a JSON body, for methods taking complex arguments like blocks, view, attachments, or metadata",
+        "example": "curl -s -X POST 'https://slack.com/api/chat.postMessage' -H 'Authorization: Bearer <redacted>' -H 'Content-Type: application/json' -d '{\"channel\":\"C0123456789\",\"text\":\"Hello from the API\"}'"
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/slack-api/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/slack-api/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/slack-api/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/slack-api/SKILL.md:140"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-research",
+  "fields": {
+    "desc": "Investigates a question against high-trust primary sources and captures the findings as a Markdown file in the repo.",
+    "trigger": "When you ask for a topic to be researched or docs and API facts to be gathered",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/research/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/research/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/research/SKILL.md (no schedule stated in the file)"
+  }
+}

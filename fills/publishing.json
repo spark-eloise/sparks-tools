@@ -1,0 +1,31 @@
+{
+  "id": "s-custom-publishing",
+  "fields": {
+    "desc": "Take a finished manuscript through production, distribution, launch, and rights management, covering self-publishing, ISBN, metadata, KDP, IngramSpark, pricing, and rights.",
+    "trigger": "When you ask to self-publish or publish your book",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "story build . --format metadata",
+        "does": "Build the metadata sheet, which lists every missing field in its readiness checklist",
+        "example": null
+      },
+      {
+        "cmd": "story build . --format epub",
+        "does": "Build the EPUB, which carries accessibility metadata, language, and semantic chapter and heading structure",
+        "example": "story build . --format print --trim 6x9"
+      },
+      {
+        "cmd": "story list matter --where permission=pending",
+        "does": "List matter pages still at permission: pending before publication",
+        "example": "story list research --where risk --where '!reviewed-by'"
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/publishing/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/publishing/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/publishing/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/publishing/SKILL.md:76-101 and :195-213"
+  }
+}

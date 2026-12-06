@@ -1,0 +1,9 @@
+{
+  "id": "s-built-in-proactive-work",
+  "fields": {
+    "desc": "Private proactive work: a private copy of the main agent works for the user unasked and hands one result back. It is not used for a request the user makes in a chat."
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/proactive-work/skill.yaml:3"
+  }
+}

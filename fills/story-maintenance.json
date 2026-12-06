@@ -1,0 +1,31 @@
+{
+  "id": "s-custom-story-maintenance",
+  "fields": {
+    "desc": "Runs deterministic maintenance on a Story Skills markdown project through its CLI: validating, reindexing, repairing registries, checking links, running continuity, pacing, clue, voice, and name checks, counting words, importing or exporting a manuscript, and generating diagrams.",
+    "trigger": "When you ask to validate, reindex, repair registries, check links, or run the story CLI",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "story reindex .",
+        "does": "After any change to story files, run the maintenance block in order: reindex rebuilds the registries",
+        "example": null
+      },
+      {
+        "cmd": "story wordcount . --write",
+        "does": "Updates chapter counts (and reindexes again)",
+        "example": null
+      },
+      {
+        "cmd": "story check .",
+        "does": "Runs validate, links, and continuity over the settled files",
+        "example": "story --help"
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/story-maintenance/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/story-maintenance/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/story-maintenance/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/story-maintenance/SKILL.md:33"
+  }
+}

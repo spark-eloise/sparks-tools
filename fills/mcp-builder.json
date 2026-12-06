@@ -1,0 +1,31 @@
+{
+  "id": "s-custom-mcp-builder",
+  "fields": {
+    "desc": "Create MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools.",
+    "trigger": "When you ask to create an MCP server",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "npx @modelcontextprotocol/inspector",
+        "does": "Test with MCP Inspector",
+        "example": null
+      },
+      {
+        "cmd": "python -m py_compile your_server.py",
+        "does": "Verify syntax",
+        "example": null
+      },
+      {
+        "cmd": "npm run build",
+        "does": "Verify compilation",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/mcp-builder/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/mcp-builder/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/mcp-builder/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/mcp-builder/SKILL.md:144-148"
+  }
+}

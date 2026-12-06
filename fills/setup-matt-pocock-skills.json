@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-setup-matt-pocock-skills",
+  "fields": {
+    "desc": "Configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills.",
+    "trigger": "When you ask to configure a repo before first use of the other engineering skills",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/setup-matt-pocock-skills/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/setup-matt-pocock-skills/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/setup-matt-pocock-skills/SKILL.md (no schedule stated in the file)"
+  }
+}

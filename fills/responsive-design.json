@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-responsive-design",
+  "fields": {
+    "desc": "Designs layouts and interactions that adapt across screen sizes and input methods, for one design that must serve many viewports.",
+    "trigger": "When you ask for a design that must adapt across screen sizes and viewports",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/responsive-design/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/responsive-design/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/responsive-design/SKILL.md (no schedule stated in the file)"
+  }
+}

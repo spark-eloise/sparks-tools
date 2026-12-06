@@ -1,0 +1,26 @@
+{
+  "id": "s-archived-sandbox-stable",
+  "fields": {
+    "desc": "Build or maintain Cloudflare Sandbox apps on the stable @cloudflare/sandbox package. Use sandbox-next for preview apps and sandbox-migrate-to-next for stable-to-preview migrations.",
+    "trigger": "When you ask to build or maintain a Cloudflare Sandbox app on the stable package",
+    "freq": "On demand",
+    "source": {
+      "label": "github.com/cloudflare/skills",
+      "url": "https://github.com/cloudflare/skills"
+    },
+    "commands": [
+      {
+        "cmd": "rg 'SANDBOX_TRANSPORT|transport:|exposePort\\(|enableDefaultSession|execStream\\(|readFileStream|writeFileStream'",
+        "does": "Typical search for deprecated stable APIs",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/sandbox-stable/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/sandbox-stable/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/sandbox-stable/SKILL.md (no schedule stated in the file)",
+    "source": "~/workspace/custom-skills-archive/sandbox-stable/SKILL.md:33 (Skills install line naming cloudflare/skills)",
+    "commands": "~/workspace/custom-skills-archive/sandbox-stable/SKILL.md:99"
+  }
+}

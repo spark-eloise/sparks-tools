@@ -1,0 +1,13 @@
+{
+  "id": "s-built-in-price-and-stock-checks",
+  "fields": {
+    "desc": "Check a product's current price, stock or availability at a known store by reading a recent copy of its product page, and set up or run a restock or price watch.",
+    "trigger": "When you ask for a product's current price, stock or availability at a known store",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/live-page-checks/skill.yaml:3",
+    "trigger": "/opt/muse/skills/live-page-checks/skill.yaml:3",
+    "freq": "/opt/muse/skills/live-page-checks/SKILL.md (no schedule stated in the file)"
+  }
+}

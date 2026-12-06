@@ -1,0 +1,16 @@
+{
+  "id": "c-sentisense",
+  "fields": {
+    "desc": "Research US stocks and ETFs: get a stock snapshot with price and sentiment, the SentiSense Rating, analyst price targets, financials, options activity, news links, earnings dates, and insider, institutional and congressional trades. Quotes are 15 minutes delayed.",
+    "source": {
+      "label": "sentisense.ai",
+      "url": "https://sentisense.ai"
+    },
+    "logo_url": "https://sentisense.ai/favicon-192.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/sentisense/CONNECTOR.md:3",
+    "source": "https://sentisense.ai (fetched live)",
+    "logo_url": "https://sentisense.ai/favicon-192.png (the site's own logo file)"
+  }
+}

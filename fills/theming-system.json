@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-theming-system",
+  "fields": {
+    "desc": "Design theming architecture, including brand variants, dark mode, and high-contrast, mapped through token layers.",
+    "trigger": "When you ask for one system to serve multiple themes",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/theming-system/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/theming-system/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/theming-system/SKILL.md (no schedule stated in the file)"
+  }
+}

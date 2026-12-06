@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-qgis-impl-web-services",
+  "fields": {
+    "desc": "Use when loading WMS, WFS or WMTS layers, configuring XYZ tile sources, or setting up QGIS Server. Prevents URI format errors for OGC web services and server misconfiguration, covering WMS, WMTS, WFS and WCS clients, XYZ tiles, QGIS Server, and OGC API features.",
+    "trigger": "When you ask to load WMS, WFS or WMTS layers, configure XYZ tiles, or set up QGIS Server",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/qgis-impl-web-services/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/qgis-impl-web-services/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/qgis-impl-web-services/SKILL.md (no schedule stated in the file)"
+  }
+}

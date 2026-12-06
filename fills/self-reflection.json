@@ -1,0 +1,11 @@
+{
+  "id": "s-custom-self-reflection",
+  "fields": {
+    "desc": "Builds agents that critique and improve their own outputs, using reflection loops, Reflexion-style memory, and verbal reinforcement.",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/self-reflection/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/self-reflection/SKILL.md (no schedule stated in the file)"
+  }
+}

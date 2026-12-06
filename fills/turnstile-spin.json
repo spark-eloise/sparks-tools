@@ -1,0 +1,36 @@
+{
+  "id": "s-archived-turnstile-spin",
+  "fields": {
+    "desc": "Set up, repair, or migrate to Cloudflare Turnstile bot verification in an existing frontend and backend, including server-side Siteverify.",
+    "trigger": "When you ask to set up, repair, or migrate to Cloudflare Turnstile bot verification",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "scripts/auth-probe.sh",
+        "does": "Auth + scope probe, the first irreversible action; branch on its status output",
+        "example": null
+      },
+      {
+        "cmd": "scripts/widget-create.sh",
+        "does": "Create a Turnstile widget when the approved Wrangler executable is missing or older than the Turnstile subcommand",
+        "example": "scripts/widget-create.sh --account-id <id> --name <name> --domains <list> --mode managed"
+      },
+      {
+        "cmd": "scripts/validate.sh",
+        "does": "Validation for a newly created widget; reads the secret only from standard input",
+        "example": "scripts/validate.sh --sitekey \"$SITEKEY\" --account-id \"$ACCOUNT_ID\" --expected-domains \"$EXPECTED_DOMAINS_JSON\""
+      },
+      {
+        "cmd": "scripts/persist-skill.sh",
+        "does": "Save the Spin skill for reuse on follow-up tasks, for directory-based skill bundles",
+        "example": "scripts/persist-skill.sh --path <bundle-directory>/SKILL.md"
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/turnstile-spin/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/turnstile-spin/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/turnstile-spin/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills-archive/turnstile-spin/SKILL.md:50, :80, :129 and :131"
+  }
+}

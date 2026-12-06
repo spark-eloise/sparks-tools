@@ -1,0 +1,21 @@
+{
+  "id": "s-custom-wrangler",
+  "fields": {
+    "desc": "Run or troubleshoot Wrangler CLI commands in projects that have a wrangler.jsonc, wrangler.json, or wrangler.toml file, including local development, Previews, deployment, and resource management. For new projects and projects without a Wrangler configuration file, use the cf CLI instead.",
+    "trigger": "When you ask to run or troubleshoot Wrangler in a project that has a Wrangler configuration file",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "wrangler --help, wrangler <command> --help",
+        "does": "Discover commands and flags, including resource management, deployments, rollback, and diagnostics, from the project-local Wrangler",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/wrangler/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/wrangler/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/wrangler/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/wrangler/SKILL.md:24"
+  }
+}

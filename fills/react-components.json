@@ -1,0 +1,21 @@
+{
+  "id": "s-custom-stitch-react-components",
+  "fields": {
+    "desc": "Converts Stitch designs into modular Vite and React components, or syncs and updates existing React components to align with the latest Stitch designs, using system-level networking and AST-based validation.",
+    "trigger": "When you ask to convert a Stitch design into React components or sync existing components",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "bash scripts/fetch-stitch.sh \"[htmlCode.downloadUrl]\" \".stitch/designs/{page}.html\"",
+        "does": "High-reliability download of a screen's HTML via the provided script",
+        "example": "bash scripts/fetch-stitch.sh \"[screenshot.downloadUrl]=w{width}\" \".stitch/designs/{page}.png\""
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/react-components/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/react-components/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/react-components/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/react-components/SKILL.md:31"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-paperoffice-ai",
+  "fields": {
+    "desc": "Search and organize documents, extract invoice and receipt data, edit PDFs, query knowledge bases, and manage document tasks.",
+    "source": {
+      "label": "paperoffice.ai",
+      "url": "https://paperoffice.ai"
+    },
+    "logo_url": "https://paperoffice.ai/favicon-32x32.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/paperoffice_ai/CONNECTOR.md:3",
+    "source": "https://paperoffice.ai (fetched live)",
+    "logo_url": "https://paperoffice.ai/favicon-32x32.png (the site's own logo file)"
+  }
+}

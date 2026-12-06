@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-law-of-closure",
+  "fields": {
+    "desc": "Apply the Law of Closure: the eye completes implied shapes from partial forms. Use it to reduce visual weight by dropping borders or letting negative space suggest structure.",
+    "trigger": "When you ask to reduce visual weight by dropping borders or letting negative space suggest structure",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/law-of-closure/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/law-of-closure/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/law-of-closure/SKILL.md (no schedule stated in the file)"
+  }
+}

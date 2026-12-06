@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-to-tickets",
+  "fields": {
+    "desc": "Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker.",
+    "trigger": "When you ask to break a plan, spec, or the current conversation into tickets",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/to-tickets/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/to-tickets/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/to-tickets/SKILL.md (no schedule stated in the file)"
+  }
+}

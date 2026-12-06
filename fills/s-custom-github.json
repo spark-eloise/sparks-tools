@@ -1,0 +1,34 @@
+{
+  "id": "s-custom-github",
+  "fields": {
+    "desc": "Search and work with the user's GitHub repositories through GitHub's official MCP server.",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "github status",
+        "does": "Start here to verify OAuth and MCP connectivity, unless this is the successful OAuth follow-up",
+        "example": null
+      },
+      {
+        "cmd": "github list-tools",
+        "does": "Inspect the live provider catalogue and schemas; each tool includes a local hatch_command classification",
+        "example": null
+      },
+      {
+        "cmd": "github call-read-tool --name <reviewed-read-tool> --arguments-json '<json-object>'",
+        "does": "Call a reviewed read-only GitHub tool from the catalogue",
+        "example": null
+      },
+      {
+        "cmd": "github call-tool --name <write-or-unknown-tool> --arguments-json '<json-object>'",
+        "does": "Call a write-capable or unknown GitHub tool; it requires approval every time",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/github/SKILL.md:4",
+    "freq": "~/workspace/custom-skills/github/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/github/SKILL.md:10, 63-72"
+  }
+}

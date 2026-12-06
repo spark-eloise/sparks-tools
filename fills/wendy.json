@@ -1,0 +1,16 @@
+{
+  "id": "c-wendy",
+  "fields": {
+    "desc": "Get technical and options analysis for stocks and indexes: see dealer gamma exposure, support and resistance levels, expected price ranges, market regime and price structure, and calculate indicators such as RSI, MACD, moving averages and Bollinger Bands.",
+    "source": {
+      "label": "wendy.trade",
+      "url": "https://wendy.trade"
+    },
+    "logo_url": "https://wendy.trade/favicon.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/wendy/CONNECTOR.md:3",
+    "source": "https://wendy.trade (fetched live)",
+    "logo_url": "https://wendy.trade/favicon.png (the site's own logo file)"
+  }
+}

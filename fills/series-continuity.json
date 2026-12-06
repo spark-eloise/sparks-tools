@@ -1,0 +1,26 @@
+{
+  "id": "s-custom-series-continuity",
+  "fields": {
+    "desc": "Plans, pitches, and keeps canon consistent across multiple Story Skills projects: sequels, prequels, companion novels, spin-offs, linked books, series bibles, and series pitches.",
+    "trigger": "When you ask to write a sequel or prequel, continue a series, or pitch a series",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "story init '{Title}' --follows '{existing-book-dir}' --synopsis '{synopsis}'",
+        "does": "Create the project with the CLI: a sequel, set after book one",
+        "example": "story init '{Title}' --precedes '{existing-book-dir}' --synopsis '{synopsis}'"
+      },
+      {
+        "cmd": "story init '{Title}' --series '{series-id}' --synopsis '{synopsis}'",
+        "does": "Create the project with the CLI: a companion, set alongside book one, with no chronology link",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/series-continuity/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/series-continuity/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/series-continuity/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/series-continuity/SKILL.md:44"
+  }
+}

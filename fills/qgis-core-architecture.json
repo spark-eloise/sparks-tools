@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-qgis-core-architecture",
+  "fields": {
+    "desc": "Covers QGIS project creation, PyQGIS architecture, and the QGIS data model. Covers Qt-based architecture, 5 core modules, project lifecycle, layer model, provider system, and QGIS 4.0 Qt6 notes.",
+    "trigger": "When you ask to create a QGIS project, understand PyQGIS architecture, or reason about the data model",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/qgis-core-architecture/SKILL.md:4",
+    "trigger": "~/workspace/custom-skills-archive/qgis-core-architecture/SKILL.md:4",
+    "freq": "~/workspace/custom-skills-archive/qgis-core-architecture/SKILL.md (no schedule stated in the file)"
+  }
+}

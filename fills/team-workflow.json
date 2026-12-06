@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-team-workflow",
+  "fields": {
+    "desc": "Design the team's operating rhythm: task management, collaboration rituals, and tooling.",
+    "trigger": "When you ask to structure your team's day-to-day cadence",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/team-workflow/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/team-workflow/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/team-workflow/SKILL.md (no schedule stated in the file)"
+  }
+}

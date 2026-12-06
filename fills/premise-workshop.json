@@ -1,0 +1,31 @@
+{
+  "id": "s-custom-premise-workshop",
+  "fields": {
+    "desc": "Turn a spark, such as an image, a character, a setting, or a question, into a tested premise before starting a story project, including loglines and title ideas.",
+    "trigger": "When you ask to brainstorm a story idea, develop a premise, or workshop a logline",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "story init 'The Keeper of Skerry Light' --form novella --genre fantasy",
+        "does": "Build the story project after the workshop, with form, genre, sub-genre, synopsis, and theme options",
+        "example": "story init 'The Keeper of Skerry Light' --form novella --genre fantasy --sub-genre coastal --theme isolation"
+      },
+      {
+        "cmd": "story names 'Bell Tower' Bell 'Maren' --path .",
+        "does": "Check titles and names against the registries",
+        "example": null
+      },
+      {
+        "cmd": "story reindex .",
+        "does": "Run after story init and hand edits to story.md, with story wordcount . --write, story check ., and story report .",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/premise-workshop/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/premise-workshop/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/premise-workshop/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/premise-workshop/SKILL.md:102, :130 and :193-196"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-weekly-review-ritual",
+  "fields": {
+    "desc": "Run a GTD-style weekly review with the assistant: clear your inboxes, review last week and next week's calendar, check goals and project status, choose next week's priorities, and celebrate wins.",
+    "trigger": "When you want a weekly planning session, feel scattered, or say \"help me review my week\"",
+    "freq": "Weekly"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/weekly-review-ritual/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/weekly-review-ritual/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/weekly-review-ritual/SKILL.md:3"
+  }
+}

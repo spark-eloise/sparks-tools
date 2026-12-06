@@ -1,0 +1,18 @@
+{
+  "id": "s-archived-sandbox-next",
+  "fields": {
+    "desc": "Build or maintain Cloudflare Sandbox apps on @cloudflare/sandbox@next, the SDK 1.0 preview. Use sandbox-migrate-to-next when porting a stable app.",
+    "trigger": "When you ask to build or maintain a Cloudflare Sandbox app on @cloudflare/sandbox@next",
+    "freq": "On demand",
+    "source": {
+      "label": "github.com/cloudflare/skills",
+      "url": "https://github.com/cloudflare/skills"
+    }
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/sandbox-next/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/sandbox-next/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/sandbox-next/SKILL.md (no schedule stated in the file)",
+    "source": "~/workspace/custom-skills-archive/sandbox-next/SKILL.md:31 (Skills install line naming cloudflare/skills)"
+  }
+}

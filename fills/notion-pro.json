@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-notion-pro",
+  "fields": {
+    "desc": "Master advanced Notion: relational databases, formulas, rollups, templates, automations, and workspace architecture.",
+    "trigger": "When you ask to build or optimize Notion systems for projects, knowledge, or teams",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/notion-pro/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/notion-pro/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/notion-pro/SKILL.md (no schedule stated in the file)"
+  }
+}

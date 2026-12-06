@@ -1,0 +1,9 @@
+{
+  "id": "s-custom-trio-channel-shuttle",
+  "fields": {
+    "freq": "On demand"
+  },
+  "sources": {
+    "freq": "~/workspace/custom-skills/trio_channel_shuttle/SKILL.md (no schedule stated in the file)"
+  }
+}

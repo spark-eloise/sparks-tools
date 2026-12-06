@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-theme-factory",
+  "fields": {
+    "desc": "Toolkit for styling artifacts with a theme, such as slides, docs, reports, and HTML landing pages. It has 10 pre-set themes with colors and fonts to apply to any artifact, and can generate a new theme on the fly.",
+    "trigger": "When you ask to style an artifact with a theme",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/theme-factory/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/theme-factory/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/theme-factory/SKILL.md (no schedule stated in the file)"
+  }
+}

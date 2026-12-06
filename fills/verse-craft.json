@@ -1,0 +1,26 @@
+{
+  "id": "s-custom-verse-craft",
+  "fields": {
+    "desc": "Write, scan, or revise verse, inside a story project or as a standalone poem: poems, limericks, sonnets, haiku, villanelles, ballads, song lyrics, rhymes, and prophecies in verse.",
+    "trigger": "When you ask to write a poem, song lyrics, or a rhyme, or ask whether a poem scans or how to fix its rhythm",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "story add matter 'Epigraph' --heading=false",
+        "does": "Place story verse in a matter file for an epigraph, created without a printed page title",
+        "example": null
+      },
+      {
+        "cmd": "story reindex ., story wordcount . --write, story check .",
+        "does": "Run maintenance after placing verse in a story",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/verse-craft/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/verse-craft/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/verse-craft/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/verse-craft/SKILL.md:148-165"
+  }
+}

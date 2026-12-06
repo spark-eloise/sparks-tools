@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-law-of-proximity",
+  "fields": {
+    "desc": "Apply the Law of Proximity: spatial closeness groups elements more strongly than any other cue.",
+    "trigger": "When you ask for grouping where spacing alone must carry it",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/law-of-proximity/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/law-of-proximity/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/law-of-proximity/SKILL.md (no schedule stated in the file)"
+  }
+}

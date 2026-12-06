@@ -1,0 +1,31 @@
+{
+  "id": "s-custom-worldbuilding",
+  "fields": {
+    "desc": "Develop any aspect of a story's world and setting: locations, magic or political systems, culture, world history, technology, religion, economy, maps, travel routes, calendars, naming languages, and glossary terms for invented words.",
+    "trigger": "When you ask to create or add a location, build the world, add a culture, a magic system, a map, or a glossary term",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "story add location '{Location Name}' --type '{type}'",
+        "does": "Create a location when the CLI is available; writes worldbuilding/locations/{name-kebab}.md and lists it in worldbuilding/_index.md",
+        "example": null
+      },
+      {
+        "cmd": "story reindex .",
+        "does": "Rebuild the worldbuilding index tables after adding or editing an element; never add a row by hand",
+        "example": null
+      },
+      {
+        "cmd": "story check .",
+        "does": "Run the Story CLI checks after adding or editing world elements, alongside story wordcount . --write",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/story-worldbuilding/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/story-worldbuilding/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/story-worldbuilding/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/story-worldbuilding/SKILL.md:30-34"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-law-of-common-region",
+  "fields": {
+    "desc": "Apply the Law of Common Region: a shared container, background, or border groups elements regardless of spacing.",
+    "trigger": "When you ask for grouping that must survive a tight layout",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/law-of-common-region/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/law-of-common-region/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/law-of-common-region/SKILL.md (no schedule stated in the file)"
+  }
+}

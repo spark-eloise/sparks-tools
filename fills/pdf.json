@@ -1,0 +1,31 @@
+{
+  "id": "s-custom-pdf",
+  "fields": {
+    "desc": "Do anything with PDF files: read or extract text and tables, merge, split, rotate, watermark, create, fill forms, encrypt or decrypt, extract images, and OCR scanned PDFs.",
+    "trigger": "When you ask to do anything with a PDF file or to produce one",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "pdftotext input.pdf output.txt",
+        "does": "Extract text; -layout preserves layout, -f and -l select specific pages",
+        "example": "pdftotext -f 1 -l 5 input.pdf output.txt"
+      },
+      {
+        "cmd": "qpdf --empty --pages file1.pdf file2.pdf -- merged.pdf",
+        "does": "Merge PDFs; qpdf also splits pages, rotates pages, and removes a password",
+        "example": "qpdf input.pdf --pages . 1-5 -- pages1-5.pdf"
+      },
+      {
+        "cmd": "pdftk file1.pdf file2.pdf cat output merged.pdf",
+        "does": "Merge PDFs with pdftk (if available); pdftk also splits and rotates",
+        "example": "pdftk input.pdf burst"
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/pdf/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/pdf/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/pdf/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/pdf/SKILL.md:192-229"
+  }
+}

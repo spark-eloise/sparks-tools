@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-platform-conventions",
+  "fields": {
+    "desc": "Design to iOS and Android conventions: what each OS mandates, where they diverge, and when to unify.",
+    "trigger": "When you ask to design for shipping native apps",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/platform-conventions/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/platform-conventions/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/platform-conventions/SKILL.md (no schedule stated in the file)"
+  }
+}

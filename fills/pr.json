@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-pr",
+  "fields": {
+    "desc": "Use when writing a PR body.",
+    "trigger": "When you ask to write a PR body",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/pr/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/pr/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/pr/SKILL.md (no schedule stated in the file)"
+  }
+}

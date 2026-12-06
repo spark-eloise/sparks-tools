@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-tdd",
+  "fields": {
+    "desc": "Test-driven development: the red-green-refactor reference for building features or fixing bugs test-first and for integration tests, covering what a good test is, where tests go, anti-patterns, and the rules of the loop.",
+    "trigger": "When you ask to build features or fix bugs test-first, or mention red-green-refactor",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/tdd/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/tdd/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/tdd/SKILL.md (no schedule stated in the file)"
+  }
+}

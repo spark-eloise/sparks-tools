@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-skill-curator",
+  "fields": {
+    "desc": "Safely vets and imports third-party agent skills: read-only shallow clone, frontmatter validation, a safety scan of every file, adaptation of tool-specific wording, and deduplication by content, without ever executing repo code or installers.",
+    "trigger": "When you ask to add skills from GitHub repos or community sources to a skills library",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/skill-curator/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/skill-curator/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/skill-curator/SKILL.md (no schedule stated in the file)"
+  }
+}

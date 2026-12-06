@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-writing-plans",
+  "fields": {
+    "desc": "Use when you have a spec or requirements for a multi-step task, before touching code.",
+    "trigger": "When you have a spec or requirements for a multi-step task, before touching code",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/writing-plans/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/writing-plans/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/writing-plans/SKILL.md (no schedule stated in the file)"
+  }
+}

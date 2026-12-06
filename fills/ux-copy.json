@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-ux-copy",
+  "fields": {
+    "desc": "Write or review UX copy: microcopy, error messages, empty states, and CTAs.",
+    "trigger": "When you ask what a button should say, or to write or review an error message, empty state, or CTA",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/ux-copy/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/ux-copy/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/ux-copy/SKILL.md (no schedule stated in the file)"
+  }
+}

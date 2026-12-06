@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-tech-debt",
+  "fields": {
+    "desc": "Identify, categorize, and prioritize technical debt.",
+    "trigger": "Trigger with \"tech debt\", \"technical debt audit\", \"what should we refactor\", or \"code health\"",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/plugin-engineering-tech-debt/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/plugin-engineering-tech-debt/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/plugin-engineering-tech-debt/SKILL.md (no schedule stated in the file)"
+  }
+}

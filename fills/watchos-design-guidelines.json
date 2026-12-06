@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-watchos-design-guidelines",
+  "fields": {
+    "desc": "Apple Human Interface Guidelines for Apple Watch: building watchOS apps, complications, or workout features.",
+    "trigger": "When you ask to build a watchOS app or work on Watch UI, Digital Crown, or glanceable interfaces",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/platform-design-watchos/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/platform-design-watchos/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/platform-design-watchos/SKILL.md (no schedule stated in the file)"
+  }
+}

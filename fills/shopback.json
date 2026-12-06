@@ -1,0 +1,14 @@
+{
+  "id": "c-shopback",
+  "fields": {
+    "desc": "Save money through ShopBack with merchant cashback and offers, hotel and flight prices with cashback, and cashback-tracked shopping links. Depending on the linked account's market and eligibility, ShopBack can also provide Pay promos, eCards and outlets near a named place.",
+    "source": {
+      "label": "shopback.com",
+      "url": "https://www.shopback.com"
+    }
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/shopback_mcp/CONNECTOR.md:3",
+    "source": "https://www.shopback.com (fetched live)"
+  }
+}

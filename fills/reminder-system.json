@@ -1,0 +1,11 @@
+{
+  "id": "s-custom-reminder-system",
+  "fields": {
+    "desc": "Builds a reliable reminder setup: a capture-everything habit, due dates versus ticklers, recurring reminders, follow-up checks, and escalation when things slip.",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/reminder-system/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/reminder-system/SKILL.md (no schedule stated in the file)"
+  }
+}

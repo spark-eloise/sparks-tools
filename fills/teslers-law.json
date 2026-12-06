@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-teslers-law",
+  "fields": {
+    "desc": "Apply Tesler's Law: every process has irreducible complexity that someone must absorb.",
+    "trigger": "When you ask whether the product or the user should carry a process's complexity",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/teslers-law/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/teslers-law/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/teslers-law/SKILL.md (no schedule stated in the file)"
+  }
+}

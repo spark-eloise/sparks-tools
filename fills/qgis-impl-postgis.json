@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-qgis-impl-postgis",
+  "fields": {
+    "desc": "Use when connecting to PostGIS databases, loading spatial tables, or executing SQL from PyQGIS. Prevents connection string errors and plain-text password exposure, covering QgsDataSourceUri, PostGIS layer loading, SQL execution, schema discovery, and authentication.",
+    "trigger": "When you ask to connect to PostGIS, load spatial tables, or execute SQL from PyQGIS",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/qgis-impl-postgis/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/qgis-impl-postgis/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/qgis-impl-postgis/SKILL.md (no schedule stated in the file)"
+  }
+}

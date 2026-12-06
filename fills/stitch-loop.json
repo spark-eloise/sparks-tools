@@ -1,0 +1,11 @@
+{
+  "id": "s-custom-stitch-loop",
+  "fields": {
+    "desc": "Teaches agents to iteratively build websites using Stitch, with an autonomous baton-passing loop pattern.",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/stitch-loop/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/stitch-loop/SKILL.md (no schedule stated in the file)"
+  }
+}

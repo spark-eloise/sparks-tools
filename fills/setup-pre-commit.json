@@ -1,0 +1,26 @@
+{
+  "id": "s-custom-setup-pre-commit",
+  "fields": {
+    "desc": "Sets up Husky pre-commit hooks with lint-staged (Prettier), type checking, and tests in the current repo.",
+    "trigger": "When you ask to add pre-commit hooks, set up Husky, or configure lint-staged",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "npx husky init",
+        "does": "Initialize Husky: creates the .husky/ dir and adds prepare: \"husky\" to package.json",
+        "example": null
+      },
+      {
+        "cmd": "npx lint-staged",
+        "does": "Runs lint-staged as the first line of the .husky/pre-commit hook the skill creates",
+        "example": "npm run typecheck"
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/setup-pre-commit/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/setup-pre-commit/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/setup-pre-commit/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/setup-pre-commit/SKILL.md:32"
+  }
+}

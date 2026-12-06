@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-peak-end-rule",
+  "fields": {
+    "desc": "Apply the Peak-End Rule: a flow is remembered by its most intense moment and its last.",
+    "trigger": "When you ask to design completion, celebration, or cancellation moments",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/peak-end-rule/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/peak-end-rule/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/peak-end-rule/SKILL.md (no schedule stated in the file)"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-ponytail",
+  "fields": {
+    "desc": "Lazy senior dev mode: the smallest change that fully solves the task, and a reply a busy human understands in one read. Levels: lite, full (default), ultra.",
+    "trigger": "When you ask for the simplest solution on a coding task, or say ponytail, be lazy, or yagni",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/ponytail/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/ponytail/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/ponytail/SKILL.md (no schedule stated in the file)"
+  }
+}

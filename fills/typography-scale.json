@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-typography-scale",
+  "fields": {
+    "desc": "Create a modular type scale with size, weight, and line-height relationships.",
+    "trigger": "When you ask to establish typographic structure",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/typography-scale/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/typography-scale/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/typography-scale/SKILL.md (no schedule stated in the file)"
+  }
+}

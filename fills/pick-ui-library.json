@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-pick-ui-library",
+  "fields": {
+    "desc": "Pick the library for a frontend task from a curated list, covering primitives, toasts, drawers, command menus, OTP, numbers, charts, virtualization, drag and drop, state, and styling.",
+    "trigger": "When you ask to pick a library for a frontend task",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/pick-ui-library/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/pick-ui-library/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/pick-ui-library/SKILL.md (no schedule stated in the file)"
+  }
+}

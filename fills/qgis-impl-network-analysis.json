@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-qgis-impl-network-analysis",
+  "fields": {
+    "desc": "Use when performing routing, shortest path, or service area analysis on road and transport networks. Prevents incorrect results from wrong edge direction assumptions and missing cost strategies, covering QgsGraphBuilder, QgsGraphAnalyzer (Dijkstra), QgsVectorLayerDirector, and service areas.",
+    "trigger": "When you ask for routing, shortest path, or service area analysis on a network",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/qgis-impl-network-analysis/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/qgis-impl-network-analysis/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/qgis-impl-network-analysis/SKILL.md (no schedule stated in the file)"
+  }
+}

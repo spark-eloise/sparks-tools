@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-pattern-library",
+  "fields": {
+    "desc": "Structure a pattern entry: problem context, solution, usage examples, and related patterns.",
+    "trigger": "When you ask to document a recurring solution rather than a component",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/pattern-library/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/pattern-library/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/pattern-library/SKILL.md (no schedule stated in the file)"
+  }
+}

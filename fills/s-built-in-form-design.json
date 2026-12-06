@@ -1,0 +1,13 @@
+{
+  "id": "s-built-in-form-design",
+  "fields": {
+    "desc": "Design or revise a form or survey with clear questions, a tested respondent path and responses read correctly, whichever tool builds it.",
+    "trigger": "When you ask to design or revise a form or survey",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/form-design/skill.yaml:3",
+    "trigger": "/opt/muse/skills/form-design/skill.yaml:3",
+    "freq": "/opt/muse/skills/form-design/SKILL.md (no schedule stated in the file)"
+  }
+}

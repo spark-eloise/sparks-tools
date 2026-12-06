@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-test-scenario",
+  "fields": {
+    "desc": "Write realistic usability task scenarios with success criteria and facilitation notes.",
+    "trigger": "When you have a study and ask for its task scenarios",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/test-scenario/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/test-scenario/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/test-scenario/SKILL.md (no schedule stated in the file)"
+  }
+}

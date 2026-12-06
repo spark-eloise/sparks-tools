@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-teach",
+  "fields": {
+    "desc": "Teach the user a new skill or concept, within this workspace.",
+    "trigger": "When you ask to learn a new skill or concept",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/teach/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/teach/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/teach/SKILL.md (no schedule stated in the file)"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "s-custom-taste-design",
+  "fields": {
+    "desc": "A semantic design system skill for Google Stitch that generates agent-friendly DESIGN.md files enforcing premium, anti-generic UI standards: strict typography, calibrated color, asymmetric layouts, perpetual micro-motion, and hardware-accelerated performance.",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/taste-design/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/taste-design/SKILL.md (no schedule stated in the file)"
+  }
+}

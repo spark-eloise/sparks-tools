@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-macos-design-guidelines",
+  "fields": {
+    "desc": "Apple Human Interface Guidelines for Mac: building macOS apps with SwiftUI or AppKit, implementing menu bars, toolbars, window management, or keyboard shortcuts.",
+    "trigger": "When you ask to build a Mac app or desktop UI, or work on Mac Catalyst",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/platform-design-macos/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/platform-design-macos/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/platform-design-macos/SKILL.md (no schedule stated in the file)"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-qgis-impl-raster-analysis",
+  "fields": {
+    "desc": "Use when performing raster analysis: map algebra, terrain analysis, raster classification, or DEM processing. Prevents NoData handling errors and incorrect raster calculator expressions, covering QgsRasterCalculator, DEM analysis, raster renderers, and GDAL algorithms.",
+    "trigger": "When you ask for raster analysis, terrain analysis, classification, or DEM processing",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/qgis-impl-raster-analysis/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/qgis-impl-raster-analysis/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/qgis-impl-raster-analysis/SKILL.md (no schedule stated in the file)"
+  }
+}

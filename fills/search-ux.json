@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-search-ux",
+  "fields": {
+    "desc": "Designs search experiences: query input, zero results, refinement, and result presentation, for when users retrieve rather than browse.",
+    "trigger": "When you ask to design search, query input, or result presentation",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/search-ux/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/search-ux/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/search-ux/SKILL.md (no schedule stated in the file)"
+  }
+}

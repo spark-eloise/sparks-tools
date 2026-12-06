@@ -1,0 +1,13 @@
+{
+  "id": "s-built-in-mortgage-comparison",
+  "fields": {
+    "desc": "Compare home-loan offers on the same assumptions, with rate, APR, fees and monthly cost side by side, then follow through on the user's chosen next step.",
+    "trigger": "When you ask to compare home-loan offers",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/mortgage-comparison/skill.yaml:3",
+    "trigger": "/opt/muse/skills/mortgage-comparison/skill.yaml:3",
+    "freq": "/opt/muse/skills/mortgage-comparison/SKILL.md (no schedule stated in the file)"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c-lookfantastic",
+  "fields": {
+    "desc": "LOOKFANTASTIC sells beauty, skincare and haircare. Search its catalogue and, with a connected account, check orders, deliveries and rewards points, build a basket and wishlist, and start checkout.",
+    "source": {
+      "label": "lookfantastic.com",
+      "url": "https://www.lookfantastic.com"
+    },
+    "logo_url": "https://www.lookfantastic.com/ssr-assets/lookfantastic/updated-favicon.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/lookfantastic/CONNECTOR.md:3",
+    "source": "https://www.lookfantastic.com (fetched live)",
+    "logo_url": "https://www.lookfantastic.com/ssr-assets/lookfantastic/updated-favicon.png (the site's own logo file)"
+  }
+}

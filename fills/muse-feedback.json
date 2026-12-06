@@ -1,0 +1,41 @@
+{
+  "id": "s-built-in-muse-feedback",
+  "fields": {
+    "desc": "Send feedback and feature requests to the Muse team as a private note. It is filed only on the user's go-ahead, including when Muse cannot do something the user wanted.",
+    "trigger": "When you ask to send, view, check or withdraw feedback to the Muse team",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "/opt/hatch/bin/feature-request draft --kind <kind> --subject <subject> --summary '<summary>'",
+        "does": "Draft a feedback report; drafting sends nothing and files nothing",
+        "example": "/opt/hatch/bin/feature-request draft --kind missing-integration --subject whoop --summary 'wants sleep and workout data from their Whoop watch'"
+      },
+      {
+        "cmd": "/opt/hatch/bin/feature-request file --kind <kind> --subject <subject> --summary '<summary>' --context '<context>'",
+        "does": "File the drafted report in a later turn, once the user says yes, with the same kind, subject and summary plus the context the draft would not take",
+        "example": "/opt/hatch/bin/feature-request file --kind missing-integration --subject whoop --summary 'wants sleep and workout data from their Whoop watch' --context 'training for a marathon; wants readiness briefings'"
+      },
+      {
+        "cmd": "/opt/hatch/bin/feature-request show --kind <kind> --subject <subject>",
+        "does": "Return the report if it exists, to check before offering in a new conversation",
+        "example": null
+      },
+      {
+        "cmd": "/opt/hatch/bin/feature-request list --help",
+        "does": "Read when the user asks what they have reported",
+        "example": null
+      },
+      {
+        "cmd": "/opt/hatch/bin/feature-request delete --help",
+        "does": "Read before asking for approval to withdraw a report",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/muse-feedback/skill.yaml:3",
+    "trigger": "/opt/muse/skills/muse-feedback/skill.yaml:3",
+    "freq": "/opt/muse/skills/muse-feedback/SKILL.md (no schedule stated in the file)",
+    "commands": "/opt/muse/skills/muse-feedback/SKILL.md:5-7, 97-127, 194-210"
+  }
+}

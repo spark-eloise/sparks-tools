@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-summarize-interview",
+  "fields": {
+    "desc": "Turns one interview transcript into themes, supporting quotes, and action items, for use immediately after a session.",
+    "trigger": "When you ask to summarize one interview transcript right after a session",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/summarize-interview/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/summarize-interview/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/summarize-interview/SKILL.md (no schedule stated in the file)"
+  }
+}

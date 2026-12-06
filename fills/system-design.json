@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-system-design",
+  "fields": {
+    "desc": "Design systems, services, and architectures.",
+    "trigger": "Trigger with \"design a system for\" or \"how should we architect\", or when you need help with API design or data modeling",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/plugin-engineering-system-design/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/plugin-engineering-system-design/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/plugin-engineering-system-design/SKILL.md (no schedule stated in the file)"
+  }
+}

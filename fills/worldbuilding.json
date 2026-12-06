@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-worldbuilding",
+  "fields": {
+    "desc": "Diagnose world-level story problems. This skill should be used when settings feel thin, institutions feel designed rather than evolved, economies don't make sense, or non-human species feel like humans in costume.",
+    "trigger": "When settings feel thin, institutions feel designed rather than evolved, or economies don't make sense",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/worldbuilding/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/worldbuilding/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/worldbuilding/SKILL.md (no schedule stated in the file)"
+  }
+}

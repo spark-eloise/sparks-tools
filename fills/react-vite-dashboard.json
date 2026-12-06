@@ -1,0 +1,21 @@
+{
+  "id": "s-custom-react-vite-dashboard",
+  "fields": {
+    "desc": "Convert Stitch designs into production React + Vite dashboards with TanStack Query, accessible tokens from DESIGN.md, and Web3-ready patterns (ethers/viem).",
+    "trigger": "When you ask to convert a Stitch design into a React + Vite dashboard",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "npx @google/design.md lint DESIGN.md",
+        "does": "Lint DESIGN.md, shown in the skill's bash example",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/react-vite-dashboard/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/react-vite-dashboard/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/react-vite-dashboard/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/react-vite-dashboard/SKILL.md:55-56"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-story-sense",
+  "fields": {
+    "desc": "Diagnoses what any story needs regardless of its current state, for a writer who is stuck, evaluating story problems, or asking what is wrong with their story.",
+    "trigger": "When you ask what is wrong with a story, or for a diagnosis when a writer is stuck",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/story-sense/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/story-sense/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/story-sense/SKILL.md (no schedule stated in the file)"
+  }
+}

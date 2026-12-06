@@ -1,0 +1,31 @@
+{
+  "id": "s-archived-wizard",
+  "fields": {
+    "desc": "Generate an interactive bash wizard that walks a human through steps only they can perform. Use when provisioning infrastructure, setting up credentials or CI secrets, walking an unfamiliar third-party dashboard, or running a one-off migration or cutover.",
+    "trigger": "When you ask for a wizard for provisioning, credentials, a dashboard, or a migration",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "bash -n <script>",
+        "does": "Verify the wizard script without running it end to end",
+        "example": null
+      },
+      {
+        "cmd": "shellcheck",
+        "does": "Run shellcheck on the wizard script, if available",
+        "example": null
+      },
+      {
+        "cmd": "chmod +x <script>",
+        "does": "Make the wizard script executable before hand-off",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/wizard/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/wizard/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/wizard/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills-archive/wizard/SKILL.md:41-42"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-workflow-automation",
+  "fields": {
+    "desc": "Workflow automation is the infrastructure that makes AI agents reliable: with durable execution, workflows resume exactly where they left off. It covers the platforms (n8n, Temporal, Inngest) and patterns that turn brittle scripts into production-grade automation.",
+    "trigger": "When you mention workflow automation, n8n, Temporal, Inngest, background jobs, or durable execution",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/workflow-automation/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/workflow-automation/SKILL.md:147-158",
+    "freq": "~/workspace/custom-skills/workflow-automation/SKILL.md (no schedule stated in the file)"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "s-custom-stitch-manage-design-system",
+  "fields": {
+    "desc": "Manages design systems in Stitch using MCP tools, including retrieval of assets, creating and updating design systems in Stitch, and applying them to screens.",
+    "trigger": "When you ask to create, update, retrieve, or apply a design system in Stitch",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "python3 upload_to_stitch.py --project-id <PROJECT_ID> --file-path /path/to/DESIGN.md --api-key <API_KEY>",
+        "does": "Upload DESIGN.md with the modified upload-to-stitch Python script, which natively handles .md files",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/manage-design-system/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/manage-design-system/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/manage-design-system/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/manage-design-system/SKILL.md:68"
+  }
+}

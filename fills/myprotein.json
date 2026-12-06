@@ -1,0 +1,14 @@
+{
+  "id": "c-myprotein",
+  "fields": {
+    "desc": "MYPROTEIN sells sports nutrition, supplements and activewear. Search its catalogue and, with a connected account, check orders, deliveries and rewards points, build a basket and wishlist, and start checkout.",
+    "source": {
+      "label": "myprotein.com",
+      "url": "https://www.myprotein.com"
+    }
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/myprotein/CONNECTOR.md:3",
+    "source": "https://www.myprotein.com (fetched live)"
+  }
+}

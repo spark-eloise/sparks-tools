@@ -1,0 +1,21 @@
+{
+  "id": "s-custom-xlsx",
+  "fields": {
+    "desc": "Use any time a spreadsheet file is the primary input or output: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .tsv file, create a new spreadsheet from scratch or from other data, convert between tabular file formats, or clean messy tabular data into a proper spreadsheet. The deliverable must be a spreadsheet file.",
+    "trigger": "When you reference a spreadsheet file by name or path and ask for something done to it or produced from it",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "python scripts/recalc.py output.xlsx [timeout_seconds]",
+        "does": "Recalculate a spreadsheet with LibreOffice (mandatory whenever the file contains formulas); default timeout 30 seconds, and the file is rewritten in place",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/xlsx/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/xlsx/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/xlsx/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/xlsx/SKILL.md:36-38"
+  }
+}

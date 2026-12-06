@@ -1,0 +1,14 @@
+{
+  "id": "c-vurbalize",
+  "fields": {
+    "desc": "Ask questions about website chat performance in plain language: pull headline KPIs, see which campaigns, traffic sources and landing pages produce leads, explore how visitors move through a site, and search conversation transcripts.",
+    "source": {
+      "label": "vurbalize.ai",
+      "url": "https://www.vurbalize.ai"
+    }
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/vurbalize/CONNECTOR.md:3",
+    "source": "https://www.vurbalize.ai (fetched live)"
+  }
+}

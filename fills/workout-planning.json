@@ -1,0 +1,13 @@
+{
+  "id": "s-built-in-workout-planning",
+  "fields": {
+    "desc": "Design a practical workout or training program and adjust it from completed sessions, effort and recovery.",
+    "trigger": "When you ask to design or adjust a workout or training program",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/workout-planning/skill.yaml:3",
+    "trigger": "/opt/muse/skills/workout-planning/skill.yaml:3",
+    "freq": "/opt/muse/skills/workout-planning/SKILL.md (no schedule stated in the file)"
+  }
+}

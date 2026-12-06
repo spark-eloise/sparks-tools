@@ -1,0 +1,41 @@
+{
+  "id": "s-built-in-media-library",
+  "fields": {
+    "desc": "Search and inspect the user's photo library, including connected device galleries. Use for photo requests and whenever a photo could ground or personalize a response.",
+    "trigger": "When you ask to find, show or locate a photo from your library",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "/opt/hatch/bin/media-library stats",
+        "does": "Library overview (total count, date range, description status)",
+        "example": null
+      },
+      {
+        "cmd": "/opt/hatch/bin/media-library search [--query \"<terms>\"] [--limit N]",
+        "does": "Search uploaded photos; when --query is present, full-text search ranked by BM25, otherwise structured filtering sorted by taken date",
+        "example": null
+      },
+      {
+        "cmd": "/opt/hatch/bin/media-library recent [--limit N]",
+        "does": "Latest uploads by upload time (default 20, max 50)",
+        "example": null
+      },
+      {
+        "cmd": "/opt/hatch/bin/media-library scan [--limit N]",
+        "does": "Richer summaries with full descriptions; requires at least one narrowing option",
+        "example": null
+      },
+      {
+        "cmd": "/opt/hatch/bin/media-library get <media_id>",
+        "does": "Full detail for one photo (JSON)",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/media-library/skill.yaml:3",
+    "trigger": "/opt/muse/skills/media-library/skill.yaml:3",
+    "freq": "/opt/muse/skills/media-library/SKILL.md (no schedule stated in the file)",
+    "commands": "/opt/muse/skills/media-library/SKILL.md:15-23"
+  }
+}

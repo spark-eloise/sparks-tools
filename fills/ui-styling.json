@@ -1,0 +1,26 @@
+{
+  "id": "s-custom-ui-styling",
+  "fields": {
+    "desc": "Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI and Tailwind), Tailwind CSS utility-first styling, and canvas-based visual designs.",
+    "trigger": "When you ask to build a user interface, a design system, a responsive layout, or accessible components",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "python scripts/shadcn_add.py",
+        "does": "Add shadcn/ui components with dependency handling",
+        "example": "python scripts/shadcn_add.py button card dialog"
+      },
+      {
+        "cmd": "python scripts/tailwind_config_gen.py",
+        "does": "Generate tailwind.config.js with custom theme",
+        "example": "python scripts/tailwind_config_gen.py --colors brand:blue --fonts display:Inter"
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/ui-styling/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/ui-styling/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/ui-styling/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/ui-styling/SKILL.md:219-229"
+  }
+}

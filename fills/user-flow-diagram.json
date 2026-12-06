@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-user-flow-diagram",
+  "fields": {
+    "desc": "Diagram screen-level paths, decision points, and branch logic.",
+    "trigger": "When you ask to specify how a feature is traversed",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/user-flow-diagram/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/user-flow-diagram/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/user-flow-diagram/SKILL.md (no schedule stated in the file)"
+  }
+}

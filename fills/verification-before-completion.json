@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-verification-before-completion",
+  "fields": {
+    "desc": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs: requires running verification commands and confirming output before making any success claims; evidence before assertions always.",
+    "trigger": "When work is about to be claimed complete, fixed, or passing, before committing or creating PRs",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/verification-before-completion/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/verification-before-completion/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/verification-before-completion/SKILL.md (no schedule stated in the file)"
+  }
+}

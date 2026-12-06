@@ -1,0 +1,26 @@
+{
+  "id": "s-custom-thinking-frameworks",
+  "fields": {
+    "desc": "20 human thinking frameworks for deep analysis and decision-making.",
+    "trigger": "When you ask for deep analysis of a problem, decision, or plan, or name a thinking framework",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "/thinking <framework> <topic>",
+        "does": "Use a thinking framework on a topic, in command syntax",
+        "example": "/thinking critical-thinking Should we switch from REST to GraphQL?"
+      },
+      {
+        "cmd": "/<framework-name> <topic>",
+        "does": "Invoke a framework directly by its name",
+        "example": "/red-team Our plan to launch in 3 markets simultaneously"
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/thinking-frameworks/SKILL.md:5",
+    "trigger": "~/workspace/custom-skills/thinking-frameworks/SKILL.md:8-11",
+    "freq": "~/workspace/custom-skills/thinking-frameworks/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/thinking-frameworks/SKILL.md:42-47"
+  }
+}

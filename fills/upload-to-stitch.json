@@ -1,0 +1,21 @@
+{
+  "id": "s-custom-stitch-upload-to-stitch",
+  "fields": {
+    "desc": "Uploads local assets (images, mockups, extracted HTML, design markdown) to a Stitch project, using the provided upload script to bypass the MCP tool's base64 token limits.",
+    "trigger": "When you ask to upload visual assets, HTML pages, or design docs to Stitch",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "python3 <SKILL_DIR>/scripts/upload_to_stitch.py --project-id <PROJECT_ID> --file-path <PATH_TO_FILE>",
+        "does": "Run the upload script, which reads the file and sends it directly over HTTP",
+        "example": "python3 <SKILL_DIR>/scripts/upload_to_stitch.py --project-id <PROJECT_ID> --file-path <PATH_TO_FILE> --api-key <API_KEY> --title <SCREEN_TITLE>"
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/upload-to-stitch/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/upload-to-stitch/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/upload-to-stitch/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/upload-to-stitch/SKILL.md:58"
+  }
+}

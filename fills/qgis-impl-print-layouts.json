@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-qgis-impl-print-layouts",
+  "fields": {
+    "desc": "Use when creating print layouts, exporting maps to PDF, SVG or image, or generating atlas series. Prevents empty map exports from missing extent configuration and atlas misconfiguration, covering QgsPrintLayout, layout items, atlas generation, and export.",
+    "trigger": "When you ask to create print layouts, export maps, or generate an atlas series",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/qgis-impl-print-layouts/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/qgis-impl-print-layouts/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/qgis-impl-print-layouts/SKILL.md (no schedule stated in the file)"
+  }
+}

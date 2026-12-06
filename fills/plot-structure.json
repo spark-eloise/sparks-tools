@@ -1,0 +1,36 @@
+{
+  "id": "s-custom-plot-structure",
+  "fields": {
+    "desc": "Plan and manage the narrative structure of a story: plot arcs, plot points, story timeline, foreshadowing, pacing, and act structure. It owns book-level pacing.",
+    "trigger": "When you ask to create a plot arc, story structure, plot outline, or track foreshadowing",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "story reindex .",
+        "does": "Rebuilds the arcs table in plot/_index.md from the arc files; run with story wordcount . --write and story check . when CLI access is available",
+        "example": null
+      },
+      {
+        "cmd": "story add arc '{Name}' --type main --character {id} --theme '{theme}'",
+        "does": "Scaffold an arc file and list the arc in plot/_index.md",
+        "example": null
+      },
+      {
+        "cmd": "story grid .",
+        "does": "Show the plot grid: arcs as rows, chapters as columns",
+        "example": null
+      },
+      {
+        "cmd": "story pacing .",
+        "does": "Per-chapter dashboard of words, scene and sequel counts, scene outcomes, and hooks",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/plot-structure/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/plot-structure/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/plot-structure/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/plot-structure/SKILL.md:24, :48-49, :80 and :92"
+  }
+}

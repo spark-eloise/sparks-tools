@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-opportunity-framework",
+  "fields": {
+    "desc": "Identify, score, and prioritise design opportunities against impact and effort.",
+    "trigger": "When you ask to prioritise when there are more ideas than capacity",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/opportunity-framework/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/opportunity-framework/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/opportunity-framework/SKILL.md (no schedule stated in the file)"
+  }
+}

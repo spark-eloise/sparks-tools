@@ -1,0 +1,14 @@
+{
+  "id": "c-ryze-ai",
+  "fields": {
+    "desc": "Analyze and manage marketing accounts: audit Google Ads and Meta ads spend, compare results across channels, find wasted search terms, and check Search Console and Analytics traffic, including visits from AI assistants.",
+    "source": {
+      "label": "get-ryze.ai",
+      "url": "https://www.get-ryze.ai"
+    }
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/ryze_ai/CONNECTOR.md:3",
+    "source": "https://www.get-ryze.ai (fetched live)"
+  }
+}

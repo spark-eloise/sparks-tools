@@ -1,0 +1,14 @@
+{
+  "id": "c-kukini",
+  "fields": {
+    "desc": "Manage household meal plans, recipes, shopping lists and calendar events.",
+    "source": {
+      "label": "kukiniapp.com",
+      "url": "https://kukiniapp.com"
+    }
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/kukini/CONNECTOR.md:3",
+    "source": "https://kukiniapp.com (fetched live)"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "s-custom-slides",
+  "fields": {
+    "desc": "Creates strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies.",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/slides/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/slides/SKILL.md (no schedule stated in the file)"
+  }
+}

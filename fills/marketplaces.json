@@ -1,0 +1,13 @@
+{
+  "id": "s-built-in-marketplaces",
+  "fields": {
+    "desc": "Buy, sell or value used items on resale marketplaces such as eBay, Facebook Marketplace and Craigslist, with fair prices, safe meetups and protected payments.",
+    "trigger": "When you ask to buy, sell or value used items on a resale marketplace",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/marketplaces/skill.yaml:3",
+    "trigger": "/opt/muse/skills/marketplaces/skill.yaml:3",
+    "freq": "/opt/muse/skills/marketplaces/SKILL.md (no schedule stated in the file)"
+  }
+}

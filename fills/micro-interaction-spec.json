@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-micro-interaction-spec",
+  "fields": {
+    "desc": "Specify one micro-interaction completely: trigger, rules, feedback, loops, and modes.",
+    "trigger": "When you ask to hand a single interaction to engineering",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/micro-interaction-spec/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/micro-interaction-spec/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/micro-interaction-spec/SKILL.md (no schedule stated in the file)"
+  }
+}

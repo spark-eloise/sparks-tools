@@ -1,0 +1,16 @@
+{
+  "id": "c-zocdoc",
+  "fields": {
+    "desc": "Find US doctors, dentists and other providers on Zocdoc, see their open appointment times, check insurance eligibility and book appointments.",
+    "source": {
+      "label": "zocdoc.com",
+      "url": "https://www.zocdoc.com"
+    },
+    "logo_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6a/24/89/6a248986-bd0f-fc65-3b1c-d514e5ec7c6c/Z-App-Icon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/zocdoc/CONNECTOR.md:3",
+    "source": "https://www.zocdoc.com (fetched live, HTTP 403 bot check page from the official domain)",
+    "logo_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6a/24/89/6a248986-bd0f-fc65-3b1c-d514e5ec7c6c/Z-App-Icon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg (official App Store artwork for Zocdoc - Find and book doctors by Zocdoc Inc, from the itunes.apple.com lookup; JPEG 512x512, 22,971 bytes, verified live)"
+  }
+}

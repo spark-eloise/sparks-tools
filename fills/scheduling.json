@@ -1,0 +1,13 @@
+{
+  "id": "s-built-in-scheduling",
+  "fields": {
+    "desc": "Find times that work across people, calendars and timezones, then place holds, send invitations, share booking links or book appointments the user asked for.",
+    "trigger": "When you ask to find a time, place a hold, send an invitation or book an appointment",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/scheduling/skill.yaml:3",
+    "trigger": "/opt/muse/skills/scheduling/skill.yaml:3",
+    "freq": "/opt/muse/skills/scheduling/SKILL.md (no schedule stated in the file)"
+  }
+}

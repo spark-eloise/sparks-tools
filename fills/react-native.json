@@ -1,0 +1,21 @@
+{
+  "id": "s-custom-stitch-react-native",
+  "fields": {
+    "desc": "Converts Stitch HTML designs to React Native components, or syncs and updates existing native components to align with the latest Stitch designs, using StyleSheet.",
+    "trigger": "When you ask to convert a Stitch design into React Native components or sync native components",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "bash scripts/fetch-stitch.sh \"[htmlCode.downloadUrl]\" \".stitch/designs/{page}.html\"",
+        "does": "High-reliability download of a screen's HTML via the provided script",
+        "example": "bash scripts/fetch-stitch.sh \"[screenshot.downloadUrl]=w{width}\" \".stitch/designs/{page}.png\""
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/react-native/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/react-native/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/react-native/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/react-native/SKILL.md:30"
+  }
+}

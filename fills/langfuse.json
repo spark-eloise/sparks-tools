@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-langfuse",
+  "fields": {
+    "desc": "Expert in Langfuse, the open-source LLM observability platform, covering tracing, prompt management, evaluation, datasets, and integration with LangChain, LlamaIndex, and OpenAI.",
+    "trigger": "When you ask to debug, monitor, or improve an LLM application in production",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/langfuse/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/langfuse/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/langfuse/SKILL.md (no schedule stated in the file)"
+  }
+}

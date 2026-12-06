@@ -1,0 +1,16 @@
+{
+  "id": "c-tella",
+  "fields": {
+    "desc": "Manage and edit screen recordings: list videos and get transcripts, organize them with playlists and tags, change sharing settings, and make edits such as trims, layouts, overlays and subtitles.",
+    "source": {
+      "label": "tella.com",
+      "url": "https://www.tella.com"
+    },
+    "logo_url": "https://www.tella.com/apple-touch-icon.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/tella/CONNECTOR.md:3",
+    "source": "https://www.tella.com (fetched live)",
+    "logo_url": "https://www.tella.com/apple-touch-icon.png (the site's own logo file)"
+  }
+}

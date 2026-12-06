@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-metrics-definition",
+  "fields": {
+    "desc": "Define UX metrics and KPIs that connect design decisions to measurable outcomes.",
+    "trigger": "When you ask to choose what to measure",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/metrics-definition/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/metrics-definition/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/metrics-definition/SKILL.md (no schedule stated in the file)"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "s-archived-web-perf",
+  "fields": {
+    "desc": "Audit, diagnose, or optimize website loading and interaction performance, Core Web Vitals, and Lighthouse performance scores.",
+    "trigger": "When you ask to audit, diagnose, or optimize website performance or Core Web Vitals",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "navigate_page(url: \"...\")",
+        "does": "Load page",
+        "example": "navigate_page(url: \"<target-url>\")"
+      },
+      {
+        "cmd": "performance_start_trace(autoStop: true, reload: true)",
+        "does": "Start trace",
+        "example": null
+      },
+      {
+        "cmd": "performance_analyze_insight(insightSetId: \"...\", insightName: \"...\")",
+        "does": "Analyze insight; used to extract key metrics such as LCPBreakdown",
+        "example": "performance_analyze_insight(insightSetId: \"<id-from-trace>\", insightName: \"LCPBreakdown\")"
+      },
+      {
+        "cmd": "list_network_requests(resourceTypes: [\"Script\", \"Stylesheet\", ...])",
+        "does": "List requests",
+        "example": "list_network_requests(resourceTypes: [\"Script\", \"Stylesheet\", \"Document\", \"Font\", \"Image\"])"
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/web-perf/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/web-perf/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/web-perf/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills-archive/web-perf/SKILL.md:44-47, :68-73 and :84"
+  }
+}

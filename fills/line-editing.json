@@ -1,0 +1,36 @@
+{
+  "id": "s-custom-line-editing",
+  "fields": {
+    "desc": "A sentence-level quality pass on drafted chapters that preserves the author's voice, covering line editing, copyediting, proofreading, grammar and punctuation, and distinct character voices.",
+    "trigger": "When you ask to line edit, polish, copyedit, or proofread drafted prose",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "story passes . --start line",
+        "does": "Mark the line edit pass in progress; story passes . shows where the book is",
+        "example": null
+      },
+      {
+        "cmd": "story prose .",
+        "does": "Run for the chapter's counts",
+        "example": "story prose - < rewrite.md"
+      },
+      {
+        "cmd": "story voices .",
+        "does": "Fingerprints each character's attributed dialogue",
+        "example": null
+      },
+      {
+        "cmd": "story reindex .",
+        "does": "Rebuild registries after editing chapters, character voice fields, or the style sheet",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/line-editing/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/line-editing/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/line-editing/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/line-editing/SKILL.md:66-98 and :220-224"
+  }
+}

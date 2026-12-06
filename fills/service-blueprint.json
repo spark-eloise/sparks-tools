@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-service-blueprint",
+  "fields": {
+    "desc": "Maps service delivery across frontstage actions, backstage processes, and supporting systems, for when staff and operations are part of the experience.",
+    "trigger": "When you ask to map service delivery across frontstage and backstage processes",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/service-blueprint/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/service-blueprint/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/service-blueprint/SKILL.md (no schedule stated in the file)"
+  }
+}

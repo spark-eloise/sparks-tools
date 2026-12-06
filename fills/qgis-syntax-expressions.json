@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-qgis-syntax-expressions",
+  "fields": {
+    "desc": "Use when writing QGIS expressions for filtering, labeling, symbology, or field calculations. Prevents expression syntax errors and context misconfiguration, covering QgsExpression parsing, evaluation contexts, the field calculator, data-defined properties, and custom functions.",
+    "trigger": "When you ask to write QGIS expressions for filtering, labeling, or field calculations",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/qgis-syntax-expressions/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/qgis-syntax-expressions/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/qgis-syntax-expressions/SKILL.md (no schedule stated in the file)"
+  }
+}

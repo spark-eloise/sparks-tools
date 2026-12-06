@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-parallel-concepts",
+  "fields": {
+    "desc": "Build several genuinely different solutions to the same problem at once, spread across what the user does rather than how it looks.",
+    "trigger": "When you ask for alternatives before refining one direction by default",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/parallel-concepts/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/parallel-concepts/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/parallel-concepts/SKILL.md (no schedule stated in the file)"
+  }
+}

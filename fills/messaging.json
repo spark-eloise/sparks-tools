@@ -1,0 +1,13 @@
+{
+  "id": "s-mapped-messaging",
+  "fields": {
+    "desc": "Message other people from the user's own accounts, such as WhatsApp, Messenger or Slack, and carry a delegated conversation through to its result.",
+    "trigger": "When you ask to message someone from your own accounts, such as WhatsApp, Messenger or Slack",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/messaging/skill.yaml:3",
+    "trigger": "/opt/muse/skills/messaging/skill.yaml:3",
+    "freq": "/opt/muse/skills/messaging/SKILL.md (no schedule stated in the file)"
+  }
+}

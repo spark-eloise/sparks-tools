@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-task-manager",
+  "fields": {
+    "desc": "Designs a personal task management system that actually works: capture, clarify, organize, review, and engage across any tool, for choosing or fixing how you manage tasks or evaluating task apps.",
+    "trigger": "When you ask to choose or fix how you manage tasks, or to evaluate task apps",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/task-manager/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/task-manager/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/task-manager/SKILL.md (no schedule stated in the file)"
+  }
+}

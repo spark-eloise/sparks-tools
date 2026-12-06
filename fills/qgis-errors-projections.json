@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-qgis-errors-projections",
+  "fields": {
+    "desc": "Use when diagnosing CRS and projection errors, coordinate mismatches, or datum transformation issues. Prevents silent data corruption from wrong CRS assignment and coordinate order confusion, covering wrong EPSG selection, lat/lon order, datum warnings, and on-the-fly reprojection pitfalls.",
+    "trigger": "When you ask to diagnose CRS or projection errors, coordinate mismatches, or datum issues",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/qgis-errors-projections/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/qgis-errors-projections/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/qgis-errors-projections/SKILL.md (no schedule stated in the file)"
+  }
+}

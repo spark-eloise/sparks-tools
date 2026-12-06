@@ -1,0 +1,9 @@
+{
+  "id": "c-pandadoc",
+  "fields": {
+    "desc": "Create, send, and manage PandaDoc documents, templates, contacts, and catalog items."
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/pandadoc/CONNECTOR.md:3"
+  }
+}

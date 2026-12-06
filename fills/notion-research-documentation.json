@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-notion-research-documentation",
+  "fields": {
+    "desc": "Research across Notion and synthesize into structured documentation, producing briefs, comparisons, or reports with citations.",
+    "trigger": "When you ask to gather info from multiple Notion sources into a brief, comparison, or report",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/notion-research-documentation/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/notion-research-documentation/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/notion-research-documentation/SKILL.md (no schedule stated in the file)"
+  }
+}

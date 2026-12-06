@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-motion-system",
+  "fields": {
+    "desc": "Define motion tokens, including durations, easing vocabulary, and reduced-motion handling, for consistency product-wide.",
+    "trigger": "When you ask to standardise motion across a system",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/motion-system/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/motion-system/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/motion-system/SKILL.md (no schedule stated in the file)"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-onboarding-design",
+  "fields": {
+    "desc": "Design the first-run experience: activation path, progressive disclosure, and time to first value.",
+    "trigger": "When you ask to design a user's very first session",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/onboarding-design/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/onboarding-design/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/onboarding-design/SKILL.md (no schedule stated in the file)"
+  }
+}

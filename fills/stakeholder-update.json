@@ -1,0 +1,21 @@
+{
+  "id": "s-custom-stakeholder-update",
+  "fields": {
+    "desc": "Generates a stakeholder update tailored to audience and cadence, in weekly or monthly, leadership, launch, risk-escalation, exec-brief, engineering-detail, or customer-facing versions.",
+    "trigger": "When you ask for a weekly or monthly stakeholder update, launch announcement, or risk escalation",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "/stakeholder-update $ARGUMENTS",
+        "does": "Usage invocation: generate a stakeholder update tailored to the audience and cadence",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/stakeholder-update/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/stakeholder-update/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/stakeholder-update/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/stakeholder-update/SKILL.md:16"
+  }
+}

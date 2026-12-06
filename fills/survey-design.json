@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-survey-design",
+  "fields": {
+    "desc": "Designs unbiased survey instruments: question wording, scales, and sampling, to measure attitudes at scale for quantitative breadth.",
+    "trigger": "When you ask to design a survey to measure attitudes at scale",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/survey-design/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/survey-design/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/survey-design/SKILL.md (no schedule stated in the file)"
+  }
+}

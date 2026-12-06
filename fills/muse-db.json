@@ -1,0 +1,13 @@
+{
+  "id": "s-built-in-muse-db",
+  "fields": {
+    "desc": "Inspect database-backed Muse records for diagnosis and cross-table tracing when purpose-built product tools do not expose the needed state.",
+    "trigger": "When you ask to inspect database-backed Muse records that product tools do not expose",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/muse_db/skill.yaml:3",
+    "trigger": "/opt/muse/skills/muse_db/skill.yaml:3",
+    "freq": "/opt/muse/skills/muse_db/SKILL.md (no schedule stated in the file)"
+  }
+}

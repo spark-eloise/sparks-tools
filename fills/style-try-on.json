@@ -1,0 +1,13 @@
+{
+  "id": "s-built-in-style-try-on",
+  "fields": {
+    "desc": "Show the user wearing clothing, shoes, or accessories such as bags, hats and glasses from their shopping results, one item or 2 to 3 side by side, rendered from their own photo, then help them buy their pick.",
+    "trigger": "When you ask to see or compare shopping items on yourself, or to delete your try-on photo",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/style-tryon/skill.yaml:3",
+    "trigger": "/opt/muse/skills/style-tryon/skill.yaml:3",
+    "freq": "/opt/muse/skills/style-tryon/SKILL.md (no schedule stated in the file)"
+  }
+}

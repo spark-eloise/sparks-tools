@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-scene-craft",
+  "fields": {
+    "desc": "Covers scene-level craft for drafting or revision: scene structure and planning, sequel scenes, dialogue subtext, deep POV, psychic distance, try-fail cycles, scene cards, exposition, flashbacks, time skips, and story openings.",
+    "trigger": "When you ask to plan a scene or for scene-level craft for drafting or revision",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/scene-craft/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/scene-craft/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/scene-craft/SKILL.md (no schedule stated in the file)"
+  }
+}

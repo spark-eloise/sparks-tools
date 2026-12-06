@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-prototype",
+  "fields": {
+    "desc": "Build a throwaway prototype to answer a design question.",
+    "trigger": "When you ask to sanity-check a state model or logic, or explore what a UI should look like",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/prototype/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/prototype/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/prototype/SKILL.md (no schedule stated in the file)"
+  }
+}

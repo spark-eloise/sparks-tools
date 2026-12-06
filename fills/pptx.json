@@ -1,0 +1,41 @@
+{
+  "id": "s-custom-pptx",
+  "fields": {
+    "desc": "Use any time a .pptx or .potx file is involved: creating slide decks, reading or extracting text, editing presentations, combining or splitting files, and working with templates, layouts, speaker notes, or comments.",
+    "trigger": "When you ask for a PowerPoint or .pptx file, or reference a .pptx or .potx filename",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "python scripts/thumbnail.py deck.pptx [prefix]",
+        "does": "Labeled grid of every slide, for picking template layouts",
+        "example": null
+      },
+      {
+        "cmd": "python scripts/add_slide.py unpacked/ slide2.xml [--after slideN.xml]",
+        "does": "Duplicate a slide (or a slideLayoutN.xml) with all the package bookkeeping",
+        "example": null
+      },
+      {
+        "cmd": "python scripts/clean.py unpacked/",
+        "does": "Delete slides, media, and rels no longer referenced",
+        "example": null
+      },
+      {
+        "cmd": "python scripts/office/validate.py deck.pptx [--original src.pptx]",
+        "does": "Schema, relationship, content-type, chart and slide checks; each failure names its fix",
+        "example": null
+      },
+      {
+        "cmd": "markitdown deck.pptx",
+        "does": "Read content, one block per slide under Slide number markers",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/pptx/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/pptx/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/pptx/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/pptx/SKILL.md:17 and :25-29"
+  }
+}

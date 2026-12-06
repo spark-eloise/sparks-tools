@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-standup",
+  "fields": {
+    "desc": "Generate a standup update from recent activity, formatted into yesterday, today, and blockers.",
+    "trigger": "Use when preparing for daily standup, summarizing yesterday's commits and PRs, or structuring notes into an update",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/plugin-engineering-standup/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/plugin-engineering-standup/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/plugin-engineering-standup/SKILL.md (no schedule stated in the file)"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-triage",
+  "fields": {
+    "desc": "Move issues and external PRs through a state machine of triage roles: categorise, verify, grill if needed, and write agent-ready briefs.",
+    "trigger": "When you ask to triage issues or external PRs",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/triage/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/triage/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/triage/SKILL.md (no schedule stated in the file)"
+  }
+}

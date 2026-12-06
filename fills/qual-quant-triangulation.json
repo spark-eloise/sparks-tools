@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-qual-quant-triangulation",
+  "fields": {
+    "desc": "Reconcile what the numbers say with what users say, and design the study that settles it rather than restates it.",
+    "trigger": "When you ask when behavioural data and research findings point different ways",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/qual-quant-triangulation/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/qual-quant-triangulation/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/qual-quant-triangulation/SKILL.md (no schedule stated in the file)"
+  }
+}

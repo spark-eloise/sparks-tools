@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-north-star-vision",
+  "fields": {
+    "desc": "Articulate a long-horizon product vision that aligns teams and anchors strategy.",
+    "trigger": "When you ask for direction where it is contested or absent",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/north-star-vision/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/north-star-vision/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/north-star-vision/SKILL.md (no schedule stated in the file)"
+  }
+}

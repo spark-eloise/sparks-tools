@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-stakeholder-alignment",
+  "fields": {
+    "desc": "Builds alignment artifacts: responsibility matrices, decision rights, and communication plans, for when unclear ownership stalls decisions.",
+    "trigger": "When you ask for alignment artifacts because unclear ownership stalls decisions",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/stakeholder-alignment/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/stakeholder-alignment/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/stakeholder-alignment/SKILL.md (no schedule stated in the file)"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-qgis-impl-3d-visualization",
+  "fields": {
+    "desc": "Use when creating 3D map views, configuring terrain, or rendering vector and point cloud data in 3D. Prevents performance issues from unoptimized point cloud rendering and incorrect terrain configuration, covering Qgs3DMapSettings, terrain providers, 3D symbols, materials, camera and lights.",
+    "trigger": "When you ask to create 3D map views, configure terrain, or render data in 3D",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/qgis-impl-3d-visualization/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/qgis-impl-3d-visualization/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/qgis-impl-3d-visualization/SKILL.md (no schedule stated in the file)"
+  }
+}

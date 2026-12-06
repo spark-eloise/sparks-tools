@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-wireframe-spec",
+  "fields": {
+    "desc": "Specify wireframe layout: content priority, component placement, and annotation.",
+    "trigger": "When you ask to define structure before visual design",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/wireframe-spec/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/wireframe-spec/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/wireframe-spec/SKILL.md (no schedule stated in the file)"
+  }
+}

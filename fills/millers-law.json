@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-millers-law",
+  "fields": {
+    "desc": "Apply Miller's Law: chunk information into groups of about four to fit working memory.",
+    "trigger": "When you ask to group fields, menu items, or steps",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/millers-law/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/millers-law/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/millers-law/SKILL.md (no schedule stated in the file)"
+  }
+}

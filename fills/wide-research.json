@@ -1,0 +1,13 @@
+{
+  "id": "s-built-in-wide-research",
+  "fields": {
+    "desc": "Use when the user needs broad parallel research across many independent inputs with a shared output schema.",
+    "trigger": "When you ask for broad parallel research across many independent inputs",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/wide-research/skill.yaml:3",
+    "trigger": "/opt/muse/skills/wide-research/skill.yaml:3",
+    "freq": "/opt/muse/skills/wide-research/SKILL.md (no schedule stated in the file)"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "s-built-in-task-management",
+  "fields": {
+    "desc": "Capture, organize and update the user's tasks in their own task app, such as Todoist, Asana, Linear or Google Tasks.",
+    "trigger": "When you ask to capture, organize or update your tasks in your task app",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/task-management/skill.yaml:3",
+    "trigger": "/opt/muse/skills/task-management/skill.yaml:3",
+    "freq": "/opt/muse/skills/task-management/SKILL.md (no schedule stated in the file)"
+  }
+}

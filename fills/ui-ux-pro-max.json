@@ -1,0 +1,26 @@
+{
+  "id": "s-custom-ui-ux-pro-max",
+  "fields": {
+    "desc": "UI/UX design intelligence for web, mobile, and desktop, with searchable local data: styles, product palettes and reasoning profiles, font pairings, UX guidelines, icons, GSAP presets, chart types, and stacks.",
+    "trigger": "When you ask to design, build, review, or fix an interface",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "python \"${CLAUDE_PLUGIN_ROOT}/.claude/skills/ui-ux-pro-max/scripts/search.py\" \"<query>\" --domain <domain>",
+        "does": "Search the skill's local UI/UX data by domain; invoke the search script by its full path inside the skill's own directory",
+        "example": null
+      },
+      {
+        "cmd": "python \"${CLAUDE_PLUGIN_ROOT}/.claude/skills/ui-ux-pro-max/scripts/search.py\" \"<query>\" --design-system",
+        "does": "Generate a design system from the searchable data",
+        "example": "python \"${CLAUDE_PLUGIN_ROOT}/.claude/skills/ui-ux-pro-max/scripts/search.py\" \"beauty spa wellness service\" --design-system -p \"Serenity Spa\""
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/ui-ux-pro-max/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/ui-ux-pro-max/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/ui-ux-pro-max/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/ui-ux-pro-max/SKILL.md:41-42, :79-87"
+  }
+}

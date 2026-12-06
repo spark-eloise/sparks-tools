@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-qgis-impl-vector-analysis",
+  "fields": {
+    "desc": "Use when performing spatial analysis on vector data: buffering, clipping, intersecting, dissolving, or joining layers. Prevents geometry operation failures from NULL geometries and wrong CRS combinations, covering spatial queries, overlay operations, joins, and field calculations.",
+    "trigger": "When you ask for vector spatial analysis such as buffering, clipping, or joining layers",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/qgis-impl-vector-analysis/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/qgis-impl-vector-analysis/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/qgis-impl-vector-analysis/SKILL.md (no schedule stated in the file)"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-report-builder",
+  "fields": {
+    "desc": "Turns a plain-English description of a recurring report into a real, repeatable report: it defines the metrics, pulls them from connected data sources, and delivers a chat summary plus an XLSX workbook. The saved definition reruns on demand or on a schedule.",
+    "trigger": "When you ask for a report, dashboard, KPI pack, metrics summary, or recurring numbers",
+    "freq": "On demand or on a schedule"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/report-builder/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/report-builder/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/report-builder/SKILL.md:3"
+  }
+}

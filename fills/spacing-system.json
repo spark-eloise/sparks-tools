@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-spacing-system",
+  "fields": {
+    "desc": "Creates a spacing scale from a base unit, with rules for when each step applies, for standardising padding and margins.",
+    "trigger": "When you ask to create a spacing scale or standardise padding and margins",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/spacing-system/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/spacing-system/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/spacing-system/SKILL.md (no schedule stated in the file)"
+  }
+}

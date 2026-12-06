@@ -1,0 +1,11 @@
+{
+  "id": "s-custom-review-animations",
+  "fields": {
+    "desc": "Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. Approval is earned, with flagging as the default.",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/review-animations/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/review-animations/SKILL.md (no schedule stated in the file)"
+  }
+}

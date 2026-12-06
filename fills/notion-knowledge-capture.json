@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-notion-knowledge-capture",
+  "fields": {
+    "desc": "Capture conversations and decisions into structured Notion pages, as wiki entries, how-tos, decisions, or FAQs with proper linking.",
+    "trigger": "When you ask to turn chats or notes into wiki entries, how-tos, decisions, or FAQs",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/notion-knowledge-capture/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/notion-knowledge-capture/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/notion-knowledge-capture/SKILL.md (no schedule stated in the file)"
+  }
+}

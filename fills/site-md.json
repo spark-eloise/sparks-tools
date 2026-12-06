@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-site-md",
+  "fields": {
+    "desc": "Analyzes a project description or site requirements and synthesizes a project constitution into SITE.md for the Stitch Build Loop.",
+    "trigger": "When you ask to analyze site requirements and synthesize a SITE.md",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/site-md/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/site-md/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/site-md/SKILL.md (no schedule stated in the file)"
+  }
+}

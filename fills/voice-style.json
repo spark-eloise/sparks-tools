@@ -1,0 +1,31 @@
+{
+  "id": "s-custom-voice-style",
+  "fields": {
+    "desc": "Record and enforce the voice and surface conventions of a story project: style sheets and house style, spelling conventions, character voices, and prose checks for filter words, said-bookisms, overused words, and repeated phrases.",
+    "trigger": "When you ask to create a style sheet or style guide, keep the voice consistent, or lint the prose",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "story prose .",
+        "does": "Run the prose check: per chapter, sentence counts, filter words and adverbs, dialogue tags, echoed words, watch-word counts, and avoided spellings",
+        "example": null
+      },
+      {
+        "cmd": "story voices .",
+        "does": "Run the dialogue voice check: fingerprints each character's attributed dialogue",
+        "example": null
+      },
+      {
+        "cmd": "story reindex ., story wordcount . --write, story check .",
+        "does": "Run after editing the style sheet or revising prose, together with story prose and story voices",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/voice-style/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/voice-style/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/voice-style/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/voice-style/SKILL.md:98-103, :130-135 and :194-199"
+  }
+}

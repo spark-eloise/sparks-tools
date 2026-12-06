@@ -1,0 +1,21 @@
+{
+  "id": "s-built-in-shopping",
+  "fields": {
+    "desc": "Find, compare, evaluate and buy real products with prices, images and product page URLs, for any product question except groceries and prepared meals. Gifting intent and product wishlist creation are also shopping tasks.",
+    "trigger": "When you ask a product question, except groceries or prepared meals",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "/opt/hatch/bin/facebook-cli marketplace search",
+        "does": "Search Facebook Marketplace for used, local, pickup or tight-budget requests",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "/opt/muse/skills/shopping/skill.yaml:3",
+    "trigger": "/opt/muse/skills/shopping/skill.yaml:3",
+    "freq": "/opt/muse/skills/shopping/SKILL.md (no schedule stated in the file)",
+    "commands": "/opt/muse/skills/shopping/SKILL.md:75"
+  }
+}

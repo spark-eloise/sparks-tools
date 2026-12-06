@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-qgis-errors-data-loading",
+  "fields": {
+    "desc": "Use when diagnosing data loading failures, invalid layers, or provider connection errors. Prevents silent failures from unchecked layer validity and incorrect URI formats, covering invalid layer detection, encoding, GeoPackage locking, connection failures, and performance.",
+    "trigger": "When you ask to diagnose data loading failures, invalid layers, or provider connection errors",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/qgis-errors-data-loading/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/qgis-errors-data-loading/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/qgis-errors-data-loading/SKILL.md (no schedule stated in the file)"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "c-rankify",
+  "fields": {
+    "desc": "See how your website does on Google and in AI search: read your SEO score, keyword rankings, action plan, monthly SEO brief, keyword ideas, drafted content and Autopilot activity, or scan any public website.",
+    "source": {
+      "label": "gorankify.com",
+      "url": "https://www.gorankify.com"
+    }
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/rankify/CONNECTOR.md:3",
+    "source": "https://www.gorankify.com (fetched live)"
+  }
+}

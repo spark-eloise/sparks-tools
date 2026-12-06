@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-research-repository",
+  "fields": {
+    "desc": "Builds a research repository that makes findings findable, reusable, and cumulative across teams.",
+    "trigger": "When you ask to build a repository for research that keeps getting redone",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/research-repository/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/research-repository/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/research-repository/SKILL.md (no schedule stated in the file)"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "s-archived-sandbox-migrate-to-next",
+  "fields": {
+    "desc": "Migrate Cloudflare Sandbox apps from the stable @cloudflare/sandbox package to @cloudflare/sandbox@next, the SDK 1.0 preview. Use sandbox-next for apps already on the preview.",
+    "trigger": "When you ask to migrate a Cloudflare Sandbox app from stable to @cloudflare/sandbox@next",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "npm install @cloudflare/sandbox@next",
+        "does": "Upgrade the package to the @next preview line",
+        "example": null
+      },
+      {
+        "cmd": "npx wrangler deploy --containers-rollout=immediate",
+        "does": "Deploy cutover with immediate container rollout",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/sandbox-migrate-to-next/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/sandbox-migrate-to-next/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/sandbox-migrate-to-next/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills-archive/sandbox-migrate-to-next/SKILL.md:77 and :157"
+  }
+}

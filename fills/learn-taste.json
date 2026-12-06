@@ -1,0 +1,29 @@
+{
+  "id": "s-custom-learn-taste",
+  "fields": {
+    "desc": "Turn a session's design corrections into rules, with their why, in DESIGN.md, a project skill, or a lint check.",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "/learn-taste",
+        "does": "Current session, full workflow, stop at the report",
+        "example": null
+      },
+      {
+        "cmd": "/learn-taste prune",
+        "does": "Read DESIGN.md and propose merges for duplicates, fixes for contradictions, and stricter wording for vague rules",
+        "example": null
+      },
+      {
+        "cmd": "write all / write 1, 3",
+        "does": "Write the approved items from the last report",
+        "example": null
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/learn-taste/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/learn-taste/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills/learn-taste/SKILL.md:154-157"
+  }
+}

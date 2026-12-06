@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-qgis-impl-georeferencing",
+  "fields": {
+    "desc": "Use when georeferencing raster images or vector data using ground control points. Prevents accuracy loss from insufficient GCPs and wrong transformation type selection, covering GCP management, seven transformation types, QgsVectorWarper, residuals, and accuracy assessment.",
+    "trigger": "When you ask to georeference raster images or vector data using ground control points",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/qgis-impl-georeferencing/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/qgis-impl-georeferencing/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/qgis-impl-georeferencing/SKILL.md (no schedule stated in the file)"
+  }
+}

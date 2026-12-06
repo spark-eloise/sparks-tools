@@ -1,0 +1,31 @@
+{
+  "id": "s-archived-scaffold-exercises",
+  "fields": {
+    "desc": "Create exercise directory structures with sections, problems, solutions, and explainers that pass linting. Use when the user wants to scaffold exercises, create exercise stubs, or set up a new course section.",
+    "trigger": "When you ask to scaffold exercises, create exercise stubs, or set up a new course section",
+    "freq": "On demand",
+    "commands": [
+      {
+        "cmd": "pnpm ai-hero-cli internal lint",
+        "does": "Run lint to validate the exercise structures",
+        "example": null
+      },
+      {
+        "cmd": "git mv",
+        "does": "Rename directories, preserving git history, when renumbering or moving exercises",
+        "example": "git mv exercises/01-retrieval/01.03-embeddings exercises/01-retrieval/01.04-embeddings"
+      },
+      {
+        "cmd": "mkdir -p",
+        "does": "Create directories for each exercise path",
+        "example": "mkdir -p exercises/05-memory-skill-building/05.01-introduction-to-memory/explainer"
+      }
+    ]
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/scaffold-exercises/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/scaffold-exercises/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/scaffold-exercises/SKILL.md (no schedule stated in the file)",
+    "commands": "~/workspace/custom-skills-archive/scaffold-exercises/SKILL.md:49, :69-76 and :93-95"
+  }
+}

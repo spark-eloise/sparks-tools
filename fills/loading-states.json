@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-loading-states",
+  "fields": {
+    "desc": "Design waiting experiences: spinners, skeletons, optimistic updates, and progressive reveal.",
+    "trigger": "When you ask to design for content that takes time to arrive",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/loading-states/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/loading-states/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/loading-states/SKILL.md (no schedule stated in the file)"
+  }
+}

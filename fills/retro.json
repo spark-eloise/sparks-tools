@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-retro",
+  "fields": {
+    "desc": "Conducts a retrospective on a coding session.",
+    "trigger": "When you ask for a retrospective on a coding session",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/retro/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/retro/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/retro/SKILL.md (no schedule stated in the file)"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-user-persona",
+  "fields": {
+    "desc": "Build research-grounded personas with goals, frustrations, and behavioural patterns.",
+    "trigger": "When decisions need a consistent user reference and you ask for a persona",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/user-persona/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/user-persona/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/user-persona/SKILL.md (no schedule stated in the file)"
+  }
+}

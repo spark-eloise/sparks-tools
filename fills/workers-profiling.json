@@ -1,0 +1,13 @@
+{
+  "id": "s-archived-workers-profiling",
+  "fields": {
+    "desc": "Profile or debug CPU usage and memory allocation in deployed Cloudflare Workers and Durable Objects. Then use this information to optimize your code.",
+    "trigger": "When you ask to profile or debug CPU or memory in deployed Workers or Durable Objects",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills-archive/workers-profiling/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills-archive/workers-profiling/SKILL.md:3",
+    "freq": "~/workspace/custom-skills-archive/workers-profiling/SKILL.md (no schedule stated in the file)"
+  }
+}

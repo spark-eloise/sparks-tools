@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-state-machine",
+  "fields": {
+    "desc": "Models component behaviour as explicit states, events, and transitions, for components with many interacting states that must be exhaustive.",
+    "trigger": "When you ask to model a component's states, events, and transitions",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/state-machine/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/state-machine/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/state-machine/SKILL.md (no schedule stated in the file)"
+  }
+}

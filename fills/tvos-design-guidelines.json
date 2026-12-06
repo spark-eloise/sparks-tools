@@ -1,0 +1,13 @@
+{
+  "id": "s-custom-tvos-design-guidelines",
+  "fields": {
+    "desc": "Apple Human Interface Guidelines for Apple TV: building tvOS apps with focus-based navigation, Siri Remote input, or living room viewing experiences.",
+    "trigger": "When you ask to build an Apple TV or tvOS app, or work on 10-foot UI or media playback",
+    "freq": "On demand"
+  },
+  "sources": {
+    "desc": "~/workspace/custom-skills/platform-design-tvos/SKILL.md:3",
+    "trigger": "~/workspace/custom-skills/platform-design-tvos/SKILL.md:3",
+    "freq": "~/workspace/custom-skills/platform-design-tvos/SKILL.md (no schedule stated in the file)"
+  }
+}
