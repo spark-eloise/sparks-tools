@@ -1,0 +1,16 @@
+{
+  "id": "c-vercel",
+  "fields": {
+    "desc": "Inspect Vercel projects and deployments, and make approved changes and purchases.",
+    "source": {
+      "label": "vercel.com",
+      "url": "https://vercel.com"
+    },
+    "logo_url": "https://vercel.com/apple-touch-icon.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/vercel/CONNECTOR.md:3",
+    "source": "https://vercel.com/apple-touch-icon.png and https://vercel.com/favicon.ico (fetched live, HTTP 200; the homepage itself did not answer from this machine)",
+    "logo_url": "https://vercel.com/apple-touch-icon.png (the site's own apple-touch-icon; 180x180 PNG, 534 bytes, verified live)"
+  }
+}

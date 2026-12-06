@@ -1,0 +1,16 @@
+{
+  "id": "c-uber-courier",
+  "fields": {
+    "desc": "Request local deliveries through Uber, which connects you with independent couriers: get quotes, book, check and cancel deliveries. The sender or recipient must be you.",
+    "source": {
+      "label": "uber.com",
+      "url": "https://www.uber.com"
+    },
+    "logo_url": "https://www.uber.com/_static/6abf4289b29727df.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/uber_courier/CONNECTOR.md:3",
+    "source": "https://www.uber.com (fetched live, HTTP 200) and https://www.uber.com/ca/en/item-delivery/ (the Uber Courier page, fetched live)",
+    "logo_url": "https://www.uber.com/_static/6abf4289b29727df.png (the site's own apple-touch-icon, linked from uber.com; 76x76 PNG, 1,764 bytes, verified live)"
+  }
+}
