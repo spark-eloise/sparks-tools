@@ -1,0 +1,16 @@
+{
+  "id": "c-pethubble",
+  "fields": {
+    "desc": "Track the health of your dogs and cats in your PetHubble account: read profiles, medications, vaccinations, appointments, reminders, dose history, weight, symptoms, vet reports, documents, insurance and walks.",
+    "source": {
+      "label": "pethubble.com",
+      "url": "https://pethubble.com"
+    },
+    "logo_url": "https://pethubble.com/assets/favicon.png?v=20261204080148"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/pethubble/CONNECTOR.md:3",
+    "source": "https://pethubble.com (fetched live)",
+    "logo_url": "https://pethubble.com/assets/favicon.png?v=20261204080148 (the site's own logo file)"
+  }
+}

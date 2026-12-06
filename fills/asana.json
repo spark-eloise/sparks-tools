@@ -1,0 +1,16 @@
+{
+  "id": "c-asana",
+  "fields": {
+    "desc": "Asana holds a team's projects and tasks; this connector works with them through Asana's official MCP server.",
+    "source": {
+      "label": "asana.com",
+      "url": "https://asana.com"
+    },
+    "logo_url": "https://asana.com/favicon.ico"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/asana/CONNECTOR.md:3",
+    "source": "https://asana.com (fetched live, HTTP 200)",
+    "logo_url": "https://asana.com/favicon.ico (the site's own favicon; ICO, 15,086 bytes, verified live)"
+  }
+}

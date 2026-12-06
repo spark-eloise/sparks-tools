@@ -1,0 +1,16 @@
+{
+  "id": "c-superhuman-mail",
+  "fields": {
+    "desc": "Read, draft, organize and send email in Superhuman Mail, and check availability or send calendar invitations from it.",
+    "source": {
+      "label": "superhuman.com",
+      "url": "https://superhuman.com"
+    },
+    "logo_url": "https://superhumanstatic.com/super-funnel/main/public/images/v4/favicons/superhuman-apple-touch-icon.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/superhuman/CONNECTOR.md:3",
+    "source": "https://superhuman.com (fetched live, HTTP 200)",
+    "logo_url": "https://superhumanstatic.com/super-funnel/main/public/images/v4/favicons/superhuman-apple-touch-icon.png (the site's own apple-touch-icon, linked from superhuman.com; PNG 256x256, 6,088 bytes, verified live)"
+  }
+}

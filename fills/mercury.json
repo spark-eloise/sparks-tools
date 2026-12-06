@@ -1,0 +1,16 @@
+{
+  "id": "c-mercury",
+  "fields": {
+    "desc": "Read Mercury financial data, manage budgets, receipts and Books accounting, and request payments and transfers.",
+    "source": {
+      "label": "mercury.com",
+      "url": "https://mercury.com"
+    },
+    "logo_url": "https://mercury.com/apple-icon.png?apple-icon.24duaeqfro1-o.png"
+  },
+  "sources": {
+    "desc": "/opt/hatch/connectors/mercury/CONNECTOR.md:3",
+    "source": "https://mercury.com (fetched live, HTTP 200)",
+    "logo_url": "https://mercury.com/apple-icon.png?apple-icon.24duaeqfro1-o.png (the site's own apple-touch-icon, linked from mercury.com; PNG 180x180, 7,838 bytes, verified live)"
+  }
+}
